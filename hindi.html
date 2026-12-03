@@ -26,7 +26,11 @@
 <script defer src="contact-form.js"></script>
 <link rel="stylesheet" href="about-story.css">
 <link rel="stylesheet" href="portfolio-type.css">
-<script src="font-preview.js"></script>
+<link rel="stylesheet" href="signature-name.css?v=2">
+<link rel="stylesheet" href="solar-experience.css?v=lotus-2">
+<script src="solar-experience.js?v=lotus" defer></script>
+<link rel="stylesheet" href="skills-studio.css?v=final3">
+<script src="skills-studio.js?v=final3" defer></script>
 <link rel="stylesheet" href="appearance.css?v=celestial1">
 </head>
 <body>
@@ -47,7 +51,7 @@
 <section class="landing" id="top" aria-labelledby="title">
   <div class="aura" aria-hidden="true"></div>
   <div class="landing-content wrap">
-    <div class="signature-mark" aria-hidden="true"><img src="assets/aj-interlock.svg" alt="" width="70" height="70"><span class="signature-shine"></span><span class="signature-spark"></span></div>
+    <div class="signature-mark lotus-mark" aria-hidden="true"><img src="assets/lotus-gold.svg" alt="" width="180" height="128"><span class="lotus-dust"></span></div>
     <h1 id="title">सुश्री अनुष्का जैन</h1>
     <p class="landing-role">बहुविषयक डिज़ाइनर <span aria-hidden="true">·</span> डेवलपर</p>
     <p class="landing-intro">इंटरैक्शन डिज़ाइन तक मेरा रास्ता कोडिंग से होकर आया।</p>
@@ -77,17 +81,62 @@
     </ol>
   </div>
 </section>
-<section class="split wrap" id="skills" aria-labelledby="skills-title">
-  <div><h2 id="skills-title">तकनीकी कौशल</h2>
-    <ul class="skill-list">
-      <li><strong>UX और इंटरैक्शन डिज़ाइन:</strong> UX रिसर्च, उपयोगिता परीक्षण (सर्वे और विचार बोलकर बताने वाले परीक्षण), सूचना संरचना, साइटमैप, उपयोग-प्रवाह, पर्सोना, यात्रा मानचित्र, संज्ञानात्मक एर्गोनॉमिक्स, इंटरैक्शन डिज़ाइन, सूचना डिज़ाइन, इंटरफ़ेस डिज़ाइन, दृश्य डिज़ाइन, वायरफ़्रेम, प्रोटोटाइप, सुलभता, तकनीकी चित्रण</li>
-      <li><strong>डिज़ाइन टूल और तकनीकें:</strong> Adobe Illustrator, Photoshop, After Effects, Autodesk Maya, Figma, Canva, Bootstrap, Processing (Java मोड), GitHub</li>
-      <li><strong>प्रोग्रामिंग और वेब डेवलपमेंट:</strong> HTML, CSS, JavaScript, Java, jQuery, AJAX, Node.js, Python, C++</li>
-      <li><strong>डेटा और API:</strong> Chart.js, DataTables, JSON, API इंटीग्रेशन</li>
-    </ul>
-    <p class="actions" id="resume"><a class="button quiet" href="assets/anushka-jain-resume.pdf" download>रिज़्यूमे डाउनलोड करें (अंग्रेज़ी PDF) ↓</a></p>
-  </div>
-</section>
+<section class="skills-studio wrap" id="skills" aria-labelledby="skills-title">
+<header class="toolkit-heading"><h2 id="skills-title">मेरे टूल</h2><div class="toolkit-actions"><button class="motion-toggle" type="button" aria-pressed="false" hidden>गति रोकें <span aria-hidden="true">Ⅱ</span></button><a class="skills-resume" href="assets/anushka-jain-resume.pdf" download>रिज़्यूमे <span aria-hidden="true">↗</span></a></div></header>
+<div class="toolkit-filters" role="group" aria-label="कौशल फ़िल्टर" hidden>
+<button type="button" data-tool-filter="all" aria-pressed="true">सभी</button>
+<button type="button" data-tool-filter="design" aria-pressed="false">डिज़ाइन और मोशन</button>
+<button type="button" data-tool-filter="development" aria-pressed="false">कोड और डेवलपमेंट</button>
+<button type="button" data-tool-filter="data" aria-pressed="false">डेटा और API</button>
+<button type="button" data-tool-filter="research" aria-pressed="false">UX और इंटरैक्शन</button>
+</div><div class="toolkit-collection">
+<div class="toolkit-group" data-tool-group="design"><h3>डिज़ाइन और मोशन</h3><ul class="tool-grid">
+<li class="tool-item" style="--drift-delay:-0.0s"><span class="tool-logo" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/figma/figma-original.svg" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-monogram" hidden>F</span></span><span class="tool-name">Figma</span></li>
+<li class="tool-item" style="--drift-delay:-0.7s"><span class="tool-logo" aria-hidden="true"><span class="tool-adobe-ai">Ai</span></span><span class="tool-name">Illustrator</span></li>
+<li class="tool-item" style="--drift-delay:-1.4s"><span class="tool-logo" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/photoshop/photoshop-original.svg" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-monogram" hidden>Ps</span></span><span class="tool-name">Photoshop</span></li>
+<li class="tool-item" style="--drift-delay:-2.0999999999999996s"><span class="tool-logo" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/aftereffects/aftereffects-original.svg" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-monogram" hidden>Ae</span></span><span class="tool-name">After Effects</span></li>
+<li class="tool-item" style="--drift-delay:-2.8s"><span class="tool-logo" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/maya/maya-original.svg" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-monogram" hidden>M</span></span><span class="tool-name">Maya</span></li>
+<li class="tool-item" style="--drift-delay:-3.5s"><span class="tool-logo" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/canva/canva-original.svg" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-monogram" hidden>C</span></span><span class="tool-name">Canva</span></li>
+<li class="tool-item" style="--drift-delay:-4.199999999999999s"><span class="tool-logo" aria-hidden="true"><span class="tool-monogram" >P</span></span><span class="tool-name">Processing</span></li>
+</ul></div>
+<div class="toolkit-group" data-tool-group="development"><h3>कोड और डेवलपमेंट</h3><ul class="tool-grid">
+<li class="tool-item" style="--drift-delay:-0.0s"><span class="tool-logo" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/html5/html5-original.svg" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-monogram" hidden>5</span></span><span class="tool-name">HTML</span></li>
+<li class="tool-item" style="--drift-delay:-0.7s"><span class="tool-logo" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/css3/css3-original.svg" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-monogram" hidden>3</span></span><span class="tool-name">CSS</span></li>
+<li class="tool-item" style="--drift-delay:-1.4s"><span class="tool-logo" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/javascript/javascript-original.svg" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-monogram" hidden>JS</span></span><span class="tool-name">JavaScript</span></li>
+<li class="tool-item" style="--drift-delay:-2.0999999999999996s"><span class="tool-logo" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/bootstrap/bootstrap-original.svg" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-monogram" hidden>B</span></span><span class="tool-name">Bootstrap</span></li>
+<li class="tool-item" style="--drift-delay:-2.8s"><span class="tool-logo" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/github/github-original.svg" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-monogram" hidden>GH</span></span><span class="tool-name">GitHub</span></li>
+<li class="tool-item" style="--drift-delay:-3.5s"><span class="tool-logo" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/java/java-original.svg" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-monogram" hidden>J</span></span><span class="tool-name">Java</span></li>
+<li class="tool-item" style="--drift-delay:-4.199999999999999s"><span class="tool-logo" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/jquery/jquery-original.svg" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-monogram" hidden>jQ</span></span><span class="tool-name">jQuery</span></li>
+<li class="tool-item" style="--drift-delay:-4.8999999999999995s"><span class="tool-logo" aria-hidden="true"><span class="tool-monogram" >↔</span></span><span class="tool-name">AJAX</span></li>
+<li class="tool-item" style="--drift-delay:-5.6s"><span class="tool-logo" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nodejs/nodejs-original.svg" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-monogram" hidden>N</span></span><span class="tool-name">Node.js</span></li>
+<li class="tool-item" style="--drift-delay:-6.3s"><span class="tool-logo" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-monogram" hidden>Py</span></span><span class="tool-name">Python</span></li>
+<li class="tool-item" style="--drift-delay:-7.0s"><span class="tool-logo" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/cplusplus/cplusplus-original.svg" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-monogram" hidden>C++</span></span><span class="tool-name">C++</span></li>
+</ul></div>
+<div class="toolkit-group" data-tool-group="data"><h3>डेटा और API</h3><ul class="tool-grid">
+<li class="tool-item" style="--drift-delay:-0.0s"><span class="tool-logo" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/chartjs/chartjs-original.svg" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-monogram" hidden>▥</span></span><span class="tool-name">Chart.js</span></li>
+<li class="tool-item" style="--drift-delay:-0.7s"><span class="tool-logo" aria-hidden="true"><span class="tool-monogram" >▦</span></span><span class="tool-name">DataTables</span></li>
+<li class="tool-item" style="--drift-delay:-1.4s"><span class="tool-logo" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/json/json-original.svg" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-monogram" hidden>{ }</span></span><span class="tool-name">JSON</span></li>
+<li class="tool-item" style="--drift-delay:-2.0999999999999996s"><span class="tool-logo" aria-hidden="true"><span class="tool-monogram" >⇄</span></span><span class="tool-name">API integration</span></li>
+</ul></div>
+<div class="toolkit-group toolkit-methods" data-tool-group="research"><h3>UX & interaction</h3><ul class="method-grid">
+<li>UX रिसर्च</li>
+<li>उपयोगिता परीक्षण</li>
+<li>सर्वे और थिंक-अलाउड परीक्षण</li>
+<li>सूचना संरचना</li>
+<li>साइटमैप</li>
+<li>उपयोग-प्रवाह</li>
+<li>पर्सोना</li>
+<li>यात्रा मानचित्र</li>
+<li>संज्ञानात्मक एर्गोनॉमिक्स</li>
+<li>इंटरैक्शन डिज़ाइन</li>
+<li>सूचना डिज़ाइन</li>
+<li>इंटरफ़ेस डिज़ाइन</li>
+<li>दृश्य डिज़ाइन</li>
+<li>वायरफ़्रेम</li>
+<li>प्रोटोटाइप</li>
+<li>सुलभता</li>
+<li>तकनीकी चित्रण</li>
+</ul></div></div></section>
 <section class="split wrap" id="about" aria-labelledby="about-title">
   <div class="about-story">
     <h2 id="about-title">नमस्ते, मैं अनुष्का हूँ।</h2>

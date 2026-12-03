@@ -14,10 +14,12 @@
   const motion = section.querySelector('.motion-toggle');
   motion.hidden = false;
   const preference = matchMedia('(prefers-reduced-motion: reduce)');
+  const hindi = document.documentElement.lang === 'hi';
   function setPaused(paused) {
     section.classList.toggle('motion-paused', paused);
     motion.setAttribute('aria-pressed', String(paused));
-    motion.innerHTML = paused ? 'Play motion <span aria-hidden="true">▷</span>' : 'Pause motion <span aria-hidden="true">Ⅱ</span>';
+    const label = hindi ? (paused ? 'गति चलाएँ' : 'गति रोकें') : (paused ? 'Play motion' : 'Pause motion');
+    motion.innerHTML = `${label} <span aria-hidden="true">${paused ? '▷' : 'Ⅱ'}</span>`;
   }
   setPaused(preference.matches);
   motion.addEventListener('click', () => setPaused(motion.getAttribute('aria-pressed') !== 'true'));
