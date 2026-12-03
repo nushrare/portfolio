@@ -9,6 +9,12 @@
   atmosphere.className = 'solar-atmosphere';
   atmosphere.setAttribute('aria-hidden', 'true');
   hero.prepend(aperture, atmosphere);
+  const lotusDust = document.querySelector('.lotus-dust');
+  for (let index = 0; index < 18; index += 1) {
+    const mote = document.createElement('span');
+    mote.style.cssText = `--x:${(index * 31) % 100}%;--drift:${index % 2 ? -9 : 9}px;--duration:${3.5 + index % 5 * .6}s;--delay:-${index * .41}s;--size:${index % 5 === 0 ? 2 : 1}px`;
+    lotusDust.append(mote);
+  }
 
   for (let index = 0; index < 28; index += 1) {
     const dust = document.createElement('span');
