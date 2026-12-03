@@ -29,3 +29,5 @@
 @media(max-width:700px) { .skills-studio {scroll-margin-top:8rem;} .toolkit-heading {align-items:flex-start;} .toolkit-actions {flex-direction:column-reverse;align-items:flex-end;gap:.6rem;} .toolkit-group {grid-template-columns:1fr;gap:1.3rem;} .toolkit-group h3 {margin:0;} .tool-grid {grid-template-columns:repeat(4,minmax(0,1fr));gap:1.4rem .6rem;} .toolkit-filters {gap:.4rem;} .toolkit-filters button {font-size:.73rem;padding:.5rem .75rem;} .toolkit-heading h2 {font-size:2.1rem;} }
 @media(prefers-reduced-motion:reduce) { .tool-logo {animation:none;} .toolkit-filters button {transition:none;} }
 [data-theme="dark"] .tool-logo img[src*="/github/"], [data-theme="dark"] .tool-logo img[src*="/json/"] { filter:invert(1); }
+
+.tool-adobe-ai { display:grid;place-items:center;width:42px;height:42px;background:#330000;color:#ff9a00;border-radius:7px;font:600 26px/1 Arial,sans-serif; }
