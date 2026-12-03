@@ -16,8 +16,12 @@
     function sync() {
       const dark = document.documentElement.dataset.theme === 'dark';
       toggle.setAttribute('aria-pressed', String(dark));
-      toggle.setAttribute('aria-label', dark ? 'Switch to light appearance' : 'Switch to dark appearance');
-      toggle.title = dark ? 'Light appearance' : 'Dark appearance';
+      const hindi = document.documentElement.lang === 'hi';
+      const label = hindi
+        ? dark ? 'उजली थीम चुनें' : 'गहरी थीम चुनें'
+        : dark ? 'Switch to light appearance' : 'Switch to dark appearance';
+      toggle.setAttribute('aria-label', label);
+      toggle.title = label;
     }
     toggle.addEventListener('click', () => {
       choice = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
