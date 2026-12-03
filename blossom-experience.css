@@ -1,0 +1,49 @@
+/* A rose-and-gold bloom, with the signature always in the foreground. */
+.landing {background:radial-gradient(ellipse at 50% 68%,#70283b38,transparent 64%),linear-gradient(135deg,#17100e,#241314 65%,#1b100e);}
+[data-theme="light"] .landing {background:radial-gradient(ellipse at 50% 66%,#e6a3aa36,transparent 62%),linear-gradient(135deg,#faf5e9,#f4e5d9 70%,#faf3e7);}
+.landing:has(.is-arriving) .landing-content {opacity:1;translate:none;}
+.site-header {background:linear-gradient(105deg,#20120f60,#3a182344,#20120f50);}
+[data-theme="light"] .site-header {background:linear-gradient(105deg,#faf5e970,#f1dcd265,#faf5e970);}
+.hero-lotus {width:clamp(440px,76vw,1120px);aspect-ratio:1000/700;top:53%;opacity:calc(.6 - var(--departure,0) * .4);--petal-tip:#f0c5b4;--petal-rose:#b86376;--petal-depth:#762c45;--petal-root:#482027;}
+[data-theme="light"] .hero-lotus {opacity:calc(.57 - var(--departure,0) * .4);--petal-tip:#fff1de;--petal-rose:#e7a4ae;--petal-depth:#c57688;--petal-root:#a15c70;}
+.living-lotus {width:100%;height:100%;display:block;overflow:visible;filter:drop-shadow(0 0 22px #dc9d5930);animation:lotus-levitate 14s ease-in-out infinite;}
+.lotus-petal {transform-origin:500px 580px;transform:rotate(var(--petal-angle)) scale(var(--petal-x),var(--petal-y));animation:lotus-unfold 4.5s cubic-bezier(.22,.7,.25,1) both;animation-delay:var(--petal-delay);}
+.petal-surface {transform-origin:500px 580px;animation:petal-breathe 14s ease-in-out infinite;animation-delay:var(--breath-delay);}
+.petal-glint {opacity:0;animation:petal-shimmer 16s ease-in-out infinite;animation-delay:var(--glint-delay);}
+.bloom-particle {opacity:0;animation:bloom-rise var(--particle-duration,11s) ease-out infinite;animation-delay:var(--particle-delay);}
+.lotus-butterfly {opacity:0;transform:translate(720px,500px) scale(.48);animation:butterfly-visit 32s ease-in-out infinite;}
+.lotus-butterfly path {transform-box:fill-box;transform-origin:center;animation:wing-breathe 2.3s ease-in-out infinite alternate;}
+@keyframes lotus-unfold {from{opacity:.12;transform:rotate(0deg) scale(.22,.78);}to{opacity:1;transform:rotate(var(--petal-angle)) scale(var(--petal-x),var(--petal-y));}}
+@keyframes lotus-levitate {0%,100%{transform:translateY(0);}50%{transform:translateY(-6px);}}
+@keyframes petal-breathe {0%,100%{transform:rotate(-.45deg);opacity:.93;}50%{transform:rotate(.45deg) translateY(-2px);opacity:1;}}
+@keyframes petal-shimmer {0%,76%,100%{opacity:0;stroke-dashoffset:0;}82%{opacity:.55;}94%{opacity:0;stroke-dashoffset:-1475;}}
+@keyframes bloom-rise {0%,15%{opacity:0;transform:translateY(0);}35%{opacity:.65;}90%,100%{opacity:0;transform:translateY(-65px);}}
+@keyframes butterfly-visit {0%,72%,100%{opacity:0;transform:translate(720px,500px) scale(.48) rotate(-10deg);}78%{opacity:.65;}88%{opacity:.6;transform:translate(830px,385px) scale(.5) rotate(12deg);}95%{opacity:0;transform:translate(890px,300px) scale(.4) rotate(-8deg);}}
+@keyframes wing-breathe {from{transform:scaleX(.65);}to{transform:scaleX(1);}}
+.celestial-pair {position:relative;display:block;width:44px;height:44px;}
+.celestial-pair img {position:absolute;inset:0;width:44px;height:44px;transform-origin:center;filter:drop-shadow(0 0 3px #d6a35145);}
+[data-theme="light"] .celestial-pair img {filter:drop-shadow(0 1px 1px #9b6a3d40);}
+.skills-studio .tool-logo {animation:none;}
+.skills-studio .tool-logo img,[data-theme="light"] .skills-studio .tool-logo img {filter:none;}
+[data-theme="dark"] .skills-studio .tool-logo img[src*="/github/"],[data-theme="dark"] .skills-studio .tool-logo img[src*="/json/"] {filter:invert(1);}
+.skills-studio .tool-adobe-ai {background:#330000;color:#ff9a00;border:0;border-radius:5px;}
+.toolkit-actions {flex-wrap:wrap;justify-content:flex-end;}
+.toolkit-view-toggle {font:inherit;font-size:.8rem;color:var(--accent);border:0;border-bottom:1px solid currentColor;background:none;padding:.4rem 0;min-height:44px;cursor:pointer;}
+.toolkit-view-toggle:focus-visible,.tool-marquee:focus-visible {outline:2px solid var(--accent);outline-offset:5px;}
+.toolkit-view-toggle:disabled {cursor:default;border-color:transparent;color:var(--muted);}
+.tool-track {display:block;}
+.tool-copy {display:none;}
+.tools-moving .tool-marquee {width:100%;overflow:hidden;mask-image:linear-gradient(to right,transparent,#000 4%,#000 96%,transparent);-webkit-mask-image:linear-gradient(to right,transparent,#000 4%,#000 96%,transparent);}
+.tools-moving .tool-track {display:flex;width:max-content;animation:tool-row-scroll var(--marquee-duration,42s) linear infinite;}
+.tools-moving .tool-grid {display:flex;flex-wrap:nowrap;min-width:var(--marquee-width,100%);width:max-content;justify-content:space-around;gap:1.7rem;padding-right:1.7rem;box-sizing:border-box;}
+.tools-moving .tool-item {flex:0 0 auto;white-space:nowrap;}
+.tools-moving [data-tool-group="development"] .tool-track {animation-direction:reverse;}
+.tools-moving .tool-marquee:hover .tool-track,.tools-moving .tool-marquee:focus-within .tool-track,.motion-paused .tool-track {animation-play-state:paused;}
+@keyframes tool-row-scroll {to{transform:translateX(-50%);}}
+[data-motion-paused] .living-lotus,[data-motion-paused] .living-lotus * {animation-play-state:paused!important;}
+@media(max-width:540px){.hero-lotus{width:145vw;top:54%;}.toolkit-heading{flex-wrap:wrap;}.toolkit-actions{justify-content:flex-start;gap:.75rem;width:100%;}.toolkit-view-toggle{font-size:.75rem;}}
+@media(prefers-reduced-motion:reduce){.living-lotus,.living-lotus *{animation:none!important;}.lotus-butterfly{display:none;}.bloom-particle{opacity:.18;}.lotus-petal{opacity:1;}.tools-moving .tool-track{animation:none;}.tools-moving .tool-grid{flex-wrap:wrap;width:auto;min-width:0;}.tools-moving .tool-copy{display:none;}}
+/* Constrain the marquee before measuring it, including stacked mobile grids. */
+.toolkit-layout > *, .toolkit-collection, .toolkit-group, .tool-marquee {min-width:0;max-width:100%;}
+@media(max-width:850px){.toolkit-layout{grid-template-columns:minmax(0,1fr);}}
+@media(max-width:700px){.toolkit-actions{flex-direction:row;align-items:center;justify-content:flex-start;}}

@@ -40,7 +40,7 @@ homeLink.addEventListener('click', (event) => {
   playArrival();
 });
 
-if (!playArrival() && document.readyState !== 'complete') {
+if (!playArrival() && !document.querySelector('.living-lotus') && document.readyState !== 'complete') {
   const showTimer = setTimeout(() => { loader.hidden = false; }, 180);
   const timeout = setTimeout(finish, 12000);
   function finish() {
@@ -53,6 +53,7 @@ if (!playArrival() && document.readyState !== 'complete') {
 }
 
 function playArrival() {
+  if (document.querySelector(".living-lotus")) return false;
   const arrival = document.querySelector('#arrival');
   const mark = arrival.querySelector('.arrival-mark');
   const target = landing.querySelector('.signature-mark');
