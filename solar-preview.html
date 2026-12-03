@@ -31,8 +31,8 @@
 <link rel="stylesheet" href="solar-experience.css?v=lotus-2">
 <script src="solar-experience.js?v=lotus" defer></script>
 <link rel="stylesheet" href="appearance.css?v=1">
-<link rel="stylesheet" href="skills-studio.css">
-<script src="skills-studio.js" defer></script>
+<link rel="stylesheet" href="skills-studio.css?v=toolkit2">
+<script src="skills-studio.js?v=toolkit2" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -83,16 +83,43 @@
   </div>
 </section>
 <section class="skills-studio wrap" id="skills" aria-labelledby="skills-title">
-<div class="skills-overview"><h2 id="skills-title">Technical <br>Skills</h2>
-<p class="skills-intro">Research, visual thinking, and code. <br>Brought together in my practice.</p>
-<div class="skills-selector" aria-label="Areas of practice" hidden>
-<button type="button" id="skill-tab-research" data-skill-tab="research"><span class="skill-symbol" aria-hidden="true">◎</span><span>UX &amp; interaction</span><span class="skill-arrow" aria-hidden="true">↗</span></button>
-<button type="button" id="skill-tab-tools" data-skill-tab="tools"><span class="skill-symbol" aria-hidden="true">✧</span><span>Design tools</span><span class="skill-arrow" aria-hidden="true">↗</span></button>
-<button type="button" id="skill-tab-development" data-skill-tab="development"><span class="skill-symbol" aria-hidden="true">{ }</span><span>Development</span><span class="skill-arrow" aria-hidden="true">↗</span></button>
-<button type="button" id="skill-tab-data" data-skill-tab="data"><span class="skill-symbol" aria-hidden="true">↗</span><span>Data &amp; APIs</span><span class="skill-arrow" aria-hidden="true">↗</span></button>
-</div><a class="skills-resume" href="https://nushrare.github.io/portfolio/assets/anushka-jain-resume.pdf" download>Download résumé <span aria-hidden="true">↗</span></a></div>
-<div class="skills-stage">
-<article class="skills-panel" id="skill-panel-research" data-skill-panel="research"><h3>UX &amp; Interaction Design</h3><p class="skills-description">Understanding people, organizing information, and shaping how an experience works.</p><ul class="skills-inventory">
+<header class="toolkit-heading"><h2 id="skills-title">My toolkit</h2><div class="toolkit-actions"><button class="motion-toggle" type="button" aria-pressed="false" hidden>Pause motion <span aria-hidden="true">Ⅱ</span></button><a class="skills-resume" href="https://nushrare.github.io/portfolio/assets/anushka-jain-resume.pdf" download>Résumé <span aria-hidden="true">↗</span></a></div></header>
+<div class="toolkit-filters" role="group" aria-label="Filter skills" hidden>
+<button type="button" data-tool-filter="all" aria-pressed="true">All</button>
+<button type="button" data-tool-filter="design" aria-pressed="false">Design &amp; motion</button>
+<button type="button" data-tool-filter="development" aria-pressed="false">Code &amp; build</button>
+<button type="button" data-tool-filter="data" aria-pressed="false">Data &amp; APIs</button>
+<button type="button" data-tool-filter="research" aria-pressed="false">UX &amp; interaction</button>
+</div><div class="toolkit-collection">
+<div class="toolkit-group" data-tool-group="design"><h3>Design &amp; motion</h3><ul class="tool-grid">
+<li class="tool-item" style="--drift-delay:-0.0s"><span class="tool-logo" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/figma/figma-original.svg" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-monogram" hidden>F</span></span><span class="tool-name">Figma</span></li>
+<li class="tool-item" style="--drift-delay:-0.7s"><span class="tool-logo" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/illustrator/illustrator-plain.svg" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-monogram" hidden>Ai</span></span><span class="tool-name">Illustrator</span></li>
+<li class="tool-item" style="--drift-delay:-1.4s"><span class="tool-logo" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/photoshop/photoshop-original.svg" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-monogram" hidden>Ps</span></span><span class="tool-name">Photoshop</span></li>
+<li class="tool-item" style="--drift-delay:-2.0999999999999996s"><span class="tool-logo" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/aftereffects/aftereffects-original.svg" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-monogram" hidden>Ae</span></span><span class="tool-name">After Effects</span></li>
+<li class="tool-item" style="--drift-delay:-2.8s"><span class="tool-logo" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/maya/maya-original.svg" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-monogram" hidden>M</span></span><span class="tool-name">Maya</span></li>
+<li class="tool-item" style="--drift-delay:-3.5s"><span class="tool-logo" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/canva/canva-original.svg" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-monogram" hidden>C</span></span><span class="tool-name">Canva</span></li>
+<li class="tool-item" style="--drift-delay:-4.199999999999999s"><span class="tool-logo" aria-hidden="true"><span class="tool-monogram" >P</span></span><span class="tool-name">Processing</span></li>
+</ul></div>
+<div class="toolkit-group" data-tool-group="development"><h3>Code &amp; build</h3><ul class="tool-grid">
+<li class="tool-item" style="--drift-delay:-0.0s"><span class="tool-logo" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/html5/html5-original.svg" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-monogram" hidden>5</span></span><span class="tool-name">HTML</span></li>
+<li class="tool-item" style="--drift-delay:-0.7s"><span class="tool-logo" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/css3/css3-original.svg" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-monogram" hidden>3</span></span><span class="tool-name">CSS</span></li>
+<li class="tool-item" style="--drift-delay:-1.4s"><span class="tool-logo" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/javascript/javascript-original.svg" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-monogram" hidden>JS</span></span><span class="tool-name">JavaScript</span></li>
+<li class="tool-item" style="--drift-delay:-2.0999999999999996s"><span class="tool-logo" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/bootstrap/bootstrap-original.svg" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-monogram" hidden>B</span></span><span class="tool-name">Bootstrap</span></li>
+<li class="tool-item" style="--drift-delay:-2.8s"><span class="tool-logo" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/github/github-original.svg" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-monogram" hidden>GH</span></span><span class="tool-name">GitHub</span></li>
+<li class="tool-item" style="--drift-delay:-3.5s"><span class="tool-logo" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/java/java-original.svg" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-monogram" hidden>J</span></span><span class="tool-name">Java</span></li>
+<li class="tool-item" style="--drift-delay:-4.199999999999999s"><span class="tool-logo" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/jquery/jquery-original.svg" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-monogram" hidden>jQ</span></span><span class="tool-name">jQuery</span></li>
+<li class="tool-item" style="--drift-delay:-4.8999999999999995s"><span class="tool-logo" aria-hidden="true"><span class="tool-monogram" >↔</span></span><span class="tool-name">AJAX</span></li>
+<li class="tool-item" style="--drift-delay:-5.6s"><span class="tool-logo" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nodejs/nodejs-original.svg" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-monogram" hidden>N</span></span><span class="tool-name">Node.js</span></li>
+<li class="tool-item" style="--drift-delay:-6.3s"><span class="tool-logo" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-monogram" hidden>Py</span></span><span class="tool-name">Python</span></li>
+<li class="tool-item" style="--drift-delay:-7.0s"><span class="tool-logo" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/cplusplus/cplusplus-original.svg" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-monogram" hidden>C++</span></span><span class="tool-name">C++</span></li>
+</ul></div>
+<div class="toolkit-group" data-tool-group="data"><h3>Data &amp; APIs</h3><ul class="tool-grid">
+<li class="tool-item" style="--drift-delay:-0.0s"><span class="tool-logo" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/chartjs/chartjs-original.svg" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-monogram" hidden>▥</span></span><span class="tool-name">Chart.js</span></li>
+<li class="tool-item" style="--drift-delay:-0.7s"><span class="tool-logo" aria-hidden="true"><span class="tool-monogram" >▦</span></span><span class="tool-name">DataTables</span></li>
+<li class="tool-item" style="--drift-delay:-1.4s"><span class="tool-logo" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/json/json-original.svg" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-monogram" hidden>{ }</span></span><span class="tool-name">JSON</span></li>
+<li class="tool-item" style="--drift-delay:-2.0999999999999996s"><span class="tool-logo" aria-hidden="true"><span class="tool-monogram" >⇄</span></span><span class="tool-name">API integration</span></li>
+</ul></div>
+<div class="toolkit-group toolkit-methods" data-tool-group="research"><h3>UX & interaction</h3><ul class="method-grid">
 <li>UX research</li>
 <li>Usability testing</li>
 <li>Surveys &amp; think-aloud testing</li>
@@ -110,36 +137,7 @@
 <li>Prototyping</li>
 <li>Accessibility</li>
 <li>Technical drawing</li>
-</ul><a class="skills-evidence skills-evidence-research" href="https://nushrare.github.io/portfolio/craigslist.html"><span class="skills-evidence-image"><img src="https://nushrare.github.io/portfolio/assets/work/craigslist.jpg" alt="" loading="lazy"></span><span><span class="skills-evidence-caption">Research and information architecture</span><strong>Craigslist redesign</strong></span><span class="evidence-arrow" aria-hidden="true">↗</span></a></article>
-<article class="skills-panel" id="skill-panel-tools" data-skill-panel="tools"><h3>Design Tools &amp; Technologies</h3><p class="skills-description">The tools I use to explore form, make ideas visible, and build prototypes.</p><ul class="skills-inventory">
-<li>Adobe Illustrator</li>
-<li>Adobe Photoshop</li>
-<li>Adobe After Effects</li>
-<li>Autodesk Maya</li>
-<li>Figma</li>
-<li>Canva</li>
-<li>Bootstrap</li>
-<li>Processing (Java mode)</li>
-<li>GitHub</li>
-</ul><a class="skills-evidence skills-evidence-tools" href="https://nushrare.github.io/portfolio/checkless.html"><span class="skills-evidence-image"><img src="https://nushrare.github.io/portfolio/assets/work/checkless.jpg" alt="" loading="lazy"></span><span><span class="skills-evidence-caption">Device and companion app prototypes</span><strong>Checkless</strong></span><span class="evidence-arrow" aria-hidden="true">↗</span></a></article>
-<article class="skills-panel" id="skill-panel-development" data-skill-panel="development"><h3>Programming &amp; Web Development</h3><p class="skills-description">Turning an interface into something people can use, test, and interact with.</p><ul class="skills-inventory">
-<li>HTML</li>
-<li>CSS</li>
-<li>JavaScript</li>
-<li>Java</li>
-<li>jQuery</li>
-<li>AJAX</li>
-<li>Node.js</li>
-<li>Python</li>
-<li>C++</li>
-</ul><a class="skills-evidence skills-evidence-development" href="https://nushrare.github.io/portfolio/anuraga.html"><span class="skills-evidence-image"><img src="https://nushrare.github.io/portfolio/assets/anuraga/screen-3.jpg" alt="" loading="lazy"></span><span><span class="skills-evidence-caption">A coded relationship health and communication prototype</span><strong>ANURAGA</strong></span><span class="evidence-arrow" aria-hidden="true">↗</span></a></article>
-<article class="skills-panel" id="skill-panel-data" data-skill-panel="data"><h3>Data &amp; APIs</h3><p class="skills-description">Making information explorable through charts, dynamic views, and connected interfaces.</p><ul class="skills-inventory">
-<li>Chart.js</li>
-<li>DataTables</li>
-<li>JSON</li>
-<li>API integration</li>
-</ul><a class="skills-evidence skills-evidence-data" href="https://nushrare.github.io/A2-International-Student-Financial-Dashboard/"><span class="skills-evidence-image"><img src="https://nushrare.github.io/portfolio/assets/work/dashboard.jpg" alt="" loading="lazy"></span><span><span class="skills-evidence-caption">Interactive tables, comparisons, and estimates</span><strong>International Student Financial Dashboard</strong></span><span class="evidence-arrow" aria-hidden="true">↗</span></a></article>
-</div></section>
+</ul></div></div></section>
 <section class="split wrap" id="about" aria-labelledby="about-title">
   <div class="about-story">
     <h2 id="about-title">Hi, I’m Anushka.</h2>
