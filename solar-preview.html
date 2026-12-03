@@ -31,6 +31,8 @@
 <link rel="stylesheet" href="solar-experience.css?v=lotus-2">
 <script src="solar-experience.js?v=lotus" defer></script>
 <link rel="stylesheet" href="appearance.css?v=1">
+<link rel="stylesheet" href="skills-studio.css">
+<script src="skills-studio.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -80,17 +82,64 @@
     </ol>
   </div>
 </section>
-<section class="split wrap" id="skills" aria-labelledby="skills-title">
-  <div><h2 id="skills-title">Technical Skills</h2>
-    <ul class="skill-list">
-      <li><strong>UX &amp; Interaction Design:</strong> UX research, usability testing (surveys and think-aloud testing), information architecture, sitemaps, user flows, personas, journey maps, cognitive ergonomics, interaction design, information design, interface design, visual design, wireframing, prototyping, accessibility, technical drawing</li>
-      <li><strong>Design Tools &amp; Technologies:</strong> Adobe Illustrator, Photoshop, After Effects, Autodesk Maya, Figma, Canva, Bootstrap, Processing (Java mode), GitHub</li>
-      <li><strong>Programming &amp; Web Development:</strong> HTML, CSS, JavaScript, Java, jQuery, AJAX, Node.js, Python, C++</li>
-      <li><strong>Data &amp; APIs:</strong> Chart.js, DataTables, JSON, API integration</li>
-    </ul>
-    <p class="actions" id="resume"><a class="button quiet" href="https://nushrare.github.io/portfolio/assets/anushka-jain-resume.pdf" download>Download résumé (PDF) ↓</a></p>
-  </div>
-</section>
+<section class="skills-studio wrap" id="skills" aria-labelledby="skills-title">
+<div class="skills-overview"><h2 id="skills-title">Technical<br>Skills</h2>
+<p class="skills-intro">Research, visual thinking, and code.<br>Brought together in my practice.</p>
+<div class="skills-selector" aria-label="Areas of practice" hidden>
+<button type="button" id="skill-tab-research" data-skill-tab="research"><span class="skill-symbol" aria-hidden="true">◎</span><span>UX &amp; interaction</span><span class="skill-arrow" aria-hidden="true">↗</span></button>
+<button type="button" id="skill-tab-tools" data-skill-tab="tools"><span class="skill-symbol" aria-hidden="true">✧</span><span>Design tools</span><span class="skill-arrow" aria-hidden="true">↗</span></button>
+<button type="button" id="skill-tab-development" data-skill-tab="development"><span class="skill-symbol" aria-hidden="true">{ }</span><span>Development</span><span class="skill-arrow" aria-hidden="true">↗</span></button>
+<button type="button" id="skill-tab-data" data-skill-tab="data"><span class="skill-symbol" aria-hidden="true">↗</span><span>Data &amp; APIs</span><span class="skill-arrow" aria-hidden="true">↗</span></button>
+</div><a class="skills-resume" href="https://nushrare.github.io/portfolio/assets/anushka-jain-resume.pdf" download>Download résumé <span aria-hidden="true">↗</span></a></div>
+<div class="skills-stage">
+<article class="skills-panel" id="skill-panel-research" data-skill-panel="research"><h3>UX &amp; Interaction Design</h3><p class="skills-description">Understanding people, organizing information, and shaping how an experience works.</p><ul class="skills-inventory">
+<li>UX research</li>
+<li>Usability testing</li>
+<li>Surveys &amp; think-aloud testing</li>
+<li>Information architecture</li>
+<li>Sitemaps</li>
+<li>User flows</li>
+<li>Personas</li>
+<li>Journey maps</li>
+<li>Cognitive ergonomics</li>
+<li>Interaction design</li>
+<li>Information design</li>
+<li>Interface design</li>
+<li>Visual design</li>
+<li>Wireframing</li>
+<li>Prototyping</li>
+<li>Accessibility</li>
+<li>Technical drawing</li>
+</ul><a class="skills-evidence skills-evidence-research" href="https://nushrare.github.io/portfolio/craigslist.html"><span class="skills-evidence-image"><img src="https://nushrare.github.io/portfolio/assets/work/craigslist.jpg" alt="" loading="lazy"></span><span><span class="skills-evidence-caption">Research and information architecture</span><strong>Craigslist redesign</strong></span><span class="evidence-arrow" aria-hidden="true">↗</span></a></article>
+<article class="skills-panel" id="skill-panel-tools" data-skill-panel="tools"><h3>Design Tools &amp; Technologies</h3><p class="skills-description">The tools I use to explore form, make ideas visible, and build prototypes.</p><ul class="skills-inventory">
+<li>Adobe Illustrator</li>
+<li>Adobe Photoshop</li>
+<li>Adobe After Effects</li>
+<li>Autodesk Maya</li>
+<li>Figma</li>
+<li>Canva</li>
+<li>Bootstrap</li>
+<li>Processing (Java mode)</li>
+<li>GitHub</li>
+</ul><a class="skills-evidence skills-evidence-tools" href="https://nushrare.github.io/portfolio/checkless.html"><span class="skills-evidence-image"><img src="https://nushrare.github.io/portfolio/assets/work/checkless.jpg" alt="" loading="lazy"></span><span><span class="skills-evidence-caption">Device and companion app prototypes</span><strong>Checkless</strong></span><span class="evidence-arrow" aria-hidden="true">↗</span></a></article>
+<article class="skills-panel" id="skill-panel-development" data-skill-panel="development"><h3>Programming &amp; Web Development</h3><p class="skills-description">Turning an interface into something people can use, test, and interact with.</p><ul class="skills-inventory">
+<li>HTML</li>
+<li>CSS</li>
+<li>JavaScript</li>
+<li>Java</li>
+<li>jQuery</li>
+<li>AJAX</li>
+<li>Node.js</li>
+<li>Python</li>
+<li>C++</li>
+</ul><a class="skills-evidence skills-evidence-development" href="https://nushrare.github.io/portfolio/anuraga.html"><span class="skills-evidence-image"><img src="https://nushrare.github.io/portfolio/assets/anuraga/screen-3.jpg" alt="" loading="lazy"></span><span><span class="skills-evidence-caption">A coded relationship health and communication prototype</span><strong>ANURAGA</strong></span><span class="evidence-arrow" aria-hidden="true">↗</span></a></article>
+<article class="skills-panel" id="skill-panel-data" data-skill-panel="data"><h3>Data &amp; APIs</h3><p class="skills-description">Making information explorable through charts, dynamic views, and connected interfaces.</p><ul class="skills-inventory">
+<li>Chart.js</li>
+<li>DataTables</li>
+<li>JSON</li>
+<li>API integration</li>
+</ul><a class="skills-evidence skills-evidence-data" href="https://nushrare.github.io/A2-International-Student-Financial-Dashboard/"><span class="skills-evidence-image"><img src="https://nushrare.github.io/portfolio/assets/work/dashboard.jpg" alt="" loading="lazy"></span><span><span class="skills-evidence-caption">Interactive tables, comparisons, and estimates</span><strong>International Student Financial Dashboard</strong></span><span class="evidence-arrow" aria-hidden="true">↗</span></a></article>
+</div></section>
 <section class="split wrap" id="about" aria-labelledby="about-title">
   <div class="about-story">
     <h2 id="about-title">Hi, I’m Anushka.</h2>
