@@ -24,45 +24,50 @@
   grid-template-columns: minmax(150px, 1fr) auto 44px;
   gap: 1.4rem;
 }
+/* A small sun and moon talisman, drawn for the portfolio. */
 .theme-toggle {
+  position: relative;
   display: grid;
   place-items: center;
   width: 44px;
   height: 44px;
   padding: 0;
-  border: 1px solid #d4aa6955;
+  border: 0;
   border-radius: 50%;
-  background: #e8b76c08;
-  color: #eac48a;
+  background: transparent;
+  color: #edc484;
   cursor: pointer;
-  transition: border-color .3s ease, background .3s ease;
+  isolation: isolate;
+  -webkit-tap-highlight-color: transparent;
 }
-.theme-toggle:hover { border-color: currentColor; background: #e8b76c18; }
-.theme-toggle:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
-.theme-orb {
-  position: relative;
-  display: block;
-  width: 17px;
-  height: 17px;
-  border: 1px solid currentColor;
-  border-radius: 50%;
-  overflow: hidden;
-  transform: rotate(-35deg);
-  transition: transform .6s var(--solar-ease, cubic-bezier(.2,.75,.25,1));
-}
-.theme-orb::after {
+.theme-toggle::before {
   content: "";
   position: absolute;
-  width: 100%;
-  height: 100%;
+  z-index: -1;
+  inset: -6px;
+  pointer-events: none;
   border-radius: 50%;
-  background: currentColor;
-  left: 44%;
-  transition: left .6s var(--solar-ease, cubic-bezier(.2,.75,.25,1));
+  background: radial-gradient(circle, #f2bc5d28, #dc8f2610 38%, transparent 70%);
+  opacity: .7;
+  transform: scale(.9);
+  transition: opacity .6s ease, transform .8s ease;
 }
-[data-theme="light"] .theme-orb { transform: rotate(35deg); }
-[data-theme="light"] .theme-orb::after { left: -44%; }
-[data-theme="light"] .theme-toggle { color: #845c2d; border-color: #8c642f45; }
+.theme-toggle:hover::before, .theme-toggle:focus-visible::before { opacity: 1; transform: scale(1.3); }
+.theme-toggle:focus-visible { outline: 1px solid #d3a262; outline-offset: 5px; }
+.celestial-emblem { width: 43px; height: 43px; overflow: visible; filter: drop-shadow(0 0 4px #e7ac4a40); }
+.celestial-sun, .celestial-moon { transform-origin: 32px 32px; transition: opacity .65s ease, transform .85s cubic-bezier(.2,.75,.25,1); }
+.celestial-sun { opacity: 0; transform: rotate(-65deg) scale(.55); }
+.celestial-moon { opacity: 1; transform: rotate(-9deg) scale(.94); }
+[data-theme="light"] .celestial-sun { opacity: 1; transform: rotate(0) scale(1); }
+[data-theme="light"] .celestial-moon { opacity: 0; transform: rotate(50deg) scale(.55); }
+[data-theme="light"] .celestial-emblem { filter: drop-shadow(0 1px 1px #ad783a35); }
+[data-theme="light"] .theme-toggle::before { background: radial-gradient(circle, #db9b3c26, transparent 68%); }
+.sun-rays { transform-origin: 32px 32px; transition: transform 1.8s cubic-bezier(.2,.75,.25,1); }
+.theme-toggle:hover .sun-rays { transform: rotate(22.5deg); }
+.moon-star { transform-origin: 46px 21px; transition: transform .9s ease; }
+.theme-toggle:hover .moon-star { transform: rotate(90deg); }
+.celestial-turn::before { animation: celestial-bloom .9s ease-out; }
+@keyframes celestial-bloom { 0% { opacity: 1; transform: scale(.65); } 65% { opacity: .65; transform: scale(1.7); } 100% { opacity: .7; transform: scale(.9); } }
 [data-theme="light"] .site-header {
   background: #faf6eeae;
   border-bottom-color: #b18b5740;
@@ -111,5 +116,5 @@ html[lang="en"][data-theme="light"] .landing .landing-content .signature-name {
   .theme-toggle { grid-column: 2; grid-row: 1; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .theme-orb, .theme-orb::after { transition: none; }
+  .celestial-sun, .celestial-moon, .sun-rays, .moon-star, .theme-toggle::before { transition: none; animation: none; }
 }
