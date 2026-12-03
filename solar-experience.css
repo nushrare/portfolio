@@ -8,6 +8,7 @@ html { scroll-behavior: smooth; }
   background: #160e0c;
 }
 .landing .aura {
+  z-index: -3;
   inset: -8%;
   background:
     radial-gradient(ellipse at 50% 47%, #b7793440 0%, #64391e25 34%, transparent 62%),
@@ -26,7 +27,7 @@ html { scroll-behavior: smooth; }
 }
 .solar-aperture {
   position: absolute;
-  z-index: -1;
+  z-index: -2;
   width: clamp(300px, 49vw, 760px);
   aspect-ratio: 1;
   left: 50%;
@@ -136,7 +137,7 @@ html[lang="en"] .landing .landing-content .signature-name {
 }
 .project-feature .preview-anuraga img {
   width: 31%; height: 79%; object-fit: contain;
-  border-radius: 0;
+  border-radius: 14% / 7%;
   filter: drop-shadow(0 20px 16px #05000255);
   transform: translateY(-4%) rotate(-7deg);
   transition: transform .85s var(--solar-ease), filter .85s ease;
