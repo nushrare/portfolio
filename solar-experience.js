@@ -1,20 +1,16 @@
 (() => {
   const hero = document.querySelector('.landing');
+  if (!hero) return;
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   const finePointer = matchMedia('(hover: hover) and (pointer: fine)');
-  const aperture = document.createElement('div');
-  aperture.className = 'solar-aperture';
-  aperture.setAttribute('aria-hidden', 'true');
   const atmosphere = document.createElement('div');
   atmosphere.className = 'solar-atmosphere';
   atmosphere.setAttribute('aria-hidden', 'true');
-  hero.prepend(aperture, atmosphere);
-  const lotusDust = document.querySelector('.lotus-dust');
-  for (let index = 0; index < 18; index += 1) {
-    const mote = document.createElement('span');
-    mote.style.cssText = `--x:${(index * 31) % 100}%;--drift:${index % 2 ? -9 : 9}px;--duration:${3.5 + index % 5 * .6}s;--delay:-${index * .41}s;--size:${index % 5 === 0 ? 2 : 1}px`;
-    lotusDust.append(mote);
-  }
+  hero.prepend(atmosphere);
+  const header = document.querySelector('.site-header');
+  const measureHeader = () => document.documentElement.style.setProperty('--nav-height', `${header.getBoundingClientRect().height}px`);
+  measureHeader();
+  if ('ResizeObserver' in window) new ResizeObserver(measureHeader).observe(header);
 
   for (let index = 0; index < 28; index += 1) {
     const dust = document.createElement('span');

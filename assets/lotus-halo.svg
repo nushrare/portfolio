@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 128" fill="none">
+  <defs>
+    <linearGradient id="petal" x1="55" y1="18" x2="112" y2="110" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffebbb"/>
+      <stop offset=".34" stop-color="#dfb36c"/>
+      <stop offset=".7" stop-color="#93602e"/>
+      <stop offset="1" stop-color="#edc78b"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="90" y1="18" x2="90" y2="111" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff0c9"/>
+      <stop offset="1" stop-color="#c18b48"/>
+    </linearGradient>
+    <linearGradient id="side" x1="30" y1="53" x2="90" y2="110" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d9a85d" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#b7813c" stop-opacity=".08"/>
+    </linearGradient>
+  </defs>
+  <g stroke="url(#edge)" stroke-width=".9" stroke-linejoin="round">
+    <path vector-effect="non-scaling-stroke" d="M90 108C50 111 22 88 13 59C48 59 77 73 90 108Z" fill="url(#side)"/>
+    <path vector-effect="non-scaling-stroke" d="M90 108C130 111 158 88 167 59C132 59 103 73 90 108Z" fill="url(#side)"/>
+    <path vector-effect="non-scaling-stroke" d="M90 105C57 96 41 70 43 36C73 48 91 70 90 105Z" fill="url(#side)"/>
+    <path vector-effect="non-scaling-stroke" d="M90 105C123 96 139 70 137 36C107 48 89 70 90 105Z" fill="url(#side)"/>
+    <path vector-effect="non-scaling-stroke" d="M90 105C64 84 66 47 90 15C114 47 116 84 90 105Z" fill="url(#petal)" fill-opacity=".15"/>
+    <path vector-effect="non-scaling-stroke" d="M90 108C61 111 38 98 28 80C56 77 77 86 90 108Z" fill="url(#petal)" fill-opacity=".2"/>
+    <path vector-effect="non-scaling-stroke" d="M90 108C119 111 142 98 152 80C124 77 103 86 90 108Z" fill="url(#petal)" fill-opacity=".2"/>
+  </g>
+  <g stroke="url(#edge)" stroke-width=".55" stroke-linecap="round" opacity=".55">
+    <path vector-effect="non-scaling-stroke" d="M90 102V32M85 94C77 77 77 60 86 39M95 94C103 77 103 60 94 39"/>
+    <path vector-effect="non-scaling-stroke" d="M81 99C65 85 55 67 49 48M99 99C115 85 125 67 131 48"/>
+    <path vector-effect="non-scaling-stroke" d="M76 104C55 98 39 86 24 69M104 104C125 98 141 86 156 69"/>
+    <path vector-effect="non-scaling-stroke" d="M72 105C59 99 49 92 38 86M108 105C121 99 131 92 142 86"/>
+  </g>
+  <path vector-effect="non-scaling-stroke" d="M70 114Q90 119 110 114" stroke="url(#edge)" stroke-width=".7" stroke-linecap="round" opacity=".65"/>
+</svg>
