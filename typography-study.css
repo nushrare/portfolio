@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Manrope:wght@400;500;600&display=swap');
+html[data-type-study]:not([data-type-study="original"]) {--sans:'Manrope',Arial,sans-serif;--study-display:'Cormorant Garamond',Georgia,serif;--study-weight:500;}
+html[data-type-study="soft"][data-type-study] {--study-display:'Fraunces',Georgia,serif;--study-weight:400;}
+html[data-type-study="studio"][data-type-study] {--study-display:'Manrope',Arial,sans-serif;--study-weight:500;}
+html[data-type-study]:not([data-type-study="original"]) body {font-family:var(--sans);font-weight:400;}
+html[data-type-study]:not([data-type-study="original"]) .landing .landing-content .signature-name {font-family:var(--study-display);font-weight:var(--study-weight);font-size:clamp(1.25rem,6.6vw,9rem);letter-spacing:.025em;line-height:1.13;text-shadow:none;}
+html[data-type-study="soft"] .landing .landing-content .signature-name {font-size:clamp(1.15rem,5.6vw,8rem);text-transform:none;letter-spacing:-.035em;}
+html[data-type-study="studio"] .landing .landing-content .signature-name {font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;}
+html[data-type-study]:not([data-type-study="original"]) :is(.section-top h2,.split h2,.contact-inner h2,.toolkit-heading h2),html[data-type-study]:not([data-type-study="original"]) #about h2 {font-family:var(--study-display);font-size:clamp(2.5rem,4.6vw,5rem);font-weight:var(--study-weight);letter-spacing:-.025em;line-height:1.08;}
+html[data-type-study="studio"] :is(.section-top h2,.split h2,.contact-inner h2,.toolkit-heading h2),html[data-type-study="studio"] #about h2 {font-size:clamp(2rem,3.5vw,3.7rem);letter-spacing:-.05em;}
+html[data-type-study]:not([data-type-study="original"]) :is(.project-feature h3,.project-grid h4) {font-family:var(--study-display);font-weight:var(--study-weight);letter-spacing:-.02em;line-height:1.12;}
+html[data-type-study]:not([data-type-study="original"]) .landing-role {font-family:var(--sans);font-size:clamp(.8rem,1.05vw,1rem);font-weight:500;letter-spacing:.055em;line-height:1.7;}
+html[data-type-study]:not([data-type-study="original"]) .landing-intro {font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:500;font-size:clamp(1.2rem,1.8vw,1.7rem);max-width:32ch;line-height:1.35;margin:.7rem auto 0;}
+html[data-type-study]:not([data-type-study="original"]) .about-story > .large {font-family:var(--study-display);font-size:clamp(1.65rem,2.5vw,2.7rem);font-weight:400;line-height:1.3;letter-spacing:-.015em;max-width:32ch;margin-block:1.5rem 2rem;}
+html[data-type-study]:not([data-type-study="original"]) :is(.about-copy p,.about-elsewhere p) {font-family:var(--sans);font-size:clamp(.95rem,1.1vw,1.1rem);font-weight:400;line-height:1.85;max-width:58ch;}
+html[data-type-study]:not([data-type-study="original"]) .about-elsewhere h3 {font-family:var(--sans);font-weight:500;font-size:.78rem;letter-spacing:.09em;text-transform:uppercase;}
+html[data-type-study]:not([data-type-study="original"]) :is(.site-header nav a,.tool-name,.skills-services strong) {font-family:var(--sans);font-weight:500;}
+.type-study-panel {position:fixed;z-index:2000;bottom:18px;left:50%;transform:translateX(-50%);width:min(850px,calc(100% - 28px));padding:14px 18px;border:1px solid #b9905870;border-radius:14px;background:#f8f0e9f5;color:#38271f;box-shadow:0 8px 40px #10080838;font:12px/1.5 'Manrope',Arial,sans-serif;backdrop-filter:blur(18px);box-sizing:border-box;}
+.type-study-top {display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:9px;}
+.type-study-top strong {font-size:11px;text-transform:uppercase;letter-spacing:.1em;font-weight:600;}
+.type-study-top nav {display:flex;gap:14px;}
+.type-study-top a {color:inherit;text-decoration:underline;text-underline-offset:3px;font-size:11px;}
+.type-study-options {display:flex;flex-wrap:wrap;gap:6px;}
+.type-study-options button {min-height:34px;border:1px solid #b9905855;border-radius:7px;padding:5px 12px;background:none;color:inherit;font:inherit;cursor:pointer;}
+.type-study-options button[aria-pressed="true"] {background:#503225;color:#fff6e9;border-color:#503225;}
+.type-study-options button:focus-visible {outline:2px solid #8c3b57;outline-offset:2px;}
+.type-study-note {margin:8px 0 0;font-size:11px;opacity:.8;}
+body {padding-bottom:180px;}
+@media(max-width:540px){.type-study-panel{bottom:8px;padding:10px 12px;}.type-study-top{gap:.4rem;}.type-study-options{gap:5px;}.type-study-options button{padding:5px 9px;font-size:11px;}.type-study-note{font-size:10px;}.type-study-top strong{font-size:9px;}html[data-type-study]:not([data-type-study="original"]) .landing-intro{max-width:25ch;}html[data-type-study]:not([data-type-study="original"]) .landing-content{padding-bottom:3rem;}}

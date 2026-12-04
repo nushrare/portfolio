@@ -1,19 +1,11 @@
-# Ms. Anushka Jain — portfolio
+# Anushka Jain — portfolio
 
-A plain HTML, CSS and JavaScript portfolio. No build step or dependencies.
-Open index.html directly, or run `python3 -m http.server 8000` from this folder
-and visit http://localhost:8000.
+Static bilingual portfolio. Current entry points: `index.html` and `hindi.html`.
+No build step is needed. Preview with `python3 -m http.server 8000`.
 
-- `index.html` holds the page structure, project stories and biography.
-- `styles.css` holds layout, type and the three palettes. It follows the device's light/dark setting.
-- `site.js` holds the optional links, local preferences and check-in demo.
-- `assets/` holds the vector artwork and can hold an approved public résumé PDF.
+GitHub Pages serves the root of `review/landing-navigation` at https://nushrare.github.io/portfolio/ .
+The December 2026 refresh includes separate project, expertise, about, contact and case-study destinations.
 
-Before publishing: review the bio, choose the visual direction, replace project
-placeholders with verified work, and fill in the public links in site.js. Keep
-private documents out of the repository. A contact form that sends mail needs a
-backend or a form service; an email link needs neither.
-
-To host on GitHub Pages, upload the contents of this folder to the repository root
-(including .nojekyll). In repository Settings → Pages, select Deploy from a branch,
-then main and /(root). Review the deployed URL when Pages finishes.
+The pre-refresh site is preserved by the `backup/before-portfolio-refresh-20261203` branch.
+To roll back the release, restore that tree in a new commit on the deployment branch.
+Source research, local audit notes, screenshots and private working files are not part of this release.

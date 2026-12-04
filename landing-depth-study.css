@@ -1,0 +1,46 @@
+/* Local-only landing refinement. Interior typography and artwork motion stay intact. */
+html[data-type-study="hybrid"][data-type-study][lang] .landing .landing-content .signature-name {
+  font-weight:700;
+  letter-spacing:.02em;
+  text-shadow:0 3px 28px rgba(8,10,14,.82);
+}
+html[data-type-study="hybrid"][data-type-study][lang][data-theme="light"] .landing .landing-content .signature-name {
+  text-shadow:0 2px 30px #f8f0e1;
+}
+html[data-type-study="hybrid"][data-type-study][lang] .landing-role {
+  font-weight:600;
+  margin-top:1.2rem;
+  line-height:1.6;
+  letter-spacing:.04em;
+}
+html[data-type-study="hybrid"][data-type-study][lang] .landing-intro {
+  font-family:'Cormorant Garamond',Georgia,serif;
+  font-style:italic;
+  font-weight:500;
+  font-size:clamp(1.15rem,1.55vw,1.45rem);
+  line-height:1.4;
+  margin-top:.45rem;
+}
+html[data-type-study="hybrid"][data-type-study][lang] .landing .secondary {margin-top:1.5rem;}
+html[data-type-study="hybrid"][data-type-study][lang] .living-lotus {
+  mask-image:radial-gradient(ellipse 48% 14% at 50% 45%,#000e 0%,#000f 72%,#000 100%);
+  -webkit-mask-image:radial-gradient(ellipse 48% 14% at 50% 45%,#000e 0%,#000f 72%,#000 100%);
+}
+@media(max-width:540px){
+  html[data-type-study="hybrid"][data-type-study][lang] .landing-role{margin-top:1rem;letter-spacing:.025em;}
+  html[data-type-study="hybrid"][data-type-study][lang] .landing-intro{font-size:1.15rem;margin-top:.45rem;}
+  html[data-type-study="hybrid"][data-type-study][lang] .living-lotus{
+    mask-image:radial-gradient(ellipse 48% 17% at 50% 31%,#000e 0%,#000f 72%,#000 100%);
+    -webkit-mask-image:radial-gradient(ellipse 48% 17% at 50% 31%,#000e 0%,#000f 72%,#000 100%);
+  }
+}
+/* Restore the published size hierarchy while retaining the selected typefaces. */
+html[data-type-study="hybrid"][data-type-study][lang] .landing .landing-content .signature-name {font-size:clamp(1.7rem,7.2vw,11rem);}
+html[data-type-study="hybrid"][data-type-study][lang] .landing-role {font-size:clamp(.95rem,1.4vw,1.3rem);}
+html[data-type-study="hybrid"][data-type-study][lang] .section-top h2 {font-size:clamp(2rem,4.2vw,4.3rem);}
+html[data-type-study="hybrid"][data-type-study][lang] #about h2 {font-size:clamp(2.25rem,5vw,4.25rem);}
+html[data-type-study="hybrid"][data-type-study][lang] .about-story > .large {font-size:clamp(1.2rem,2.4vw,1.65rem);}
+html[data-type-study="hybrid"][data-type-study][lang] .about-copy p {font-size:1rem;}
+html[data-type-study="hybrid"][data-type-study][lang] .contact-inner h2 {font-size:clamp(2rem,4.5vw,3.55rem);}
+html[data-type-study="hybrid"][data-type-study][lang] .project-feature h3 {font-size:clamp(2.7rem,5.5vw,6rem);}
+html[data-type-study="hybrid"][data-type-study][lang] .project-grid h4 {font-size:clamp(1.25rem,1.8vw,1.8rem);}
