@@ -1,5 +1,6 @@
 {
-  "release": "portfolio-20261205-final",
-  "previous_deployment": "8e59eba7f66d54cc1f509e4e71575bc0f977dbc5",
-  "pages": 24
+  "release": "portfolio-20261205-reviewed-voice",
+  "previous_deployment": "6b4eced045d1652e334ec41c9fa9c631743ef35e",
+  "pages": 24,
+  "selected_banner_sha256": "0cfd44f8c1c3e24acd39dd95f7b0b9e88839d5a07ee676aed7de36d82f67d6b9"
 }

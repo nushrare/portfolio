@@ -42,25 +42,4 @@
   let resize=0;addEventListener('resize',()=>{cancelAnimationFrame(resize);resize=requestAnimationFrame(build);},{passive:true});original.querySelector('img')?.addEventListener('load',build);build();
  }
 
- const audio=document.querySelector('#anushka-voice'),dock=document.querySelector('.voice-dock'),button=document.querySelector('[data-voice-toggle]'),entry=document.querySelector('#voice-entry');
- if(!audio||!dock||!button||!entry)return;
- document.documentElement.classList.add('voice-ready');
- const label=button.querySelector('[data-voice-label]'),icon=button.querySelector('[data-voice-icon]'),detail=button.querySelector('[data-voice-detail]'),status=document.querySelector('#voice-status');
- const text={play:hi?'Her की आवाज़ सुनें':'Listen to Her',pause:hi?'आवाज़ रोकें':'Pause Her voice',resume:hi?'फिर से सुनें':'Resume Her voice',replay:hi?'दोबारा सुनें':'Replay Her voice',failed:hi?'रिकॉर्डिंग अभी नहीं चल सकी। फिर से कोशिश करें।':'The recording could not start. Try the play control.'};
- let failed=false;
- const sync=()=>{const playing=!audio.paused&&!audio.ended;label.textContent=failed?(hi?'आवाज़ फिर से चलाएँ':'Try Her voice again'):playing?text.pause:audio.ended?text.replay:audio.currentTime>0?text.resume:text.play;button.setAttribute('aria-label',label.textContent);button.setAttribute('aria-pressed',String(playing));icon.innerHTML=playing?'<path d="M6 4h4v16H6zm8 0h4v16h-4z" fill="currentColor"/>':'<path d="m7 4 13 8-13 8z" fill="currentColor"/>';detail.textContent=hi?'मूल परिचय · English':'Recorded introduction · English';};
- const mobileLabel=button.querySelector('[data-voice-mobile-label]');const syncMobile=()=>{if(mobileLabel)mobileLabel.textContent=failed?(hi?'फिर कोशिश करें':'Retry'):!audio.paused&&!audio.ended?(hi?'रोकें':'Pause'):audio.ended?(hi?'फिर सुनें':'Replay'):audio.currentTime>0?(hi?'फिर सुनें':'Resume'):(hi?'सुनें':'Play');};['play','pause','ended','loadedmetadata','error'].forEach(e=>audio.addEventListener(e,syncMobile));syncMobile();
- const play=async()=>{failed=false;try{await audio.play();status.textContent='';}catch(error){failed=true;status.textContent=text.failed;}sync();syncMobile();};
- button.addEventListener('click',()=>{if(audio.paused||audio.ended){if(audio.ended)audio.currentTime=0;play();}else audio.pause();});
- ['play','pause','ended','loadedmetadata'].forEach(e=>audio.addEventListener(e,sync));audio.addEventListener('error',()=>{failed=true;status.textContent=text.failed;sync();});
- const enter=(withVoice)=>{try{sessionStorage.setItem('portfolio-voice-entry','seen');}catch(error){}entry.close();dock.hidden=false;if(withVoice)play();else audio.pause();document.querySelector('.portrait-lettering a')?.focus({preventScroll:true});};
- entry.querySelector('[data-enter-voice]').addEventListener('click',()=>enter(true));entry.querySelector('[data-enter-silent]').addEventListener('click',()=>enter(false));entry.addEventListener('cancel',event=>{event.preventDefault();enter(false);});
- entry.addEventListener('keydown',event=>{if(event.key!=='Tab')return;const first=entry.querySelector('[data-enter-voice]'),last=entry.querySelector('[data-enter-silent]');if(event.shiftKey&&document.activeElement===first){event.preventDefault();last.focus();}else if(!event.shiftKey&&document.activeElement===last){event.preventDefault();first.focus();}});
- let seen=false;try{seen=sessionStorage.getItem('portfolio-voice-entry')==='seen';}catch(error){}
- const reviewEntry=new URLSearchParams(location.search).get('voice')==='choose';
- if(reviewEntry||(!seen&&(!location.hash||location.hash==='#about'))){dock.hidden=true;entry.showModal();}else dock.hidden=false;
-
- const footer=document.querySelector('.closing-footer');
- if(footer){let pending=false;const place=()=>{pending=false;const bottom=parseFloat(getComputedStyle(dock).bottom)||16;const lift=Math.max(0,innerHeight-footer.getBoundingClientRect().top-bottom+12);dock.style.setProperty('--voice-footer-lift',lift.toFixed(2)+'px');};const queue=()=>{if(!pending){pending=true;requestAnimationFrame(place);}};['scroll','resize','pageshow','load'].forEach(e=>addEventListener(e,queue,{passive:true}));new ResizeObserver(queue).observe(footer);place();}
- addEventListener('pagehide',()=>audio.pause());sync();
 })();
