@@ -1,0 +1,34 @@
+body[data-page="expertise"] .skills-studio{max-width:1280px;padding-block:2.5rem;border-top:0}
+body[data-page="expertise"] #skills-title{font:600 clamp(1.8rem,3vw,2.6rem)/1.15 var(--sans);letter-spacing:-.04em;margin:0}
+body[data-page="expertise"] .toolkit-heading{align-items:center;gap:1.5rem;margin:0 0 2rem}
+body[data-page="expertise"] .toolkit-actions{display:flex;gap:0}
+body[data-page="expertise"] .skills-resume{font:inherit;font-size:.9rem;padding:.6rem 0;color:var(--ink)}
+body[data-page="expertise"] .toolkit-filters{display:flex;flex-wrap:wrap;gap:.7rem;margin:0 0 2.5rem}
+body[data-page="expertise"] .toolkit-filters button{border:1px solid var(--line);border-radius:2rem;background:transparent;color:var(--ink);padding:.7rem 1.1rem;font:inherit;font-size:.9rem;line-height:1.3;min-height:44px;text-decoration:none;transition:background .2s,color .2s,border-color .2s}
+body[data-page="expertise"] .toolkit-filters button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+body[data-page="expertise"] .toolkit-filters button:hover{border-color:var(--accent)}
+body[data-page="expertise"] .toolkit-layout{display:block;border-top:0;padding:0}
+body[data-page="expertise"] .skills-services{padding:0 0 2.5rem;border-bottom:1px solid var(--line);margin-bottom:2.5rem}
+body[data-page="expertise"] .skills-services h3{font:600 1.1rem/1.4 var(--sans);color:var(--ink);margin:0 0 1rem}
+body[data-page="expertise"] .skills-services ul{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1rem;padding:0;margin:0;list-style:none}
+body[data-page="expertise"] .skills-services li{padding:1.15rem;border:1px solid var(--line);border-radius:.85rem;margin:0;min-width:0}
+body[data-page="expertise"] .skills-services strong{display:block;font:600 1rem/1.4 var(--sans);margin:0 0 .6rem;color:var(--ink)}
+body[data-page="expertise"] .skills-services span{display:block;font:.85rem/1.65 var(--sans);color:var(--muted)}
+body[data-page="expertise"] .toolkit-collection{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem}
+body[data-page="expertise"] .toolkit-group{display:block;padding:1.4rem;border:1px solid var(--line);border-radius:.85rem;min-width:0;max-width:none}
+body[data-page="expertise"] .toolkit-group h3{font:600 1.1rem/1.4 var(--sans);text-transform:none;letter-spacing:-.02em;color:var(--ink);margin:0 0 1.25rem}
+body[data-page="expertise"] .tool-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;list-style:none;padding:0;margin:0;width:auto;animation:none;transform:none}
+body[data-page="expertise"] .tool-item{display:flex;flex-direction:row;align-items:center;justify-content:flex-start;text-align:left;gap:.7rem;min-width:0;padding:.25rem 0}
+body[data-page="expertise"] .tool-logo{display:grid;flex:0 0 42px;place-items:center;width:42px;height:42px;animation:none!important;filter:none;transform:none}
+body[data-page="expertise"] .tool-logo img{width:36px;height:36px;max-width:100%;object-fit:contain}
+body[data-page="expertise"] .tool-monogram,body[data-page="expertise"] .tool-adobe-ai{width:36px;height:36px;font-size:19px}
+body[data-page="expertise"] .tool-name{font:500 .85rem/1.4 var(--sans);color:var(--ink);overflow-wrap:anywhere}
+body[data-page="expertise"] [data-tool-group="data"],body[data-page="expertise"] .toolkit-methods{grid-column:1/-1}
+body[data-page="expertise"] [data-tool-group="data"] .tool-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+body[data-page="expertise"] .method-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.7rem;list-style:none;margin:0;padding:0}
+body[data-page="expertise"] .method-grid li{display:flex;align-items:center;padding:.65rem .8rem;border:1px solid var(--line);border-radius:.5rem;min-width:0;font:.85rem/1.45 var(--sans);color:var(--ink)}
+body[data-page="expertise"] .skills-studio [hidden]{display:none!important}
+body[data-page="expertise"] .toolkit-filters button:focus-visible,body[data-page="expertise"] .skills-resume:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+@media(max-width:1000px){body[data-page="expertise"] .skills-services ul{grid-template-columns:repeat(3,minmax(0,1fr))}body[data-page="expertise"] .tool-grid{grid-template-columns:repeat(2,minmax(0,1fr))}body[data-page="expertise"] .method-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:650px){body[data-page="expertise"] .toolkit-heading{align-items:flex-start;flex-wrap:wrap;gap:1rem}body[data-page="expertise"] .skills-services ul{grid-template-columns:1fr}body[data-page="expertise"] .toolkit-collection{grid-template-columns:1fr}body[data-page="expertise"] .toolkit-group{padding:1rem}body[data-page="expertise"] .method-grid,body[data-page="expertise"] [data-tool-group="data"] .tool-grid{grid-template-columns:repeat(2,minmax(0,1fr))}body[data-page="expertise"] .toolkit-filters{gap:.5rem;margin-bottom:2rem}body[data-page="expertise"] .toolkit-filters button{font-size:.8rem;padding:.6rem .9rem}body[data-page="expertise"] .skills-services{padding-bottom:2rem;margin-bottom:2rem}}
+@media(prefers-reduced-motion:reduce){body[data-page="expertise"] .toolkit-filters button{transition:none}}

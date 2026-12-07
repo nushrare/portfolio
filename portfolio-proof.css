@@ -1,0 +1,22 @@
+/* Scoped to the three source-reviewed case studies. Shared portfolio styles stay intact. */
+.case-proof .case-article{min-width:0}
+.case-proof .proof-gallery,.case-proof .evidence-gallery:not(.phones){grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+.case-proof .evidence-gallery>figure:only-child{max-width:44rem;grid-column:1/-1;width:100%}
+.case-proof .evidence-gallery img{display:block;width:100%;height:auto;max-height:25rem;object-fit:contain}
+.case-proof .case-hero-art.landscape img{display:block;max-height:23rem;width:100%;height:auto;object-fit:contain}
+.case-proof .proof-films{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem;align-items:start}
+.case-proof .proof-film{margin:0;min-width:0}
+.case-proof .proof-film h3{min-height:3em}
+.case-proof .proof-film video{display:block;width:100%;height:auto;background:#111;border:1px solid var(--line);border-radius:.85rem}
+.case-proof .proof-film figcaption{font-size:.76rem;line-height:1.75;color:var(--muted);margin-top:.8rem}
+.case-proof .proof-film figcaption a{display:inline-block;min-height:44px;padding-block:.5rem}
+.case-proof .case-end button{border:0;background:none;color:var(--ink);font:inherit;text-decoration:underline;text-underline-offset:.2em;cursor:pointer;min-height:44px}
+.case-proof :is(a,button,summary,video):focus-visible{outline:2px solid var(--accent);outline-offset:5px}
+.case-proof :is(p,figcaption,dd){overflow-wrap:break-word}
+@media(max-width:700px){
+ .case-proof .proof-films{grid-template-columns:minmax(0,1fr);gap:2rem}
+ .case-proof .proof-film h3{min-height:0}
+ .case-proof .proof-gallery,.case-proof .evidence-gallery:not(.phones){grid-template-columns:minmax(0,1fr)}
+ .case-proof .evidence-gallery img{max-height:24rem}
+ .case-proof .case-title{overflow-wrap:break-word}
+}

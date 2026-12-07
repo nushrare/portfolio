@@ -36,7 +36,7 @@
 
  links.forEach(a=>a.addEventListener('click',()=>{if(small.matches)disclosure.open=false;}));
  document.querySelectorAll('.project-case-link').forEach(a=>a.addEventListener('click',()=>{try{sessionStorage.setItem('portfolio-return-filter',new URL(location.href).searchParams.get('filter')||'all');}catch{}}));
- document.querySelectorAll('.back-projects').forEach(a=>{try{const f=sessionStorage.getItem('portfolio-return-filter');if(['all','design','development','favourites'].includes(f)){const u=new URL(a.href);u.searchParams.set('filter',f);a.href=u.href;}}catch{}});
+ document.querySelectorAll('.back-projects').forEach(a=>{try{const f=sessionStorage.getItem('portfolio-return-filter');if(['all','design','development','3d','favourites'].includes(f)){const u=new URL(a.href);u.searchParams.set('filter',f);a.href=u.href;}}catch{}});
  const dialog=document.querySelector('.case-lightbox');if(!dialog)return;
  let trigger;
  const image=dialog.querySelector('img'),stage=dialog.querySelector('.zoom-stage'),zoom=dialog.querySelector('[data-zoom]');

@@ -1,1 +1,734 @@
-[{"lang":"en","title":"ANURAGA","url":"projects.html#project-anuraga","text":"UX/UI · Development · Individual ANURAGA A relationship health and communication concept, brought into a working browser prototype. Read case study → Live demo ↗"},{"lang":"en","title":"Safeway","url":"projects.html#project-safeway","text":"UX/UI · Team project Safeway A transit companion concept connecting disruption information, accessible choices, and clearer next steps. Read case study →"},{"lang":"en","title":"Interactive International Student Financial Dashboard","url":"projects.html#project-dashboard","text":"Development · Individual Interactive International Student Financial Dashboard Search and compare sample study costs, estimate a budget, and add a temporary table entry. Read case study → Live demo ↗"},{"lang":"en","title":"The Cost of Being an International Student","url":"projects.html#project-cost-story","text":"Development · Individual The Cost of Being an International Student A personal four-year study-cost estimate explored through charts, filters, and CAD/INR views. Read case study → Live demo ↗"},{"lang":"en","title":"Checkless","url":"projects.html#project-checkless","text":"UX/UI & interaction design · Team project Checkless A convertible smartwatch/keychain and companion app concept, designed as a team project. Read case study →"},{"lang":"en","title":"Craigslist Website Redesign","url":"projects.html#project-craigslist","text":"UX/UI & interaction design · Team project Craigslist Website Redesign A team information-architecture redesign informed by surveys and think-aloud testing. Read case study →"},{"lang":"en","title":"Skills & services","url":"expertise.html#skills","text":"Skills & services Résumé ↗ Design & motion F Figma Ai Illustrator Ps Photoshop Ae After Effects M Maya C Canva P Processing Code & build 5 HTML 3 CSS JS JavaScript B Bootstrap GH GitHub J Java jQ jQuery ↔ AJAX N Node.js Py Python C++ C++ Data & APIs ▥ Chart.js ▦ DataTables { } JSON ⇄ API integration UX & interaction UX research Usability testing Surveys & think-aloud testing Information architecture Sitemaps User flows Personas Journey maps Cognitive ergonomics Interaction design Information design Interface design Visual design Wireframing Prototyping Accessibility Technical drawing"},{"lang":"en","title":"Skills in practice","url":"expertise.html","text":"Skills in practice Information architecture → ANURAGA sitemap Front-end development → Check-in flow Journey mapping → Safeway scenarios Interaction design → Disruption and rerouting JavaScript & DataTables → Dynamic comparison Chart.js → Connected data views"},{"lang":"en","title":"Meet Anushka","url":"meet.html#about","text":"Meet Anushka A Little Closer ↓"},{"lang":"en","title":"The Mind. The Vision. The Executive Director.","url":"meet.html#story","text":"Meet the Multitudes The Mind. The Vision. The Executive Director. The Designer. The Developer. The Model. The Curator. The Orator. Anushka is a multidisciplinary designer and developer working across UI/UX, research, information architecture, interaction and interface design, visual communication, prototyping, and front-end development. Modelling, content creation, and public speaking are equally celebrated parts of her creative practice."},{"lang":"en","title":"From Home, Into Her Own.","url":"meet.html#journey","text":"Anushka, beyond the introduction. 01 / Her Journey From Home, Into Her Own. Originally from Mumbai, India, Anushka is now based in Toronto, Canada."},{"lang":"en","title":"Code Was the Beginning.","url":"meet.html#code","text":"< / > AJ ✧ 02 / The Thread Through Her Work Code Was the Beginning. Her studies began in Computer Science at Toronto Metropolitan University before she chose Interaction Design at George Brown Polytechnic. Her portfolio spans mobile app prototypes, collaborative interface projects, and interactive data experiences. She works with both the visual structure of an interface and the front-end behaviour that makes it respond."},{"lang":"en","title":"Beyond the Screen","url":"meet.html#beyond","text":"03 / Presence & Expression Beyond the Screen The Model. The Muse. The Orator. Alongside her design discipline, Anushka’s practice extends into high-fashion, symbolic expression, public speaking, and stage presence. Explore the moments"},{"lang":"en","title":"Modelling & Runways","url":"meet.html#modelling","text":"Mullai Handloom Dress Global Launch, 2025, UofT Select the image to enlarge. Modelling & Runways Alongside her design practice, Anushka specializes in high-fashion, runway, and editorial modelling. Her modelling portfolio records appearances at The Miss Canada Nation Universe in April 2023, The Vanguard International at The Well in 2024 and the global launch of Mullai Handloom Dresses at the University of Toronto in 2025. Explore Her Modelling Portfolio ↗"},{"lang":"en","title":"Voice & Recognition","url":"meet.html#awards","text":"Anushka, speaking before an audience. Voice & Recognition “I enjoy speaking to a room as much as designing for someone on the other side of a screen.” 2023 TEDx TMU Ambassador Award Toronto Metropolitan University 2023 Top 20 — Toastmasters TEDx TMU Public Speaking Competition Toronto Metropolitan University 2024 Canva 100 Designs Achievement Certificate Canva"},{"lang":"en","title":"Let’s work together.","url":"contact.html#contact","text":"Let’s work together. For design and development opportunities, creative direction, and collaborations, email me directly. Write to me First name Last name Email Message Opens your email app with your message ready to send. Email LinkedIn GitHub Instagram"},{"lang":"en","title":"ANURAGA","url":"anuraga.html#overview","text":"← Back to projects Interaction design · Front-end development ANURAGA A relationship health and communication app A quieter first step before a difficult conversation. I took a relationship communication concept from a project plan and mobile visual designs into a working browser prototype, centred on recognising a feeling and naming a need. Open live demo ↗ Skills & services → Browser prototype; deeper insight features remain concepts. My contribution Individual project · Design and front-end development Scope Interface Development 1 · Fall 2025 Tools HTML, CSS, JavaScript, Bootstrap Deliverable Browser prototype; deeper insight features remain concepts."},{"lang":"en","title":"Start with what someone can name","url":"anuraga.html#context","text":"Start with what someone can name The starting observation was simple: when a conversation becomes emotionally intense, explaining what you feel or need can be difficult. My plan focused on young adults aged 18–30 navigating relationship communication, with self-reflection as the first task. This was a design premise and an intended audience, not a finding from a completed user study. I wanted the interface to offer an approachable starting point without asking someone to interpret attachment patterns immediately."},{"lang":"en","title":"Three routes, one immediate task","url":"anuraga.html#structure","text":"Three routes, one immediate task I organised Home around Daily Check-In, Attachment Insights, and Communication Toolkit. Check-In breaks the immediate task into a mood, a need, and a short reflection. The other routes hold deeper material for a different moment. This is where information architecture supports the emotional tone: a predictable structure gives each activity a place, while progressive disclosure keeps the first interaction focused. Skill in context Information architecture: the original sitemap separates immediate reflection from longer-form insight and communication resources. Original project-plan sitemap: Home branches into three distinct activities."},{"lang":"en","title":"Warmth, with a clear hierarchy","url":"anuraga.html#design","text":"Warmth, with a clear hierarchy The mobile designs use deep reds, a fingerprint heart, translucent cards, and repeated icon treatments. I used the fingerprint to connect the visual identity to individuality and intimacy; repeated navigation and card patterns give that expressive surface a consistent structure. The mood and needs selectors provide recognition before writing. The visual-design statement and later reflection both identify the same tension: preserve the warmth while checking contrast, touch targets, and clarity. The intended feeling still needs testing with users. Original needs-selector design: naming support before writing. Attachment Insights visual concept; not personalised analysis. Communication Toolkit visual concept with a repeated action hierarchy."},{"lang":"en","title":"From a visual system to browser behaviour","url":"anuraga.html#build","text":"From a visual system to browser behaviour I implemented the browser interface with HTML, CSS, JavaScript, and Bootstrap. Home links to the three main routes, while the check-in combines mood buttons, a needs menu, and reflection text. The live script saves the most recent check-in as anuraga_last_checkin in that browser’s local storage. It is a local demonstration, not an account system or a secure journal. Visitors should try it with sample text. Attachment Insights and Toolkit remain concept screens. The prototype does not analyse check-ins or generate personalised advice. Skill in context Front-end interaction: button state, form input, navigation, and a browser-storage write turn the static screen sequence into a demonstrable flow."},{"lang":"en","title":"What the progression taught me","url":"anuraga.html#reflection","text":"What the progression taught me The sequence matters: Assignment 1 established the concept and sitemap; Assignment 2 developed the mobile visual language; the Assignment 3 reflection described the landing page and menu as the implementation milestone. The later live version extends that foundation with the local check-in flow. My reflection identifies the main challenge as translating an expressive visual design into responsive code without sacrificing usability. The next step is task-based testing: can someone find Check-In, complete it, and understand what is stored? I would also review error states, contrast, and touch targets before expanding the concept. The outcome is a designed system and a working browser prototype—not a measured improvement in relationship wellbeing."},{"lang":"en","title":"Safeway","url":"safeway.html#overview","text":"← Back to projects UX/UI & interaction design · Team concept Safeway Clearer next steps when a familiar journey changes. A TTC transit concept exploring how route choices, disruption information, and accessible alternatives can support more informed journeys. My contribution connects commuter scenarios to flows and interface design. Explore the flow ↓ Skills & services → Transit design concept; live data and safety criteria are not implemented. My contribution Journey and flow work · Co-designed wireframes and prototypes Scope Physical Interfaces · Team project · Winter 2026 Tools Figma, Canva Deliverable Transit design concept; live data and safety criteria are not implemented."},{"lang":"en","title":"Beyond the fastest route","url":"safeway.html#context","text":"Beyond the fastest route The brief asks what happens when a route is efficient but difficult to feel confident using: a late trip, a missed announcement, or an elevator outage. Safeway explores a navigation layer that makes context and next steps easier to understand. The concept offers Fastest Route alongside Safe Mode, with proposed considerations such as lighting, crowding, time, and accessibility. These are design criteria to validate, not a verified method for identifying the safest route."},{"lang":"en","title":"My part in the project","url":"safeway.html#contribution","text":"My part in the project I translated commuter scenarios into journeys and user flows, and co-designed Figma wireframes and prototypes. My contribution also included supporting brand and presentation visuals in Canva. This team project brought research, journey mapping, interface design, and visual communication together. This case study focuses on my contribution to that work. Skill in context Interaction design: connect a changed travel condition to an understandable alert, a route choice, and a clear way to continue."},{"lang":"en","title":"Two journeys make the problem concrete","url":"safeway.html#journeys","text":"Two journeys make the problem concrete The project’s secondary-research notes consider uncertainty at night and the fragmentation of navigation and safety information. The proposal sets out research and testing as part of the approach; it does not establish that a completed participant study validated the solution. Jason and Rosie are design personas used to explore different needs. Their journey maps make the consequences of a disruption specific. Jason: make the change noticeable Missing a PA announcement can leave him uncertain about where to go. The journey points to visual explanations, reinforced haptic alerts, and continued confirmation after a change. Rosie: make the alternative usable An elevator outage can block her route. The journey points to step-free guidance, accessibility status, and an alternative path rather than a warning alone. Jason’s journey: missed information → clear visual/haptic alerts and confirmation. Rosie’s journey: an inaccessible route → status information and an accessible alternative. View the persona profiles Jason · Project persona Rosie · Project persona"},{"lang":"en","title":"An alert needs a next step","url":"safeway.html#flow","text":"An alert needs a next step The flow starts with Safe Mode and nearby stops, then supports stop details, arrival information, and navigating to a stop. At a disruption, it branches into an alert and a proposed safer or accessible reroute before continuing the journey. Waiting is treated as part of the experience: the flow includes waiting zones, incident reporting, and access to emergency contacts. It makes the intended transitions explicit; it does not demonstrate live detection or emergency-service integration. Project user flow: inspect stops, respond to a change, and continue. Open the full image to follow the branches."},{"lang":"en","title":"Reassurance through visible choices","url":"safeway.html#interface","text":"Reassurance through visible choices The interface sequence brings route search, transport choice, route comparison, and journey status into one experience. Route options expose time and transfers, while the journey screen keeps the next stop and progress visible. The shield mascot and red/mint palette give the concept a recognisable identity. Status messages such as “Your ride is protected” appear in the original screens as proposed reassurance language; they are not a guarantee that the product can protect a rider. Future iteration should make that distinction clearer. Choose transport after entering the journey. Compare the proposed route options and transfers. Journey status concept: next stop, progress, and route context. View supporting brand and presentation work Original brand system, retained as a project artefact. Supporting promotional visual from the team project."},{"lang":"en","title":"A concept with a clear validation path","url":"safeway.html#outcome","text":"A concept with a clear validation path The delivered material connects a brief, research notes, personas, journeys, flow, brand system, and interface screens. Together, they explain the intended interaction rather than proving a safety outcome. Next, I would test whether riders notice a disruption, understand it, and choose a usable alternative. I would include disabled riders in that research and review contrast, non-colour status cues, consent, reporting abuse, and the reliability of any future transit feeds. Live TTC data, haptics, location-based safety indicators, and accessible-route verification remain dependencies to build and validate. No improvement in safety or task completion has been measured in the supplied material."},{"lang":"en","title":"Interactive International Student Financial Dashboard","url":"dashboard.html#overview","text":"← Back to projects Development · DataTables proof of concept Interactive International Student Financial Dashboard From one student’s cost story to a table others can explore. I built a browser-based proof of concept that combines searchable cost examples, a budget calculator, and temporary row updates to explore what a student comparison tool could do. Open live demo ↗ Skills & services → Working browser proof of concept with demonstration data. My contribution Individual coursework · Interface design and development Scope Assignment 2 · Plugin implementation Tools HTML, CSS, JavaScript, jQuery, DataTables Deliverable Working browser proof of concept with demonstration data."},{"lang":"en","title":"Make the numbers inspectable","url":"dashboard.html#purpose","text":"Make the numbers inspectable The cost story visualises my estimated experience in Toronto. This second assignment explores a different task: searching and comparing structured examples across institutions and cities. I chose DataTables to add search, sorting, and pagination to an HTML table. The resulting interface keeps the numbers and accompanying notes available rather than hiding the data behind a chart alone."},{"lang":"en","title":"Three ways to explore a budget","url":"dashboard.html#interactions","text":"Three ways to explore a budget Search and sort Search by a city or institution, reorder columns, and move between pages. A browser check for Toronto returned four of the eight example rows. Change the assumptions The calculator adds annual tuition and flights to twelve months of the entered living expenses, then multiplies by program length. Home-currency options use fixed rates. Add a sample estimate The form inserts a new row with DataTables’ row API and refreshes the summary metrics. The new entry becomes searchable in that page session. The existing demo’s budget result and temporary row-entry form. The initial result is a preset example."},{"lang":"en","title":"A focused plugin implementation","url":"dashboard.html#build","text":"A focused plugin implementation The build uses HTML/CSS for the interface, jQuery and DataTables for table behaviour, and JavaScript for calculation and row updates. It does not need a backend to demonstrate those interactions. The calculator and sample institution table are separate examples. Entered rows live in the running table; there is no implemented database or submission service. Skill in context JavaScript and plugin integration: table search, dynamic row insertion, recalculated metrics, and explicit budget arithmetic are inspectable in the live demonstration."},{"lang":"en","title":"What the proof of concept still needs","url":"dashboard.html#limits","text":"What the proof of concept still needs The institution figures are illustrative estimates, not verified current tuition quotes. The table includes CAD and USD values, but the headline metrics aggregate raw amounts without converting them to a common currency. Those metrics should not be used to rank actual affordability. The calculator’s initial displayed example also differs from the total produced when its default inputs are calculated. I would resolve that inconsistency, normalise currencies, validate inputs, label rate dates, and add a dependable data source before treating this as a decision tool. The current outcome is a working demonstration of interaction and plugin integration, not a financial recommendation or a tested improvement in student decisions."},{"lang":"en","title":"The Cost of Being an International Student","url":"cost-story.html#overview","text":"← Back to projects Development · Interactive data storytelling The Cost of Being an International Student One estimate, seen through two currencies. An interactive story about my estimated four-year cost of studying in Toronto. Charts, category filters, and CAD/INR views let the reader move between the overall amount and the expenses underneath it. Open live demo ↗ Skills & services → Working data story based on a personal cost estimate. My contribution Individual coursework · Data visualisation and development Scope Assignment 1 · Storytelling through data Tools HTML, CSS, JavaScript, Chart.js Deliverable Working data story based on a personal cost estimate."},{"lang":"en","title":"Make the scale of studying abroad tangible","url":"cost-story.html#purpose","text":"Make the scale of studying abroad tangible I wanted to show how tuition, everyday spending, and travel home accumulate across a degree. The narrative begins with an estimated four-year total of $278,960 CAD, then lets the reader inspect the components. The data represents my project estimate, not a survey of international students or an audited record of everyone’s expenses. The annual category values total $69,740; the four-year scenario repeats that annual amount four times."},{"lang":"en","title":"Overview, detail, and a change of perspective","url":"cost-story.html#design","text":"Overview, detail, and a change of perspective The doughnut chart shows how categories share the annual total. A bar chart supports comparison between amounts, and the timeline shows accumulation across four years. These views answer different questions without requiring a reader to infer everything from one chart. CAD and INR controls change the displayed currency. Academic, Living, Personal, and Travel filters update the category charts. A full table preserves every category, including health insurance listed at zero because the project treats it as included in tuition. The live chart view shows the relative size of the personal cost categories."},{"lang":"en","title":"Keep the views connected","url":"cost-story.html#build","text":"Keep the views connected I used Chart.js for the doughnut, bar, and line charts, with JavaScript coordinating currency formatting, category selection, tooltips, and the table. The narrative and the visualisations share a small, explicit dataset. The code uses a fixed rate of 1 CAD = ₹68.7738. It is an illustrative conversion rather than a live exchange-rate feed. Category filters change the doughnut and bar views; the four-year timeline and complete table retain the overall scenario. Skill in context Data communication and JavaScript: coordinated chart views connect a headline estimate to its underlying categories and a second currency perspective."},{"lang":"en","title":"What I would strengthen next","url":"cost-story.html#reflection","text":"What I would strengthen next The result is a working personal data story, with currency and category controls verified in the browser. It makes the arithmetic inspectable, but the four-year scenario assumes unchanged annual costs and does not model inflation or exchange-rate changes. I would next make source dates and assumptions more prominent, provide keyboard and touch alternatives to hover-only chart detail, and test whether readers understand which views respond to filters. The complete table is a useful text alternative, but does not by itself establish that the whole demo is accessible. The dashboard continues this project’s subject through a different interaction: moving from a personal narrative to a searchable collection of examples."},{"lang":"en","title":"Checkless","url":"checkless.html","text":"Physical Interfaces · Team concept Checkless A wearable that tells students when something has changed."},{"lang":"en","title":"My contribution","url":"checkless.html","text":"My contribution I co-designed the device and companion app flows and produced the product video scene by scene."},{"lang":"en","title":"The challenge","url":"checkless.html","text":"The challenge The team’s proposal describes students repeatedly checking email, course platforms, and group chats for changes. Uncertainty about rooms and deadlines was taking attention away from their work."},{"lang":"en","title":"How we designed it","url":"checkless.html","text":"How we designed it We designed a watch that detaches into a keychain. The companion app handles setup, while the device shows an “All clear” state and alerts students to meaningful changes. Physical buttons let them check status, mute alerts, and acknowledge an update. Front and back device sketches"},{"lang":"en","title":"The prototype","url":"checkless.html","text":"The prototype The sketches and device model explored how the screen and buttons fit into both ways of carrying it. The next test would compare the “All clear” state and change alerts in a realistic class-day scenario."},{"lang":"en","title":"Craigslist Redesign","url":"craigslist.html","text":"Information Architecture · Team redesign Craigslist Redesign A clearer path from search to seller."},{"lang":"en","title":"My contribution","url":"craigslist.html","text":"My contribution I worked with the Craft Collective team on a redesign of the local classifieds experience."},{"lang":"en","title":"The challenge","url":"craigslist.html","text":"The challenge Our team looked at how people find a listing, judge whether to trust it, and contact a seller. The presentation identified extra clicks to reach listing details, uncertainty about seller trust, and time spent waiting for replies."},{"lang":"en","title":"How we designed it","url":"craigslist.html","text":"How we designed it The team used surveys, task-based think-aloud testing, and competitor analysis. We mapped the existing and proposed user flows, then developed low- and high-fidelity wireframes. Account settings wireframe with proposed verification fields"},{"lang":"en","title":"The prototype","url":"craigslist.html","text":"The prototype The redesign reorganizes the homepage, condenses filters, and brings seller ratings, related listings, and contact options into the listing view. Verification and ratings are proposed features. A follow-up usability test could compare how easily users locate details and decide whether to contact a seller."},{"lang":"hi","title":"ANURAGA","url":"projects-hi.html#project-anuraga","text":"UX/UI · डेवलपमेंट · व्यक्तिगत ANURAGA रिश्तों में संवाद का कॉन्सेप्ट, मोबाइल डिज़ाइन से ब्राउज़र प्रोटोटाइप तक। केस स्टडी पढ़ें → लाइव डेमो ↗"},{"lang":"hi","title":"Safeway","url":"projects-hi.html#project-safeway","text":"UX/UI · टीम प्रोजेक्ट Safeway ट्रांज़िट कॉन्सेप्ट: व्यवधान की जानकारी, सुलभ विकल्प और स्पष्ट अगला कदम। केस स्टडी पढ़ें →"},{"lang":"hi","title":"Interactive International Student Financial Dashboard","url":"projects-hi.html#project-dashboard","text":"डेवलपमेंट · व्यक्तिगत Interactive International Student Financial Dashboard नमूना पढ़ाई लागत खोजें, तुलना करें, बजट बनाएँ और अस्थायी पंक्ति जोड़ें। केस स्टडी पढ़ें → लाइव डेमो ↗"},{"lang":"hi","title":"The Cost of Being an International Student","url":"projects-hi.html#project-cost-story","text":"डेवलपमेंट · व्यक्तिगत The Cost of Being an International Student चार्ट, फ़िल्टर और CAD/INR दृश्यों में चार साल की पढ़ाई का व्यक्तिगत अनुमान। केस स्टडी पढ़ें → लाइव डेमो ↗"},{"lang":"hi","title":"Checkless","url":"projects-hi.html#project-checkless","text":"UX/UI और इंटरैक्शन डिज़ाइन · टीम प्रोजेक्ट Checkless टीम प्रोजेक्ट के रूप में डिज़ाइन किया गया स्मार्टवॉच/कीचेन और साथी ऐप का कॉन्सेप्ट। केस स्टडी पढ़ें →"},{"lang":"hi","title":"Craigslist Website Redesign","url":"projects-hi.html#project-craigslist","text":"UX/UI और इंटरैक्शन डिज़ाइन · टीम प्रोजेक्ट Craigslist Website Redesign सर्वे और थिंक-अलाउड टेस्टिंग से निर्देशित टीम सूचना-संरचना रीडिज़ाइन। केस स्टडी पढ़ें →"},{"lang":"hi","title":"कौशल और सेवाएँ","url":"expertise-hi.html#skills","text":"कौशल और सेवाएँ रिज़्यूमे ↗ डिज़ाइन और मोशन F Figma Ai Illustrator Ps Photoshop Ae After Effects M Maya C Canva P Processing कोड और डेवलपमेंट 5 HTML 3 CSS JS JavaScript B Bootstrap GH GitHub J Java jQ jQuery ↔ AJAX N Node.js Py Python C++ C++ डेटा और API ▥ Chart.js ▦ DataTables { } JSON ⇄ API integration UX & interaction UX रिसर्च उपयोगिता परीक्षण सर्वे और थिंक-अलाउड परीक्षण सूचना संरचना साइटमैप उपयोग-प्रवाह पर्सोना यात्रा मानचित्र संज्ञानात्मक एर्गोनॉमिक्स इंटरैक्शन डिज़ाइन सूचना डिज़ाइन इंटरफ़ेस डिज़ाइन दृश्य डिज़ाइन वायरफ़्रेम प्रोटोटाइप सुलभता तकनीकी चित्रण"},{"lang":"hi","title":"काम में दिखते कौशल","url":"expertise-hi.html","text":"काम में दिखते कौशल सूचना संरचना → ANURAGA साइटमैप फ्रंट-एंड डेवलपमेंट → चेक-इन फ्लो जर्नी मैपिंग → Safeway परिदृश्य इंटरैक्शन डिज़ाइन → व्यवधान और रीरूटिंग JavaScript और DataTables → गतिशील तुलना Chart.js → जुड़े डेटा दृश्य"},{"lang":"hi","title":"मिलिए अनुष्का से","url":"meet-hi.html#about","text":"मिलिए अनुष्का से थोड़ा और करीब ↓"},{"lang":"hi","title":"सोच। दृष्टि। कार्यकारी निदेशक।","url":"meet-hi.html#story","text":"मिलिए उनके अनेक रूपों से सोच। दृष्टि। कार्यकारी निदेशक। डिज़ाइनर। डेवलपर। मॉडल। क्यूरेटर। वक्ता। अनुष्का एक बहुविषयक डिज़ाइनर और डेवलपर हैं। उनका काम UI/UX, शोध, सूचना संरचना, इंटरेक्शन और इंटरफ़ेस डिज़ाइन, दृश्य संचार, प्रोटोटाइपिंग और फ्रंट-एंड डेवलपमेंट तक फैला है। मॉडेलिंग, कंटेंट निर्माण और सार्वजनिक वक्तृत्व भी उनकी रचनात्मक साधना के समान रूप से महत्वपूर्ण हिस्से हैं।"},{"lang":"hi","title":"घर से निकलकर, अपनी राह पर।","url":"meet-hi.html#journey","text":"परिचय से आगे, अनुष्का। 01 / उनकी यात्रा घर से निकलकर, अपनी राह पर। मूल रूप से मुंबई, भारत की रहने वाली अनुष्का अब टोरंटो, कनाडा में रहती हैं।"},{"lang":"hi","title":"शुरुआत कोड से हुई।","url":"meet-hi.html#code","text":"< / > AJ ✧ 02 / उनके काम को जोड़ता सूत्र शुरुआत कोड से हुई। उन्होंने टोरंटो मेट्रोपॉलिटन यूनिवर्सिटी में कंप्यूटर साइंस की पढ़ाई शुरू की, फिर जॉर्ज ब्राउन पॉलिटेक्निक में इंटरेक्शन डिज़ाइन का रास्ता चुना। उनके पोर्टफ़ोलियो में मोबाइल ऐप प्रोटोटाइप, सहयोग से बने इंटरफ़ेस प्रोजेक्ट और इंटरैक्टिव डेटा अनुभव शामिल हैं। वह इंटरफ़ेस की दृश्य संरचना और उसे प्रतिक्रिया देने योग्य बनाने वाले फ्रंट-एंड व्यवहार, दोनों पर काम करती हैं।"},{"lang":"hi","title":"स्क्रीन से परे","url":"meet-hi.html#beyond","text":"03 / उपस्थिति और अभिव्यक्ति स्क्रीन से परे मॉडल। प्रेरणा। वक्ता। डिज़ाइन के साथ-साथ अनुष्का की रचनात्मक साधना हाई-फ़ैशन, प्रतीकात्मक अभिव्यक्ति, सार्वजनिक वक्तृत्व और मंच पर उपस्थिति तक फैली है। और पल देखें"},{"lang":"hi","title":"मॉडेलिंग और रनवे","url":"meet-hi.html#modelling","text":"मुल्लई हैंडलूम ड्रेस का वैश्विक लॉन्च, 2025, UofT बड़ी करने के लिए तस्वीर चुनें। मॉडेलिंग और रनवे अपने डिज़ाइन अभ्यास के साथ अनुष्का हाई-फ़ैशन, रनवे और एडिटोरियल मॉडेलिंग में विशेषज्ञता रखती हैं। उनके मॉडेलिंग पोर्टफ़ोलियो में अप्रैल 2023 में The Miss Canada Nation Universe, 2024 में The Well में The Vanguard International और 2025 में यूनिवर्सिटी ऑफ़ टोरंटो में मुल्लई हैंडलूम ड्रेसेज़ के वैश्विक लॉन्च में उनकी भागीदारी दर्ज है। उनका मॉडेलिंग पोर्टफ़ोलियो देखें ↗"},{"lang":"hi","title":"आवाज़ और पहचान","url":"meet-hi.html#awards","text":"श्रोताओं के सामने बोलती अनुष्का। आवाज़ और पहचान “मुझे किसी कमरे में श्रोताओं से बोलना उतना ही पसंद है, जितना स्क्रीन के दूसरी ओर किसी के लिए डिज़ाइन करना।” 2023 TEDx TMU Ambassador Award टोरंटो मेट्रोपॉलिटन यूनिवर्सिटी 2023 शीर्ष 20 — Toastmasters TEDx TMU सार्वजनिक वक्तृत्व प्रतियोगिता टोरंटो मेट्रोपॉलिटन यूनिवर्सिटी 2024 Canva 100 डिज़ाइन उपलब्धि प्रमाणपत्र Canva"},{"lang":"hi","title":"आइए, साथ काम करें।","url":"contact-hi.html#contact","text":"आइए, साथ काम करें। डिज़ाइन और डेवलपमेंट के अवसरों, क्रिएटिव डायरेक्शन या सहयोग के लिए मुझे सीधे ईमेल करें। मुझे लिखें पहला नाम उपनाम ईमेल संदेश आपका संदेश भेजने के लिए आपके ईमेल ऐप में खुलेगा। ईमेल LinkedIn GitHub Instagram"},{"lang":"hi","title":"ANURAGA","url":"anuraga-hi.html#overview","text":"← परियोजनाएँ इंटरैक्शन डिज़ाइन · फ्रंट-एंड डेवलपमेंट ANURAGA रिश्तों के स्वास्थ्य और संवाद का ऐप मुश्किल बातचीत से पहले, खुद को समझने का एक शांत पल। मैंने रिश्तों में संवाद के एक विचार को प्रोजेक्ट प्लान और मोबाइल डिज़ाइन से ब्राउज़र प्रोटोटाइप तक विकसित किया—पहले अपनी भावना पहचानना, फिर अपनी ज़रूरत को शब्द देना। लाइव डेमो खोलें ↗ कौशल और सेवाएँ → ब्राउज़र प्रोटोटाइप; गहरे विश्लेषण वाले फीचर अभी अवधारणा हैं। मेरा योगदान व्यक्तिगत प्रोजेक्ट · डिज़ाइन और फ्रंट-एंड डेवलपमेंट दायरा इंटरफ़ेस डेवलपमेंट 1 · फ़ॉल 2025 उपकरण HTML, CSS, JavaScript, Bootstrap परिणाम ब्राउज़र प्रोटोटाइप; गहरे विश्लेषण वाले फीचर अभी अवधारणा हैं।"},{"lang":"hi","title":"पहले वह पहचानें जिसे शब्द दिए जा सकें","url":"anuraga-hi.html#context","text":"पहले वह पहचानें जिसे शब्द दिए जा सकें शुरुआती विचार यह था कि भावनात्मक बातचीत के बीच अपनी भावनाएँ और ज़रूरतें समझाना कठिन हो सकता है। मेरे प्लान का प्राथमिक समूह 18–30 वर्ष के युवा थे, और पहला काम आत्मचिंतन रखा गया। यह डिज़ाइन का आधार और प्रस्तावित दर्शक समूह था, पूर्ण यूज़र स्टडी का निष्कर्ष नहीं। मैं चाहती थी कि शुरुआत सहज हो और व्यक्ति को तुरंत अपने अटैचमेंट पैटर्न का विश्लेषण न करना पड़े।"},{"lang":"hi","title":"तीन रास्ते, एक तत्काल काम","url":"anuraga-hi.html#structure","text":"तीन रास्ते, एक तत्काल काम होम को डेली चेक-इन, अटैचमेंट इनसाइट्स और कम्युनिकेशन टूलकिट में बाँटा। चेक-इन में पहले मूड, फिर ज़रूरत और एक छोटा चिंतन आता है। गहरी जानकारी दूसरे रास्तों में रखी गई। यहीं सूचना संरचना अनुभव के भावनात्मक स्वर का साथ देती है: हर गतिविधि की निश्चित जगह है और पहली बातचीत सीमित, स्पष्ट रहती है। कौशल का प्रमाण सूचना संरचना: मूल साइटमैप तत्काल आत्मचिंतन को गहरी जानकारी और संवाद संसाधनों से अलग रखता है। मूल प्रोजेक्ट प्लान का साइटमैप: होम से तीन अलग गतिविधियाँ।"},{"lang":"hi","title":"स्पष्ट क्रम के साथ गर्मजोशी","url":"anuraga-hi.html#design","text":"स्पष्ट क्रम के साथ गर्मजोशी मोबाइल डिज़ाइन में गहरे लाल रंग, फिंगरप्रिंट हार्ट, पारदर्शी कार्ड और एकसमान आइकन हैं। फिंगरप्रिंट पहचान और निकटता से जुड़ता है; दोहराए गए नेविगेशन पैटर्न इस अभिव्यक्ति को संरचना देते हैं। मूड और ज़रूरत के विकल्प लिखने से पहले पहचानने में मदद करते हैं। डिज़ाइन स्टेटमेंट और बाद का चिंतन दोनों में यही चुनौती है: गर्मजोशी बनाए रखते हुए कॉन्ट्रास्ट, टच टार्गेट और स्पष्टता जाँचना। भावनात्मक असर की पुष्टि यूज़र टेस्टिंग से होनी बाकी है। मूल नीड्स सिलेक्टर: लिखने से पहले सहायता की ज़रूरत पहचानना। अटैचमेंट इनसाइट्स का दृश्य विचार; व्यक्तिगत विश्लेषण नहीं। कम्युनिकेशन टूलकिट का दृश्य विचार और दोहराया गया एक्शन क्रम।"},{"lang":"hi","title":"दृश्य डिज़ाइन से ब्राउज़र व्यवहार तक","url":"anuraga-hi.html#build","text":"दृश्य डिज़ाइन से ब्राउज़र व्यवहार तक मैंने HTML, CSS, JavaScript और Bootstrap से ब्राउज़र इंटरफ़ेस बनाया। होम से तीन मुख्य रास्ते खुलते हैं। चेक-इन में मूड बटन, ज़रूरत का मेन्यू और चिंतन का टेक्स्ट जुड़ते हैं। लाइव स्क्रिप्ट सबसे नया चेक-इन इसी ब्राउज़र की लोकल स्टोरेज में anuraga_last_checkin के नाम से सेव करती है। यह स्थानीय डेमो है, अकाउंट सिस्टम या सुरक्षित निजी डायरी नहीं। इसे नमूना टेक्स्ट से आज़माएँ। इनसाइट्स और टूलकिट अभी कॉन्सेप्ट स्क्रीन हैं। प्रोटोटाइप चेक-इन का विश्लेषण या व्यक्तिगत सलाह तैयार नहीं करता। कौशल का प्रमाण फ्रंट-एंड इंटरैक्शन: बटन स्टेट, फॉर्म इनपुट, नेविगेशन और ब्राउज़र स्टोरेज स्थिर स्क्रीन को एक चलने वाले फ्लो में बदलते हैं।"},{"lang":"hi","title":"इस विकास से क्या सीखा","url":"anuraga-hi.html#reflection","text":"इस विकास से क्या सीखा क्रम महत्वपूर्ण है: असाइनमेंट 1 में विचार और साइटमैप बना; असाइनमेंट 2 में मोबाइल दृश्य भाषा विकसित हुई; असाइनमेंट 3 के चिंतन में लैंडिंग पेज और मेन्यू कार्यान्वयन का पड़ाव थे। बाद के लाइव संस्करण में लोकल चेक-इन फ्लो जुड़ा। मेरे चिंतन की मुख्य चुनौती भावनात्मक दृश्य डिज़ाइन को उपयोगिता बनाए रखते हुए रिस्पॉन्सिव कोड में बदलना थी। अगला कदम टास्क-आधारित टेस्टिंग है: क्या व्यक्ति चेक-इन ढूँढकर पूरा कर सकता है और समझता है कि क्या सेव होता है? आगे बढ़ने से पहले एरर स्टेट, कॉन्ट्रास्ट और टच टार्गेट भी जाँचूँगी। नतीजा एक डिज़ाइन सिस्टम और ब्राउज़र प्रोटोटाइप है—रिश्तों में सुधार का मापा हुआ प्रमाण नहीं।"},{"lang":"hi","title":"Safeway","url":"safeway-hi.html#overview","text":"← परियोजनाएँ UX/UI और इंटरैक्शन डिज़ाइन · टीम कॉन्सेप्ट Safeway परिचित सफ़र बदल जाए, तब अगला कदम स्पष्ट हो। TTC यात्रा का एक कॉन्सेप्ट, जिसमें रास्तों के विकल्प, व्यवधान की जानकारी और सुलभ विकल्प अधिक सूचित यात्रा का आधार हैं। मेरा योगदान यात्री परिदृश्यों को फ्लो और इंटरफ़ेस डिज़ाइन से जोड़ता है। फ्लो देखें ↓ कौशल और सेवाएँ → ट्रांज़िट डिज़ाइन कॉन्सेप्ट; लाइव डेटा और सुरक्षा मानदंड लागू नहीं हैं। मेरा योगदान जर्नी और फ्लो पर काम · वायरफ़्रेम और प्रोटोटाइप का सह-डिज़ाइन दायरा फ़िज़िकल इंटरफ़ेस · टीम प्रोजेक्ट · विंटर 2026 उपकरण Figma, Canva परिणाम ट्रांज़िट डिज़ाइन कॉन्सेप्ट; लाइव डेटा और सुरक्षा मानदंड लागू नहीं हैं।"},{"lang":"hi","title":"सबसे तेज़ रास्ते से आगे","url":"safeway-hi.html#context","text":"सबसे तेज़ रास्ते से आगे ब्रीफ़ का सवाल है: रास्ता तेज़ हो, लेकिन देर रात, छूटी घोषणा या बंद एलिवेटर के कारण उस पर भरोसा करना कठिन हो, तब क्या? Safeway संदर्भ और अगले कदम स्पष्ट करने वाली नेविगेशन परत का विचार है। कॉन्सेप्ट में फ़ास्टेस्ट रूट के साथ सेफ़ मोड है, जिसमें रोशनी, भीड़, समय और सुलभता जैसे प्रस्तावित कारक आते हैं। इन मानदंडों की पुष्टि होनी बाकी है; ये सबसे सुरक्षित रास्ता पहचानने की प्रमाणित विधि नहीं हैं।"},{"lang":"hi","title":"प्रोजेक्ट में मेरा योगदान","url":"safeway-hi.html#contribution","text":"प्रोजेक्ट में मेरा योगदान मैंने यात्री परिदृश्यों को जर्नी और यूज़र फ्लो में बदला और Figma वायरफ़्रेम व प्रोटोटाइप के सह-डिज़ाइन में काम किया। Canva में ब्रांड और प्रस्तुति के सहायक दृश्य भी मेरे योगदान का हिस्सा थे। यह साझा टीम प्रोजेक्ट है। यहाँ मेरा ध्यान उन परिदृश्यों, निर्णयों और इंटरफ़ेस कार्य पर है जिनमें मैंने योगदान दिया। कौशल का प्रमाण इंटरैक्शन डिज़ाइन: बदली यात्रा स्थिति को समझने योग्य अलर्ट, रास्ते के विकल्प और आगे बढ़ने के स्पष्ट कदम से जोड़ना।"},{"lang":"hi","title":"दो जर्नी समस्या को ठोस बनाती हैं","url":"safeway-hi.html#journeys","text":"दो जर्नी समस्या को ठोस बनाती हैं प्रोजेक्ट के द्वितीयक शोध नोट्स रात की अनिश्चितता और नेविगेशन व सुरक्षा की बिखरी जानकारी देखते हैं। प्रस्ताव में रिसर्च और टेस्टिंग की योजना है; इससे यह साबित नहीं होता कि पूर्ण प्रतिभागी अध्ययन ने समाधान की पुष्टि की। Jason और Rosie अलग ज़रूरतों को समझने के लिए डिज़ाइन पर्सोना हैं। उनकी जर्नी व्यवधान के असर को ठोस बनाती है। Jason: बदलाव नज़र आए PA घोषणा छूटने पर आगे कहाँ जाना है स्पष्ट नहीं रहता। जर्नी दृश्य व्याख्या, हैप्टिक अलर्ट और बदलाव के बाद लगातार पुष्टि का अवसर दिखाती है। Rosie: विकल्प उपयोगी हो बंद एलिवेटर रास्ता रोक सकता है। जर्नी स्टेप-फ़्री मार्गदर्शन, सुलभता स्थिति और केवल चेतावनी के बजाय वैकल्पिक रास्ते की ज़रूरत दिखाती है। Jason की जर्नी: छूटी जानकारी → स्पष्ट दृश्य/हैप्टिक अलर्ट और पुष्टि। Rosie की जर्नी: असुलभ रास्ता → स्थिति की जानकारी और सुलभ विकल्प। पर्सोना प्रोफ़ाइल देखें Jason · प्रोजेक्ट पर्सोना Rosie · प्रोजेक्ट पर्सोना"},{"lang":"hi","title":"अलर्ट के बाद अगला कदम चाहिए","url":"safeway-hi.html#flow","text":"अलर्ट के बाद अगला कदम चाहिए फ्लो सेफ़ मोड और पास के स्टॉप से शुरू होता है, फिर स्टॉप विवरण, आगमन की जानकारी और स्टॉप तक नेविगेशन देता है। व्यवधान पर अलर्ट और प्रस्तावित सुरक्षित या सुलभ रीरूट के बाद यात्रा जारी रहती है। प्रतीक्षा भी अनुभव का हिस्सा है: फ्लो में वेटिंग ज़ोन, घटना रिपोर्ट और आपातकालीन संपर्क हैं। यह प्रस्तावित बदलावों को स्पष्ट करता है; लाइव डिटेक्शन या आपातकालीन सेवा इंटीग्रेशन का डेमो नहीं है। यूज़र फ्लो: स्टॉप देखना, बदलाव पर प्रतिक्रिया और यात्रा जारी रखना। शाखाएँ पढ़ने के लिए पूरी छवि खोलें।"},{"lang":"hi","title":"दिखाई देने वाले विकल्पों से भरोसा","url":"safeway-hi.html#interface","text":"दिखाई देने वाले विकल्पों से भरोसा इंटरफ़ेस में रूट सर्च, परिवहन का चुनाव, रास्तों की तुलना और यात्रा स्थिति एक अनुभव में आते हैं। विकल्प समय और ट्रांसफ़र दिखाते हैं; यात्रा स्क्रीन अगला स्टॉप और प्रगति सामने रखती है। शील्ड मैस्कॉट और लाल/मिंट रंग पहचान बनाते हैं। मूल स्क्रीन का “Your ride is protected” प्रस्तावित आश्वासन है, यात्री की सुरक्षा की गारंटी नहीं। अगली पुनरावृत्ति में भाषा को यह फर्क स्पष्ट करना चाहिए। यात्रा दर्ज करने के बाद परिवहन चुनना। प्रस्तावित रास्तों और ट्रांसफ़र की तुलना। यात्रा स्थिति का कॉन्सेप्ट: अगला स्टॉप, प्रगति और रास्ते का संदर्भ। ब्रांड और प्रस्तुति के दृश्य देखें मूल ब्रांड सिस्टम, प्रोजेक्ट आर्टिफ़ैक्ट के रूप में सुरक्षित। टीम प्रोजेक्ट का सहायक प्रचार दृश्य।"},{"lang":"hi","title":"अवधारणा और उसे जाँचने का स्पष्ट रास्ता","url":"safeway-hi.html#outcome","text":"अवधारणा और उसे जाँचने का स्पष्ट रास्ता दिए गए काम में ब्रीफ़, शोध नोट्स, पर्सोना, जर्नी, फ्लो, ब्रांड सिस्टम और इंटरफ़ेस स्क्रीन जुड़ते हैं। ये प्रस्तावित इंटरैक्शन समझाते हैं, सुरक्षा परिणाम सिद्ध नहीं करते। अगले चरण में जाँचूँगी कि यात्री व्यवधान देखता है, समझता है और उपयोगी विकल्प चुन पाता है या नहीं। इस शोध में दिव्यांग यात्रियों को शामिल करूँगी और कॉन्ट्रास्ट, रंग से अलग स्थिति संकेत, सहमति, रिपोर्टिंग के दुरुपयोग और भविष्य के डेटा फ़ीड की विश्वसनीयता की समीक्षा करूँगी। लाइव TTC डेटा, हैप्टिक्स, स्थान-आधारित सुरक्षा संकेत और सुलभ रास्तों की पुष्टि बनाना और जाँचना बाकी है। दिए गए दस्तावेज़ों में सुरक्षा या टास्क पूर्ण होने में सुधार मापा नहीं गया।"},{"lang":"hi","title":"Interactive International Student Financial Dashboard","url":"dashboard-hi.html#overview","text":"← परियोजनाएँ डेवलपमेंट · DataTables प्रूफ़ ऑफ़ कॉन्सेप्ट Interactive International Student Financial Dashboard एक विद्यार्थी की लागत-कथा से दूसरों के लिए खोजने योग्य तालिका तक। मैंने ब्राउज़र में एक प्रूफ़ ऑफ़ कॉन्सेप्ट बनाया जिसमें खोजने योग्य लागत उदाहरण, बजट कैलकुलेटर और अस्थायी नई प्रविष्टियाँ हैं—एक छात्र तुलना टूल की संभावनाएँ दिखाने के लिए। लाइव डेमो खोलें ↗ कौशल और सेवाएँ → नमूना डेटा वाला कार्यशील ब्राउज़र प्रूफ़ ऑफ़ कॉन्सेप्ट। मेरा योगदान व्यक्तिगत कोर्सवर्क · इंटरफ़ेस डिज़ाइन और डेवलपमेंट दायरा असाइनमेंट 2 · प्लगइन कार्यान्वयन उपकरण HTML, CSS, JavaScript, jQuery, DataTables परिणाम नमूना डेटा वाला कार्यशील ब्राउज़र प्रूफ़ ऑफ़ कॉन्सेप्ट।"},{"lang":"hi","title":"आँकड़ों को जाँचने योग्य बनाना","url":"dashboard-hi.html#purpose","text":"आँकड़ों को जाँचने योग्य बनाना कॉस्ट स्टोरी टोरंटो में मेरे अनुमानित अनुभव को दिखाती है। दूसरा असाइनमेंट अलग काम देखता है: संस्थानों और शहरों के संरचित उदाहरण खोजना और तुलना करना। मैंने HTML तालिका में खोज, क्रम और पेजिनेशन जोड़ने के लिए DataTables चुना। इससे आँकड़े और उनके नोट्स केवल चार्ट के पीछे छिपने के बजाय सामने रहते हैं।"},{"lang":"hi","title":"बजट समझने के तीन तरीके","url":"dashboard-hi.html#interactions","text":"बजट समझने के तीन तरीके खोज और क्रम शहर या संस्थान खोजें, कॉलम का क्रम बदलें और पेज देखें। ब्राउज़र जाँच में Toronto खोजने पर आठ में से चार उदाहरण मिले। अनुमान बदलें कैलकुलेटर वार्षिक ट्यूशन और उड़ानों में दर्ज मासिक खर्च के बारह महीने जोड़ता है, फिर कार्यक्रम के वर्षों से गुणा करता है। घरेलू मुद्रा के विकल्प तय दरें इस्तेमाल करते हैं। नमूना अनुमान जोड़ें फॉर्म DataTables के row API से नई पंक्ति जोड़कर सारांश अपडेट करता है। नई प्रविष्टि उस पेज सत्र में खोजी जा सकती है। मौजूदा डेमो का बजट परिणाम और अस्थायी पंक्ति जोड़ने वाला फ़ॉर्म। शुरुआती परिणाम पूर्वनिर्धारित उदाहरण है।"},{"lang":"hi","title":"प्लगइन का केंद्रित कार्यान्वयन","url":"dashboard-hi.html#build","text":"प्लगइन का केंद्रित कार्यान्वयन इंटरफ़ेस HTML/CSS में, तालिका का व्यवहार jQuery और DataTables से, और गणना व पंक्ति अपडेट JavaScript में हैं। इन इंटरैक्शन के डेमो के लिए बैकएंड नहीं चाहिए। कैलकुलेटर और नमूना संस्थान तालिका अलग उदाहरण हैं। दर्ज की गई पंक्तियाँ चल रही तालिका में रहती हैं; डेटाबेस या सबमिशन सेवा लागू नहीं है। कौशल का प्रमाण JavaScript और प्लगइन इंटीग्रेशन: खोज, नई पंक्ति, अपडेट होते आँकड़े और स्पष्ट बजट गणना लाइव डेमो में देखी जा सकती हैं।"},{"lang":"hi","title":"प्रूफ़ ऑफ़ कॉन्सेप्ट में क्या बाकी है","url":"dashboard-hi.html#limits","text":"प्रूफ़ ऑफ़ कॉन्सेप्ट में क्या बाकी है संस्थान के आँकड़े उदाहरणात्मक अनुमान हैं, वर्तमान सत्यापित ट्यूशन दरें नहीं। तालिका में CAD और USD दोनों हैं, लेकिन शीर्ष सारांश बिना समान मुद्रा में बदले मूल राशियाँ जोड़ता है। उनसे वास्तविक किफ़ायत का क्रम तय नहीं करना चाहिए। कैलकुलेटर का शुरुआती उदाहरण भी डिफ़ॉल्ट इनपुट से दोबारा निकले कुल से अलग है। निर्णय टूल बनाने से पहले इसे ठीक करना, मुद्राएँ एकसमान करना, इनपुट जाँचना, दर की तारीख दिखाना और भरोसेमंद डेटा स्रोत जोड़ना ज़रूरी है। मौजूदा नतीजा इंटरैक्शन और प्लगइन इंटीग्रेशन का कार्यशील डेमो है, वित्तीय सलाह या बेहतर छात्र निर्णयों का परीक्षित प्रमाण नहीं।"},{"lang":"hi","title":"The Cost of Being an International Student","url":"cost-story-hi.html#overview","text":"← परियोजनाएँ डेवलपमेंट · इंटरैक्टिव डेटा स्टोरीटेलिंग The Cost of Being an International Student एक अनुमान, दो मुद्राओं से देखा गया। टोरंटो में पढ़ाई की मेरी अनुमानित चार-वर्षीय लागत की इंटरैक्टिव कहानी। चार्ट, श्रेणी फ़िल्टर और CAD/INR दृश्य पाठक को कुल राशि और उसके पीछे के खर्चों के बीच ले जाते हैं। लाइव डेमो खोलें ↗ कौशल और सेवाएँ → व्यक्तिगत लागत अनुमान पर आधारित कार्यशील डेटा स्टोरी। मेरा योगदान व्यक्तिगत कोर्सवर्क · डेटा विज़ुअलाइज़ेशन और डेवलपमेंट दायरा असाइनमेंट 1 · डेटा से कहानी कहना उपकरण HTML, CSS, JavaScript, Chart.js परिणाम व्यक्तिगत लागत अनुमान पर आधारित कार्यशील डेटा स्टोरी।"},{"lang":"hi","title":"विदेश में पढ़ाई की लागत का पैमाना समझना","url":"cost-story-hi.html#purpose","text":"विदेश में पढ़ाई की लागत का पैमाना समझना मैं दिखाना चाहती थी कि ट्यूशन, रोज़मर्रा के खर्च और घर की यात्रा पूरी पढ़ाई में कैसे जुड़ते हैं। कहानी $278,960 CAD के अनुमानित चार-वर्षीय कुल से शुरू होती है, फिर उसके हिस्से देखने देती है। यह मेरे प्रोजेक्ट का अनुमान है, अंतरराष्ट्रीय छात्रों का सर्वे या सभी के खर्च का ऑडिट नहीं। वार्षिक श्रेणियाँ $69,740 बनाती हैं; चार-वर्षीय परिदृश्य उसी राशि को चार बार दोहराता है।"},{"lang":"hi","title":"कुल दृश्य, विवरण और नज़रिए में बदलाव","url":"cost-story-hi.html#design","text":"कुल दृश्य, विवरण और नज़रिए में बदलाव डोनट चार्ट वार्षिक कुल में श्रेणियों का हिस्सा दिखाता है। बार चार्ट राशियों की तुलना करता है और टाइमलाइन चार वर्षों का संचय दिखाती है। अलग दृश्य अलग प्रश्नों का उत्तर देते हैं। CAD और INR नियंत्रण दिखाई गई मुद्रा बदलते हैं। Academic, Living, Personal और Travel फ़िल्टर श्रेणी चार्ट अपडेट करते हैं। पूरी तालिका हर श्रेणी रखती है; स्वास्थ्य बीमा शून्य है क्योंकि प्रोजेक्ट उसे ट्यूशन में शामिल मानता है। लाइव चार्ट व्यक्तिगत लागत श्रेणियों का अनुपात दिखाता है।"},{"lang":"hi","title":"दृश्यों को आपस में जोड़ना","url":"cost-story-hi.html#build","text":"दृश्यों को आपस में जोड़ना डोनट, बार और लाइन चार्ट Chart.js से बनाए। JavaScript मुद्रा फ़ॉर्मैटिंग, श्रेणी चुनाव, टूलटिप और तालिका को जोड़ता है। कहानी और दृश्य एक छोटे, स्पष्ट डेटासेट पर आधारित हैं। कोड 1 CAD = ₹68.7738 की तय दर इस्तेमाल करता है। यह उदाहरणात्मक रूपांतरण है, लाइव विनिमय-दर फ़ीड नहीं। श्रेणी फ़िल्टर डोनट और बार चार्ट बदलते हैं; चार-वर्षीय टाइमलाइन और पूरी तालिका समग्र परिदृश्य बनाए रखते हैं। कौशल का प्रमाण डेटा संचार और JavaScript: जुड़े चार्ट शीर्ष अनुमान को उसकी श्रेणियों और दूसरी मुद्रा के नज़रिए से जोड़ते हैं।"},{"lang":"hi","title":"आगे क्या बेहतर करूँगी","url":"cost-story-hi.html#reflection","text":"आगे क्या बेहतर करूँगी नतीजा एक कार्यशील व्यक्तिगत डेटा स्टोरी है, जिसकी मुद्रा और श्रेणी नियंत्रण ब्राउज़र में जाँचे गए। गणना देखी जा सकती है, लेकिन चार-वर्षीय परिदृश्य वार्षिक लागत समान मानता है; महँगाई और विनिमय-दर बदलाव नहीं गिनता। अगले चरण में स्रोत की तारीख और धारणाएँ स्पष्ट करूँगी, होवर-आधारित चार्ट विवरण के कीबोर्ड व टच विकल्प दूँगी और जाँचूँगी कि पाठक समझते हैं कौन-से दृश्य फ़िल्टर से बदलते हैं। पूरी तालिका उपयोगी टेक्स्ट विकल्प है, लेकिन उससे पूरा डेमो सुलभ सिद्ध नहीं होता। डैशबोर्ड इसी विषय को अलग इंटरैक्शन से आगे बढ़ाता है: व्यक्तिगत कहानी से उदाहरणों की खोजने योग्य सूची तक।"},{"lang":"hi","title":"Checkless","url":"checkless-hi.html","text":"फ़िज़िकल इंटरफ़ेस · टीम प्रोजेक्ट Checkless एक पहनने योग्य डिवाइस जो ज़रूरी बदलाव की सूचना देता है।"},{"lang":"hi","title":"मेरा योगदान","url":"checkless-hi.html","text":"मेरा योगदान मैंने डिवाइस और उसके साथी ऐप के फ़्लो बनाए और प्रोडक्ट वीडियो के दृश्य तैयार किए।"},{"lang":"hi","title":"समस्या","url":"checkless-hi.html","text":"समस्या टीम के प्रस्ताव में बताया गया कि छात्र बदलाव जानने के लिए बार-बार ईमेल, कोर्स प्लेटफ़ॉर्म और ग्रुप चैट देखते हैं। कमरे और समय-सीमा को लेकर अनिश्चितता उनके काम से ध्यान हटाती थी।"},{"lang":"hi","title":"डिज़ाइन प्रक्रिया","url":"checkless-hi.html","text":"डिज़ाइन प्रक्रिया हमने एक घड़ी डिज़ाइन की जिसे अलग करके चाबी के छल्ले की तरह रखा जा सकता है। ऐप सेटअप के लिए है। डिवाइस ज़रूरी बदलाव बताता है और बाकी समय “All clear” दिखाता है। बटन से स्थिति देखी जा सकती है, अलर्ट म्यूट किए जा सकते हैं और अपडेट की पुष्टि की जा सकती है। डिवाइस के आगे और पीछे के स्केच"},{"lang":"hi","title":"प्रोटोटाइप","url":"checkless-hi.html","text":"प्रोटोटाइप स्केच और मॉडल में हमने देखा कि दोनों तरीकों से डिवाइस इस्तेमाल करते समय स्क्रीन और बटन कहाँ होने चाहिए। अगला परीक्षण सामान्य कक्षा के दिन में “All clear” और बदलाव के अलर्ट की तुलना करेगा।"},{"lang":"hi","title":"Craigslist Redesign","url":"craigslist-hi.html","text":"इन्फ़ॉर्मेशन आर्किटेक्चर · टीम रीडिज़ाइन Craigslist Redesign खोज से विक्रेता तक पहुँचने का साफ़ रास्ता।"},{"lang":"hi","title":"मेरा योगदान","url":"craigslist-hi.html","text":"मेरा योगदान मैंने स्थानीय क्लासिफ़ाइड विज्ञापनों के रीडिज़ाइन पर Craft Collective टीम के साथ काम किया।"},{"lang":"hi","title":"समस्या","url":"craigslist-hi.html","text":"समस्या हमने देखा कि लोग विज्ञापन कैसे ढूँढते हैं, उस पर भरोसा कैसे करते हैं और विक्रेता से कैसे संपर्क करते हैं। प्रेज़ेंटेशन में जानकारी तक पहुँचने के लिए अतिरिक्त क्लिक, विक्रेता पर भरोसे की कमी और जवाब का इंतज़ार मुख्य समस्याएँ थीं।"},{"lang":"hi","title":"डिज़ाइन प्रक्रिया","url":"craigslist-hi.html","text":"डिज़ाइन प्रक्रिया टीम ने सर्वे, काम करते समय सोच को बोलकर बताने वाले उपयोगिता परीक्षण और प्रतिस्पर्धी साइटों का विश्लेषण किया। हमने मौजूदा और प्रस्तावित यूज़र फ़्लो बनाए, फिर शुरुआती और विस्तृत वायरफ़्रेम तैयार किए। प्रस्तावित सत्यापन फ़ील्ड वाला अकाउंट सेटिंग्स वायरफ़्रेम"},{"lang":"hi","title":"प्रोटोटाइप","url":"craigslist-hi.html","text":"प्रोटोटाइप रीडिज़ाइन में होमपेज को व्यवस्थित किया गया, फ़िल्टर सरल बनाए गए और विज्ञापन के पेज पर विक्रेता की रेटिंग, संबंधित विज्ञापन और संपर्क विकल्प जोड़े गए। सत्यापन और रेटिंग प्रस्तावित फ़ीचर हैं। आगे के परीक्षण में देखा जा सकता है कि लोग जानकारी कितनी आसानी से ढूँढते हैं और संपर्क का फ़ैसला कैसे लेते हैं।"}]
+[
+  {
+    "lang": "en",
+    "title": "ANURAGA",
+    "url": "projects.html#project-anuraga",
+    "text": "UX/UI · Development · Solo ANURAGA A relationship health and communication concept, brought into a working browser prototype. Read case study → Live demo ↗"
+  },
+  {
+    "lang": "en",
+    "title": "Safeway",
+    "url": "projects.html#project-safeway",
+    "text": "UX/UI · Team Project Safeway A team transit concept connecting disruption information, accessible choices and clearer next steps."
+  },
+  {
+    "lang": "en",
+    "title": "Interactive International Student Financial Dashboard",
+    "url": "projects.html#project-dashboard",
+    "text": "Development · Solo Interactive International Student Financial Dashboard Search and compare sample study costs, estimate a budget, and add a temporary table entry. Read case study → Live demo ↗"
+  },
+  {
+    "lang": "en",
+    "title": "The Cost of Being an International Student",
+    "url": "projects.html#project-cost-story",
+    "text": "Development · Solo The Cost of Being an International Student A personal four-year study-cost estimate explored through charts, filters, and CAD/INR views. Read case study → Live demo ↗"
+  },
+  {
+    "lang": "en",
+    "title": "Checkless",
+    "url": "projects.html#project-checkless",
+    "text": "UX/UI · Team Project Checkless A team wearable concept explored through infographics, an AI-assisted 3D model and two credited commercials."
+  },
+  {
+    "lang": "en",
+    "title": "Craigslist Website Redesign",
+    "url": "projects.html#project-craigslist",
+    "text": "UX/UI · Team Project Craigslist Website Redesign A team information-architecture redesign exploring clearer browsing, listing details and buyer–seller contact."
+  },
+  {
+    "lang": "en",
+    "title": "Skills & services",
+    "url": "expertise.html#skills",
+    "text": "Skills & services Résumé ↗ Design & motion F Figma Ai Illustrator Ps Photoshop Ae After Effects M Maya C Canva P Processing Code & build 5 HTML 3 CSS JS JavaScript B Bootstrap GH GitHub J Java jQ jQuery ↔ AJAX N Node.js Py Python C++ C++ Data & APIs ▥ Chart.js ▦ DataTables { } JSON ⇄ API integration UX & interaction UX research Usability testing Surveys & think-aloud testing Information architecture Sitemaps User flows Personas Journey maps Cognitive ergonomics Interaction design Information design Interface design Visual design Wireframing Prototyping Accessibility Technical drawing"
+  },
+  {
+    "lang": "en",
+    "title": "Skills in practice",
+    "url": "expertise.html",
+    "text": "Skills in practice Information architecture → ANURAGA sitemap Front-end development → Check-in flow Journey mapping → Safeway scenarios Interaction design → Disruption and rerouting JavaScript & DataTables → Dynamic comparison Chart.js → Connected data views"
+  },
+  {
+    "lang": "en",
+    "title": "Meet Anushka",
+    "url": "meet.html#about",
+    "text": "Meet Anushka A Little Closer ↓"
+  },
+  {
+    "lang": "en",
+    "title": "The Mind. The Vision. The Executive Director.",
+    "url": "meet.html#story",
+    "text": "Meet the Multitudes The Mind. The Vision. The Executive Director. The Designer. The Developer. The Model. The Curator. The Orator. Anushka is a multidisciplinary designer and developer working across UI/UX, research, information architecture, interaction and interface design, visual communication, prototyping, and front-end development. Modelling, content creation, and public speaking are equally celebrated parts of her creative practice."
+  },
+  {
+    "lang": "en",
+    "title": "From Home, Into Her Own.",
+    "url": "meet.html#journey",
+    "text": "Anushka, beyond the introduction. 01 / Her Journey From Home, Into Her Own. Originally from Mumbai, India, Anushka is now based in Toronto, Canada."
+  },
+  {
+    "lang": "en",
+    "title": "Code Was the Beginning.",
+    "url": "meet.html#code",
+    "text": "< / > AJ ✧ 02 / The Thread Through Her Work Code Was the Beginning. Her studies began in Computer Science at Toronto Metropolitan University before she chose Interaction Design at George Brown Polytechnic. Her portfolio spans mobile app prototypes, collaborative interface projects, and interactive data experiences. She works with both the visual structure of an interface and the front-end behaviour that makes it respond."
+  },
+  {
+    "lang": "en",
+    "title": "Beyond the Screen",
+    "url": "meet.html#beyond",
+    "text": "03 / Presence & Expression Beyond the Screen The Model. The Muse. The Orator. Alongside her design discipline, Anushka’s practice extends into high-fashion, symbolic expression, public speaking, and stage presence. Explore the moments"
+  },
+  {
+    "lang": "en",
+    "title": "Modelling & Runways",
+    "url": "meet.html#modelling",
+    "text": "Mullai Handloom Dress Global Launch, 2025, UofT Select the image to enlarge. Modelling & Runways Alongside her design practice, Anushka specializes in high-fashion, runway, and editorial modelling. Her modelling portfolio records appearances at The Miss Canada Nation Universe in April 2023, The Vanguard International at The Well in 2024 and the global launch of Mullai Handloom Dresses at the University of Toronto in 2025. Explore Her Modelling Portfolio ↗"
+  },
+  {
+    "lang": "en",
+    "title": "Voice & Recognition",
+    "url": "meet.html#awards",
+    "text": "Anushka, speaking before an audience. Voice & Recognition “I enjoy speaking to a room as much as designing for someone on the other side of a screen.” 2023 TEDx TMU Ambassador Award Toronto Metropolitan University 2023 Top 20 — Toastmasters TEDx TMU Public Speaking Competition Toronto Metropolitan University 2024 Canva 100 Designs Achievement Certificate Canva"
+  },
+  {
+    "lang": "en",
+    "title": "Let’s work together.",
+    "url": "contact.html#contact",
+    "text": "Let’s work together. For design and development opportunities, creative direction, and collaborations, email me directly. Write to me First name Last name Email Message Opens your email app with your message ready to send. Email LinkedIn GitHub Instagram"
+  },
+  {
+    "lang": "en",
+    "title": "ANURAGA",
+    "url": "anuraga.html#overview",
+    "text": "← Back to projects Interaction design · Front-end development ANURAGA A relationship health and communication app A quieter first step before a difficult conversation. I took a relationship communication concept from a project plan and mobile visual designs into a working browser prototype, centred on recognising a feeling and naming a need. Open live demo ↗ Skills & services → Browser prototype; deeper insight features remain concepts. My contribution Solo Project · Design and front-end development Scope Interface Development 1 · Fall 2025 Tools HTML, CSS, JavaScript, Bootstrap Deliverable Browser prototype; deeper insight features remain concepts."
+  },
+  {
+    "lang": "en",
+    "title": "Start with what someone can name",
+    "url": "anuraga.html#context",
+    "text": "Start with what someone can name The starting observation was simple: when a conversation becomes emotionally intense, explaining what you feel or need can be difficult. My plan focused on young adults aged 18–30 navigating relationship communication, with self-reflection as the first task. This was a design premise and an intended audience, not a finding from a completed user study. I wanted the interface to offer an approachable starting point without asking someone to interpret attachment patterns immediately."
+  },
+  {
+    "lang": "en",
+    "title": "Three routes, one immediate task",
+    "url": "anuraga.html#structure",
+    "text": "Three routes, one immediate task I organised Home around Daily Check-In, Attachment Insights, and Communication Toolkit. Check-In breaks the immediate task into a mood, a need, and a short reflection. The other routes hold deeper material for a different moment. This is where information architecture supports the emotional tone: a predictable structure gives each activity a place, while progressive disclosure keeps the first interaction focused. Skill in context Information architecture: the original sitemap separates immediate reflection from longer-form insight and communication resources. Original project-plan sitemap: Home branches into three distinct activities."
+  },
+  {
+    "lang": "en",
+    "title": "Warmth, with a clear hierarchy",
+    "url": "anuraga.html#design",
+    "text": "Warmth, with a clear hierarchy The mobile designs use deep reds, a fingerprint heart, translucent cards, and repeated icon treatments. I used the fingerprint to connect the visual identity to individuality and intimacy; repeated navigation and card patterns give that expressive surface a consistent structure. The mood and needs selectors provide recognition before writing. The visual-design statement and later reflection both identify the same tension: preserve the warmth while checking contrast, touch targets, and clarity. The intended feeling still needs testing with users. Original needs-selector design: naming support before writing. Attachment Insights visual concept; not personalised analysis. Communication Toolkit visual concept with a repeated action hierarchy."
+  },
+  {
+    "lang": "en",
+    "title": "From a visual system to browser behaviour",
+    "url": "anuraga.html#build",
+    "text": "From a visual system to browser behaviour I implemented the browser interface with HTML, CSS, JavaScript, and Bootstrap. Home links to the three main routes, while the check-in combines mood buttons, a needs menu, and reflection text. The live script saves the most recent check-in as anuraga_last_checkin in that browser’s local storage. It is a local demonstration, not an account system or a secure journal. Visitors should try it with sample text. Attachment Insights and Toolkit remain concept screens. The prototype does not analyse check-ins or generate personalised advice. Skill in context Front-end interaction: button state, form input, navigation, and a browser-storage write turn the static screen sequence into a demonstrable flow."
+  },
+  {
+    "lang": "en",
+    "title": "What the progression taught me",
+    "url": "anuraga.html#reflection",
+    "text": "What the progression taught me The sequence matters: Assignment 1 established the concept and sitemap; Assignment 2 developed the mobile visual language; the Assignment 3 reflection described the landing page and menu as the implementation milestone. The later live version extends that foundation with the local check-in flow. My reflection identifies the main challenge as translating an expressive visual design into responsive code without sacrificing usability. The next step is task-based testing: can someone find Check-In, complete it, and understand what is stored? I would also review error states, contrast, and touch targets before expanding the concept. The outcome is a designed system and a working browser prototype—not a measured improvement in relationship wellbeing."
+  },
+  {
+    "lang": "en",
+    "title": "Safeway",
+    "url": "safeway.html#overview",
+    "text": "← Back to projects UX/UI & interaction design · Team concept Safeway Clearer next steps when a familiar journey changes. A TTC transit concept exploring how route choices, disruption information, and accessible alternatives can support more informed journeys. My contribution includes shared wireframe/prototype work and the project presentation. Explore the flow ↓ Skills & services → Transit design concept; live data and safety criteria are not implemented. My contribution Shared wireframe/prototype work · Presentation Scope Physical Interfaces · Team project · Winter 2026 Tools Figma, Canva Deliverable Transit design concept; live data and safety criteria are not implemented."
+  },
+  {
+    "lang": "en",
+    "title": "Beyond the fastest route",
+    "url": "safeway.html#context",
+    "text": "Beyond the fastest route The brief asks what happens when a route is efficient but difficult to feel confident using: a late trip, a missed announcement, or an elevator outage. Safeway explores a navigation layer that makes context and next steps easier to understand. The concept offers Fastest Route alongside Safe Mode, with proposed considerations such as lighting, crowding, time, and accessibility. These are design criteria to validate, not a verified method for identifying the safest route."
+  },
+  {
+    "lang": "en",
+    "title": "My part in the project",
+    "url": "safeway.html#contribution",
+    "text": "My part in the project The team plan assigns me shared wireframe/prototype work alongside Iel and Gege, and responsibility for the presentation. I contributed to that shared interface work and to communicating the project. The journeys, flows and brand artefacts shown here are credited to the team; I do not claim sole authorship of them. This team project brought research, journey mapping, interface design, and visual communication together. This case study focuses on my contribution to that work. Skill in context Interaction design: connect a changed travel condition to an understandable alert, a route choice, and a clear way to continue."
+  },
+  {
+    "lang": "en",
+    "title": "Two journeys make the problem concrete",
+    "url": "safeway.html#journeys",
+    "text": "Two journeys make the problem concrete The project’s secondary-research notes consider uncertainty at night and the fragmentation of navigation and safety information. The proposal sets out research and testing as part of the approach; it does not establish that a completed participant study validated the solution. Jason and Rosie are design personas used to explore different needs. Their journey maps make the consequences of a disruption specific. Jason: make the change noticeable Missing a PA announcement can leave him uncertain about where to go. The journey points to visual explanations, reinforced haptic alerts, and continued confirmation after a change. Rosie: make the alternative usable An elevator outage can block her route. The journey points to step-free guidance, accessibility status, and an alternative path rather than a warning alone. Jason’s journey: missed information → clear visual/haptic alerts and confirmation. Rosie’s journey: an inaccessible route → status information and an accessible alternative. View the persona profiles Jason · Project persona Rosie · Project persona"
+  },
+  {
+    "lang": "en",
+    "title": "An alert needs a next step",
+    "url": "safeway.html#flow",
+    "text": "An alert needs a next step The flow starts with Safe Mode and nearby stops, then supports stop details, arrival information, and navigating to a stop. At a disruption, it branches into an alert and a proposed safer or accessible reroute before continuing the journey. Waiting is treated as part of the experience: the flow includes waiting zones, incident reporting, and access to emergency contacts. It makes the intended transitions explicit; it does not demonstrate live detection or emergency-service integration. Project user flow: inspect stops, respond to a change, and continue. Open the full image to follow the branches."
+  },
+  {
+    "lang": "en",
+    "title": "Reassurance through visible choices",
+    "url": "safeway.html#interface",
+    "text": "Reassurance through visible choices The interface sequence brings route search, transport choice, route comparison, and journey status into one experience. Route options expose time and transfers, while the journey screen keeps the next stop and progress visible. The shield mascot and red/mint palette give the concept a recognisable identity. Status messages such as “Your ride is protected” appear in the original screens as proposed reassurance language; they are not a guarantee that the product can protect a rider. Future iteration should make that distinction clearer. Choose transport after entering the journey. Compare the proposed route options and transfers. Journey status concept: next stop, progress, and route context. View supporting brand and presentation work Original brand system, retained as a project artefact. Detail of the team’s recruitment poster. Its invitation to test the concept is not evidence of completed validation. Detail of the team’s promotional infographic. The original course-survey QR destination is omitted from this web copy."
+  },
+  {
+    "lang": "en",
+    "title": "A concept with a clear validation path",
+    "url": "safeway.html#outcome",
+    "text": "A concept with a clear validation path The delivered material connects a brief, research notes, personas, journeys, flow, brand system, and interface screens. Together, they explain the intended interaction rather than proving a safety outcome. Next, I would test whether riders notice a disruption, understand it, and choose a usable alternative. I would include disabled riders in that research and review contrast, non-colour status cues, consent, reporting abuse, and the reliability of any future transit feeds. Live TTC data, haptics, location-based safety indicators, and accessible-route verification remain dependencies to build and validate. No improvement in safety or task completion has been measured in the supplied material."
+  },
+  {
+    "lang": "en",
+    "title": "Project credits and scope",
+    "url": "safeway.html#credits",
+    "text": "Project credits and scope Team planning assigns research to Yusuf, MVP definition to Gege, shared wireframe/prototype work to Iel, Gege and me, and the presentation to me. Figma source material is dated April 2026, consistent with the project planning. Brand, journey and interface artefacts are shown as shared project work. Mobbin and existing transit products were references, not original interfaces created by our team. TTC is the transit context, not a client or partner endorsement. No live feed or service integration is demonstrated."
+  },
+  {
+    "lang": "en",
+    "title": "Interactive International Student Financial Dashboard",
+    "url": "dashboard.html#overview",
+    "text": "← Back to projects Development · DataTables proof of concept Interactive International Student Financial Dashboard From one student’s cost story to a table others can explore. I built a browser-based proof of concept that combines searchable cost examples, a budget calculator, and temporary row updates to explore what a student comparison tool could do. Open live demo ↗ Skills & services → Working browser proof of concept with demonstration data. My contribution Solo Coursework · Interface design and development Scope Assignment 2 · Plugin implementation Tools HTML, CSS, JavaScript, jQuery, DataTables Deliverable Working browser proof of concept with demonstration data."
+  },
+  {
+    "lang": "en",
+    "title": "Make the numbers inspectable",
+    "url": "dashboard.html#purpose",
+    "text": "Make the numbers inspectable The cost story visualises my estimated experience in Toronto. This second assignment explores a different task: searching and comparing structured examples across institutions and cities. I chose DataTables to add search, sorting, and pagination to an HTML table. The resulting interface keeps the numbers and accompanying notes available rather than hiding the data behind a chart alone."
+  },
+  {
+    "lang": "en",
+    "title": "Three ways to explore a budget",
+    "url": "dashboard.html#interactions",
+    "text": "Three ways to explore a budget Search and sort Search by a city or institution, reorder columns, and move between pages. A browser check for Toronto returned four of the eight example rows. Change the assumptions The calculator adds annual tuition and flights to twelve months of the entered living expenses, then multiplies by program length. Home-currency options use fixed rates. Add a sample estimate The form inserts a new row with DataTables’ row API and refreshes the summary metrics. The new entry becomes searchable in that page session. The existing demo’s budget result and temporary row-entry form. The initial result is a preset example."
+  },
+  {
+    "lang": "en",
+    "title": "A focused plugin implementation",
+    "url": "dashboard.html#build",
+    "text": "A focused plugin implementation The build uses HTML/CSS for the interface, jQuery and DataTables for table behaviour, and JavaScript for calculation and row updates. It does not need a backend to demonstrate those interactions. The calculator and sample institution table are separate examples. Entered rows live in the running table; there is no implemented database or submission service. Skill in context JavaScript and plugin integration: table search, dynamic row insertion, recalculated metrics, and explicit budget arithmetic are inspectable in the live demonstration."
+  },
+  {
+    "lang": "en",
+    "title": "What the proof of concept still needs",
+    "url": "dashboard.html#limits",
+    "text": "What the proof of concept still needs The institution figures are illustrative estimates, not verified current tuition quotes. The table includes CAD and USD values, but the headline metrics aggregate raw amounts without converting them to a common currency. Those metrics should not be used to rank actual affordability. The calculator’s initial displayed example also differs from the total produced when its default inputs are calculated. I would resolve that inconsistency, normalise currencies, validate inputs, label rate dates, and add a dependable data source before treating this as a decision tool. The current outcome is a working demonstration of interaction and plugin integration, not a financial recommendation or a tested improvement in student decisions."
+  },
+  {
+    "lang": "en",
+    "title": "The Cost of Being an International Student",
+    "url": "cost-story.html#overview",
+    "text": "← Back to projects Development · Interactive data storytelling The Cost of Being an International Student One estimate, seen through two currencies. An interactive story about my estimated four-year cost of studying in Toronto. Charts, category filters, and CAD/INR views let the reader move between the overall amount and the expenses underneath it. Open live demo ↗ Skills & services → Working data story based on a personal cost estimate. My contribution Solo Coursework · Data visualisation and development Scope Assignment 1 · Storytelling through data Tools HTML, CSS, JavaScript, Chart.js Deliverable Working data story based on a personal cost estimate."
+  },
+  {
+    "lang": "en",
+    "title": "Make the scale of studying abroad tangible",
+    "url": "cost-story.html#purpose",
+    "text": "Make the scale of studying abroad tangible I wanted to show how tuition, everyday spending, and travel home accumulate across a degree. The narrative begins with an estimated four-year total of $278,960 CAD, then lets the reader inspect the components. The data represents my project estimate, not a survey of international students or an audited record of everyone’s expenses. The annual category values total $69,740; the four-year scenario repeats that annual amount four times."
+  },
+  {
+    "lang": "en",
+    "title": "Overview, detail, and a change of perspective",
+    "url": "cost-story.html#design",
+    "text": "Overview, detail, and a change of perspective The doughnut chart shows how categories share the annual total. A bar chart supports comparison between amounts, and the timeline shows accumulation across four years. These views answer different questions without requiring a reader to infer everything from one chart. CAD and INR controls change the displayed currency. Academic, Living, Personal, and Travel filters update the category charts. A full table preserves every category, including health insurance listed at zero because the project treats it as included in tuition. The live chart view shows the relative size of the personal cost categories."
+  },
+  {
+    "lang": "en",
+    "title": "Keep the views connected",
+    "url": "cost-story.html#build",
+    "text": "Keep the views connected I used Chart.js for the doughnut, bar, and line charts, with JavaScript coordinating currency formatting, category selection, tooltips, and the table. The narrative and the visualisations share a small, explicit dataset. The code uses a fixed rate of 1 CAD = ₹68.7738. It is an illustrative conversion rather than a live exchange-rate feed. Category filters change the doughnut and bar views; the four-year timeline and complete table retain the overall scenario. Skill in context Data communication and JavaScript: coordinated chart views connect a headline estimate to its underlying categories and a second currency perspective."
+  },
+  {
+    "lang": "en",
+    "title": "What I would strengthen next",
+    "url": "cost-story.html#reflection",
+    "text": "What I would strengthen next The result is a working personal data story, with currency and category controls verified in the browser. It makes the arithmetic inspectable, but the four-year scenario assumes unchanged annual costs and does not model inflation or exchange-rate changes. I would next make source dates and assumptions more prominent, provide keyboard and touch alternatives to hover-only chart detail, and test whether readers understand which views respond to filters. The complete table is a useful text alternative, but does not by itself establish that the whole demo is accessible. The dashboard continues this project’s subject through a different interaction: moving from a personal narrative to a searchable collection of examples."
+  },
+  {
+    "lang": "en",
+    "title": "Checkless",
+    "url": "checkless.html#overview",
+    "text": "← Back to projects Physical Interfaces · Team Project Checkless Less checking. A clearer signal. A convertible wearable concept explored through device visuals, a generated 3D model, infographics and two AI-assisted commercials. My contribution spans visual communication, model preparation and film development. Watch both films ↓ Team concept and communication deliverables; no working electronics or live integrations demonstrated. My contribution Visual communication · AI-assisted model and film production Scope Physical Interfaces · January–February 2026 Tools NotebookLM · Tripo3D · WAN 2.5 / fal.ai Deliverable Team concept and communication deliverables; no working electronics or live integrations demonstrated."
+  },
+  {
+    "lang": "en",
+    "title": "Two ways to tell the story",
+    "url": "checkless.html#films",
+    "text": "Two ways to tell the story Snowstorm — my concept film Your browser cannot play this video. Storyboard development, AI-assisted scene generation and editing: Anushka. Developed from Kiara’s initial script. This is my snowstorm iteration; the team selected a separate Concept 1 film. Open video Concept 1 — team-selected commercial Your browser cannot play this video. Production: Suji. Developed within the team’s shared concept and storyboard process; my two storyboard directions are part of that development. AI-generated imagery and footage depict the proposed experience. Open video Both films communicate a proposed product. The wearable, notifications and student scenarios shown in the generated footage are concept representations, not demonstrations of working hardware or live integrations."
+  },
+  {
+    "lang": "en",
+    "title": "My part in a shared concept",
+    "url": "checkless.html#contribution",
+    "text": "My part in a shared concept I helped refine the framing and pitch, generated exploratory decks in NotebookLM, and created AI-assisted infographic drafts and revisions. I generated and prepared a Tripo3D model from our team’s device visuals, worked through export issues and uploaded the STL. For the commercial, I prepared two storyboard directions, developed scene images and camera-angle alternatives, generated WAN 2.5 clips through fal.ai, and assembled and shortened versions of my snowstorm film. I also organised the shared files and helped review and select deliverables."
+  },
+  {
+    "lang": "en",
+    "title": "A signal that checking can stop",
+    "url": "checkless.html#context",
+    "text": "A signal that checking can stop Checkless explores uncertainty around class updates: a room may change, a meeting may move or a student may keep checking scattered channels just in case. Our team framed the opportunity as reducing coordination overhead, with an explicit “All clear” state when no relevant change needs attention. The early pitch summarises interview material, but I do not claim to have conducted those interviews. The concept brings academic communication into one proposed layer; no connected course-platform service was implemented in these deliverables."
+  },
+  {
+    "lang": "en",
+    "title": "From convertible form to a generated model",
+    "url": "checkless.html#form",
+    "text": "From convertible form to a generated model Suji developed the device concept images and drew the front/back mechanism: a compact watch-like device that can be carried as a keychain. Three physical buttons make status checking, clarification and acknowledgement tangible in the proposed interaction. I used those team visuals for image-to-3D generation in Tripo3D. Iteration exposed distorted screen lettering and limitations in the generated geometry. The exported STL is a model deliverable; it does not establish functional electronics, production-ready engineering or a manufactured product. Convertible-device sketches — Suji. The proposed form supports a strap or keyring. My Tripo3D viewport iteration from the team’s device image. Distorted lettering remains visible in the generated mesh."
+  },
+  {
+    "lang": "en",
+    "title": "Make the promise readable",
+    "url": "checkless.html#visuals",
+    "text": "Make the promise readable My infographic iterations moved between a concise overview and a fuller explanation of the fragmented-update problem. The team preferred revised option 3 for printing, balancing information with the accuracy of the depicted device. This records the selected artwork, rather than proof of a completed print. Selected infographic, revised option 3 — Anushka, AI-assisted. Original artwork and generation marks retained. Revised option 1 — Anushka. An alternative information hierarchy considered by the team. Earlier poster exploration — Kiara. Its security-led message differs from the later academic-update framing."
+  },
+  {
+    "lang": "en",
+    "title": "What the evaluation made visible",
+    "url": "checkless.html#reflection",
+    "text": "What the evaluation made visible The February team evaluation praised the model’s detail and the infographic’s explanation of the problem. It also raised concerns about where to start reading, too much information, inconsistent product imagery, poster cohesion and clearer instructions. Comments about visual consistency were mixed, so they are useful directions for iteration rather than a single success claim. My next iteration would start with a clearer reading order and one consistent device representation, then test whether people understand “All clear” and a change alert. The supplied evaluation does not state sample size or scale definition and does not demonstrate reduced checking or improved focus in everyday use. These are next steps, not fixes already completed."
+  },
+  {
+    "lang": "en",
+    "title": "Shared work and production credits",
+    "url": "checkless.html#credits",
+    "text": "Shared work and production credits Team: Anushka, Suji and Kiara. Suji developed device concepts and sketches, revised the proposal/deck, explored model generation and produced the Concept 1 commercial. Kiara contributed poster alternatives and the initial script behind my snowstorm direction. My role includes infographic iterations, AI-assisted model preparation, storyboards, generated scene production and editing. NotebookLM, Tripo3D and WAN 2.5 through fal.ai are documented in my workflow. AI assistance is identified alongside the work; generated actors and product shots are not presented as footage we filmed. Music and voice authorship are not independently established, and no original composition or voice-performance credit is claimed."
+  },
+  {
+    "lang": "en",
+    "title": "Craigslist Redesign",
+    "url": "craigslist.html#overview",
+    "text": "← Back to projects Information architecture · Team Project Craigslist Redesign A clearer path from search to seller. A five-person course redesign connecting browsing, listing information and contact. I contributed to the presentation design, research communication and team preparation. Explore the architecture ↓ Student redesign and prototype; verification, ratings and payment remain proposed features. My contribution Presentation design · Research communication Scope Information Architecture 1 · Winter 2024 Tools Figma · Canva (shared team workflow) Deliverable Student redesign and prototype; verification, ratings and payment remain proposed features."
+  },
+  {
+    "lang": "en",
+    "title": "A clearer route from browsing to contact",
+    "url": "craigslist.html#outcome",
+    "text": "A clearer route from browsing to contact The team’s redesign proposes a more structured homepage, a smaller first layer of filters, and listing pages with related posts, seller information and direct contact options. It retains recognisable parts of the existing browsing structure while making the next action easier to find in the design. Redesigned homepage — shared team prototype. Account wireframe with proposed verification fields — team design artefact."
+  },
+  {
+    "lang": "en",
+    "title": "My contribution to the team story",
+    "url": "craigslist.html#contribution",
+    "text": "My contribution to the team story I contributed to presentation design and research communication: I worked on the visual presentation as teammates supplied material, prepared to explain the survey and usability approach, and coordinated a practice run so we could discuss our decisions together. This was shared presentation work, not sole ownership of the research or interface prototype. The five-person Craft Collective team developed the proposal, research, personas, architecture, wireframes and prototype together. Nicholas shared the prototype and flows; Damian contributed competitor analysis, wireframes and substantial presentation layout; Maryama contributed persona work; Yoseph contributed to the shared design explanation and presentation. Individual artefacts below are credited as team work unless authorship is established more specifically."
+  },
+  {
+    "lang": "en",
+    "title": "Separate research plans from observations",
+    "url": "craigslist.html#research",
+    "text": "Separate research plans from observations The final presentation contains a task-based think-aloud protocol, recorded task observations, survey material and competitor comparisons. The protocol asked someone to choose an item and explain their path while a facilitator documented the experience. Its future-tense instructions describe the method; the observation records are the evidence that work was carried out. The team synthesised three concerns: too many steps before key listing details appear, waiting for seller responses, and uncertainty about bots or fraudulent posts. These informed the design directions. I do not report an unverified final participant count or claim that the redesigned prototype was subsequently validated. Persona material informed needs such as readable, image-led browsing, clear listing information and credible contact. Personal profiles, participant names, raw responses and private research records are not reproduced here."
+  },
+  {
+    "lang": "en",
+    "title": "Compare the path before changing the screen",
+    "url": "craigslist.html#architecture",
+    "text": "Compare the path before changing the screen Current and proposed user flows make the purchase path explicit: search or browse, inspect a listing, contact the seller and decide whether to continue. The proposed flow simplifies category access and adds an online payment route as a concept. The sitemap comparison reorganises entry points and account functions into a more deliberate hierarchy. Current user flow from the original final presentation — team work. Proposed user flow — team work; payment is a proposed feature. Current sitemap — original presentation preview. Proposed sitemap — original presentation preview. The original presentation previews preserve the diagrams; their fine text is limited by the available export resolution. The accompanying explanation describes the intended changes without inventing missing labels."
+  },
+  {
+    "lang": "en",
+    "title": "Keep familiarity, expose the next decision",
+    "url": "craigslist.html#interface",
+    "text": "Keep familiarity, expose the next decision Low- and high-fidelity wireframes develop the homepage, account, listing and item-detail views. The homepage groups links into categories; additional filters sit behind “More Filters”; item views introduce related listings and contact options. Account verification and ratings explore how trust might be communicated. These are interface proposals. Verification, ratings or payment screens do not prove fraud prevention, secure transactions or an implemented service. Accessibility was a design intention; the material does not establish successful assistive-technology testing of the redesign."
+  },
+  {
+    "lang": "en",
+    "title": "What I would carry into another iteration",
+    "url": "craigslist.html#reflection",
+    "text": "What I would carry into another iteration The strongest part of this project is the connection between a browsing problem, an architectural change and the screen that expresses it. Presenting that connection taught me to make the evidence behind a decision visible and to distinguish my communication work from the team’s prototype work. A next round would compare locating a relevant listing and contacting a seller across the current site and redesign, checking task success, reading clarity and trust cues. No before/after improvement or reduced fraud is claimed. The proposed identity checks would also need a separate privacy and feasibility review."
+  },
+  {
+    "lang": "en",
+    "title": "Project credits",
+    "url": "craigslist.html#credits",
+    "text": "Project credits Course: Information Architecture 1, Winter 2024. Team: Anushka Jain, Damian Casas, Maryama Ibrahim, Nicholas Gomes and Yoseph Shibeshi. Design artefacts and presentation: shared team work in Figma and Canva. Craigslist branding and original-site imagery belong to their respective owners; this is an independent student redesign, not commissioned work."
+  },
+  {
+    "lang": "hi",
+    "title": "ANURAGA",
+    "url": "projects-hi.html#project-anuraga",
+    "text": "UX/UI · डेवलपमेंट · सोलो ANURAGA रिश्तों में संवाद का कॉन्सेप्ट, मोबाइल डिज़ाइन से ब्राउज़र प्रोटोटाइप तक। केस स्टडी पढ़ें → लाइव डेमो ↗"
+  },
+  {
+    "lang": "hi",
+    "title": "Safeway",
+    "url": "projects-hi.html#project-safeway",
+    "text": "UX/UI · टीम प्रोजेक्ट Safeway टीम का ट्रांज़िट कॉन्सेप्ट: व्यवधान की जानकारी, सुलभ विकल्प और स्पष्ट अगले कदम।"
+  },
+  {
+    "lang": "hi",
+    "title": "Interactive International Student Financial Dashboard",
+    "url": "projects-hi.html#project-dashboard",
+    "text": "डेवलपमेंट · सोलो Interactive International Student Financial Dashboard नमूना पढ़ाई लागत खोजें, तुलना करें, बजट बनाएँ और अस्थायी पंक्ति जोड़ें। केस स्टडी पढ़ें → लाइव डेमो ↗"
+  },
+  {
+    "lang": "hi",
+    "title": "The Cost of Being an International Student",
+    "url": "projects-hi.html#project-cost-story",
+    "text": "डेवलपमेंट · सोलो The Cost of Being an International Student चार्ट, फ़िल्टर और CAD/INR दृश्यों में चार साल की पढ़ाई का व्यक्तिगत अनुमान। केस स्टडी पढ़ें → लाइव डेमो ↗"
+  },
+  {
+    "lang": "hi",
+    "title": "Checkless",
+    "url": "projects-hi.html#project-checkless",
+    "text": "UX/UI · टीम प्रोजेक्ट Checkless टीम का पहनने योग्य उपकरण कॉन्सेप्ट: इन्फ़ोग्राफ़िक, AI-सहायता से बना 3D मॉडल और अलग श्रेय वाले दो विज्ञापन।"
+  },
+  {
+    "lang": "hi",
+    "title": "Craigslist Website Redesign",
+    "url": "projects-hi.html#project-craigslist",
+    "text": "UX/UI · टीम प्रोजेक्ट Craigslist Website Redesign टीम का सूचना-संरचना रीडिज़ाइन: स्पष्ट ब्राउज़िंग, लिस्टिंग की जानकारी और खरीदार–विक्रेता संपर्क।"
+  },
+  {
+    "lang": "hi",
+    "title": "कौशल और सेवाएँ",
+    "url": "expertise-hi.html#skills",
+    "text": "कौशल और सेवाएँ रिज़्यूमे ↗ डिज़ाइन और मोशन F Figma Ai Illustrator Ps Photoshop Ae After Effects M Maya C Canva P Processing कोड और डेवलपमेंट 5 HTML 3 CSS JS JavaScript B Bootstrap GH GitHub J Java jQ jQuery ↔ AJAX N Node.js Py Python C++ C++ डेटा और API ▥ Chart.js ▦ DataTables { } JSON ⇄ API integration UX & interaction UX रिसर्च उपयोगिता परीक्षण सर्वे और थिंक-अलाउड परीक्षण सूचना संरचना साइटमैप उपयोग-प्रवाह पर्सोना यात्रा मानचित्र संज्ञानात्मक एर्गोनॉमिक्स इंटरैक्शन डिज़ाइन सूचना डिज़ाइन इंटरफ़ेस डिज़ाइन दृश्य डिज़ाइन वायरफ़्रेम प्रोटोटाइप सुलभता तकनीकी चित्रण"
+  },
+  {
+    "lang": "hi",
+    "title": "काम में दिखते कौशल",
+    "url": "expertise-hi.html",
+    "text": "काम में दिखते कौशल सूचना संरचना → ANURAGA साइटमैप फ्रंट-एंड डेवलपमेंट → चेक-इन फ्लो जर्नी मैपिंग → Safeway परिदृश्य इंटरैक्शन डिज़ाइन → व्यवधान और रीरूटिंग JavaScript और DataTables → गतिशील तुलना Chart.js → जुड़े डेटा दृश्य"
+  },
+  {
+    "lang": "hi",
+    "title": "मिलिए अनुष्का से",
+    "url": "meet-hi.html#about",
+    "text": "मिलिए अनुष्का से थोड़ा और करीब ↓"
+  },
+  {
+    "lang": "hi",
+    "title": "सोच। दृष्टि। कार्यकारी निदेशक।",
+    "url": "meet-hi.html#story",
+    "text": "मिलिए उनके अनेक रूपों से सोच। दृष्टि। कार्यकारी निदेशक। डिज़ाइनर। डेवलपर। मॉडल। क्यूरेटर। वक्ता। अनुष्का एक बहुविषयक डिज़ाइनर और डेवलपर हैं। उनका काम UI/UX, शोध, सूचना संरचना, इंटरेक्शन और इंटरफ़ेस डिज़ाइन, दृश्य संचार, प्रोटोटाइपिंग और फ्रंट-एंड डेवलपमेंट तक फैला है। मॉडेलिंग, कंटेंट निर्माण और सार्वजनिक वक्तृत्व भी उनकी रचनात्मक साधना के समान रूप से महत्वपूर्ण हिस्से हैं।"
+  },
+  {
+    "lang": "hi",
+    "title": "घर से निकलकर, अपनी राह पर।",
+    "url": "meet-hi.html#journey",
+    "text": "परिचय से आगे, अनुष्का। 01 / उनकी यात्रा घर से निकलकर, अपनी राह पर। मूल रूप से मुंबई, भारत की रहने वाली अनुष्का अब टोरंटो, कनाडा में रहती हैं।"
+  },
+  {
+    "lang": "hi",
+    "title": "शुरुआत कोड से हुई।",
+    "url": "meet-hi.html#code",
+    "text": "< / > AJ ✧ 02 / उनके काम को जोड़ता सूत्र शुरुआत कोड से हुई। उन्होंने टोरंटो मेट्रोपॉलिटन यूनिवर्सिटी में कंप्यूटर साइंस की पढ़ाई शुरू की, फिर जॉर्ज ब्राउन पॉलिटेक्निक में इंटरेक्शन डिज़ाइन का रास्ता चुना। उनके पोर्टफ़ोलियो में मोबाइल ऐप प्रोटोटाइप, सहयोग से बने इंटरफ़ेस प्रोजेक्ट और इंटरैक्टिव डेटा अनुभव शामिल हैं। वह इंटरफ़ेस की दृश्य संरचना और उसे प्रतिक्रिया देने योग्य बनाने वाले फ्रंट-एंड व्यवहार, दोनों पर काम करती हैं।"
+  },
+  {
+    "lang": "hi",
+    "title": "स्क्रीन से परे",
+    "url": "meet-hi.html#beyond",
+    "text": "03 / उपस्थिति और अभिव्यक्ति स्क्रीन से परे मॉडल। प्रेरणा। वक्ता। डिज़ाइन के साथ-साथ अनुष्का की रचनात्मक साधना हाई-फ़ैशन, प्रतीकात्मक अभिव्यक्ति, सार्वजनिक वक्तृत्व और मंच पर उपस्थिति तक फैली है। और पल देखें"
+  },
+  {
+    "lang": "hi",
+    "title": "मॉडेलिंग और रनवे",
+    "url": "meet-hi.html#modelling",
+    "text": "मुल्लई हैंडलूम ड्रेस का वैश्विक लॉन्च, 2025, UofT बड़ी करने के लिए तस्वीर चुनें। मॉडेलिंग और रनवे अपने डिज़ाइन अभ्यास के साथ अनुष्का हाई-फ़ैशन, रनवे और एडिटोरियल मॉडेलिंग में विशेषज्ञता रखती हैं। उनके मॉडेलिंग पोर्टफ़ोलियो में अप्रैल 2023 में The Miss Canada Nation Universe, 2024 में The Well में The Vanguard International और 2025 में यूनिवर्सिटी ऑफ़ टोरंटो में मुल्लई हैंडलूम ड्रेसेज़ के वैश्विक लॉन्च में उनकी भागीदारी दर्ज है। उनका मॉडेलिंग पोर्टफ़ोलियो देखें ↗"
+  },
+  {
+    "lang": "hi",
+    "title": "आवाज़ और पहचान",
+    "url": "meet-hi.html#awards",
+    "text": "श्रोताओं के सामने बोलती अनुष्का। आवाज़ और पहचान “मुझे किसी कमरे में श्रोताओं से बोलना उतना ही पसंद है, जितना स्क्रीन के दूसरी ओर किसी के लिए डिज़ाइन करना।” 2023 TEDx TMU Ambassador Award टोरंटो मेट्रोपॉलिटन यूनिवर्सिटी 2023 शीर्ष 20 — Toastmasters TEDx TMU सार्वजनिक वक्तृत्व प्रतियोगिता टोरंटो मेट्रोपॉलिटन यूनिवर्सिटी 2024 Canva 100 डिज़ाइन उपलब्धि प्रमाणपत्र Canva"
+  },
+  {
+    "lang": "hi",
+    "title": "आइए, साथ काम करें।",
+    "url": "contact-hi.html#contact",
+    "text": "आइए, साथ काम करें। डिज़ाइन और डेवलपमेंट के अवसरों, क्रिएटिव डायरेक्शन या सहयोग के लिए मुझे सीधे ईमेल करें। मुझे लिखें पहला नाम उपनाम ईमेल संदेश आपका संदेश भेजने के लिए आपके ईमेल ऐप में खुलेगा। ईमेल LinkedIn GitHub Instagram"
+  },
+  {
+    "lang": "hi",
+    "title": "ANURAGA",
+    "url": "anuraga-hi.html#overview",
+    "text": "← परियोजनाएँ इंटरैक्शन डिज़ाइन · फ्रंट-एंड डेवलपमेंट ANURAGA रिश्तों के स्वास्थ्य और संवाद का ऐप मुश्किल बातचीत से पहले, खुद को समझने का एक शांत पल। मैंने रिश्तों में संवाद के एक विचार को प्रोजेक्ट प्लान और मोबाइल डिज़ाइन से ब्राउज़र प्रोटोटाइप तक विकसित किया—पहले अपनी भावना पहचानना, फिर अपनी ज़रूरत को शब्द देना। लाइव डेमो खोलें ↗ कौशल और सेवाएँ → ब्राउज़र प्रोटोटाइप; गहरे विश्लेषण वाले फीचर अभी अवधारणा हैं। मेरा योगदान सोलो प्रोजेक्ट · डिज़ाइन और फ्रंट-एंड डेवलपमेंट दायरा इंटरफ़ेस डेवलपमेंट 1 · फ़ॉल 2025 उपकरण HTML, CSS, JavaScript, Bootstrap परिणाम ब्राउज़र प्रोटोटाइप; गहरे विश्लेषण वाले फीचर अभी अवधारणा हैं।"
+  },
+  {
+    "lang": "hi",
+    "title": "पहले वह पहचानें जिसे शब्द दिए जा सकें",
+    "url": "anuraga-hi.html#context",
+    "text": "पहले वह पहचानें जिसे शब्द दिए जा सकें शुरुआती विचार यह था कि भावनात्मक बातचीत के बीच अपनी भावनाएँ और ज़रूरतें समझाना कठिन हो सकता है। मेरे प्लान का प्राथमिक समूह 18–30 वर्ष के युवा थे, और पहला काम आत्मचिंतन रखा गया। यह डिज़ाइन का आधार और प्रस्तावित दर्शक समूह था, पूर्ण यूज़र स्टडी का निष्कर्ष नहीं। मैं चाहती थी कि शुरुआत सहज हो और व्यक्ति को तुरंत अपने अटैचमेंट पैटर्न का विश्लेषण न करना पड़े।"
+  },
+  {
+    "lang": "hi",
+    "title": "तीन रास्ते, एक तत्काल काम",
+    "url": "anuraga-hi.html#structure",
+    "text": "तीन रास्ते, एक तत्काल काम होम को डेली चेक-इन, अटैचमेंट इनसाइट्स और कम्युनिकेशन टूलकिट में बाँटा। चेक-इन में पहले मूड, फिर ज़रूरत और एक छोटा चिंतन आता है। गहरी जानकारी दूसरे रास्तों में रखी गई। यहीं सूचना संरचना अनुभव के भावनात्मक स्वर का साथ देती है: हर गतिविधि की निश्चित जगह है और पहली बातचीत सीमित, स्पष्ट रहती है। कौशल का प्रमाण सूचना संरचना: मूल साइटमैप तत्काल आत्मचिंतन को गहरी जानकारी और संवाद संसाधनों से अलग रखता है। मूल प्रोजेक्ट प्लान का साइटमैप: होम से तीन अलग गतिविधियाँ।"
+  },
+  {
+    "lang": "hi",
+    "title": "स्पष्ट क्रम के साथ गर्मजोशी",
+    "url": "anuraga-hi.html#design",
+    "text": "स्पष्ट क्रम के साथ गर्मजोशी मोबाइल डिज़ाइन में गहरे लाल रंग, फिंगरप्रिंट हार्ट, पारदर्शी कार्ड और एकसमान आइकन हैं। फिंगरप्रिंट पहचान और निकटता से जुड़ता है; दोहराए गए नेविगेशन पैटर्न इस अभिव्यक्ति को संरचना देते हैं। मूड और ज़रूरत के विकल्प लिखने से पहले पहचानने में मदद करते हैं। डिज़ाइन स्टेटमेंट और बाद का चिंतन दोनों में यही चुनौती है: गर्मजोशी बनाए रखते हुए कॉन्ट्रास्ट, टच टार्गेट और स्पष्टता जाँचना। भावनात्मक असर की पुष्टि यूज़र टेस्टिंग से होनी बाकी है। मूल नीड्स सिलेक्टर: लिखने से पहले सहायता की ज़रूरत पहचानना। अटैचमेंट इनसाइट्स का दृश्य विचार; व्यक्तिगत विश्लेषण नहीं। कम्युनिकेशन टूलकिट का दृश्य विचार और दोहराया गया एक्शन क्रम।"
+  },
+  {
+    "lang": "hi",
+    "title": "दृश्य डिज़ाइन से ब्राउज़र व्यवहार तक",
+    "url": "anuraga-hi.html#build",
+    "text": "दृश्य डिज़ाइन से ब्राउज़र व्यवहार तक मैंने HTML, CSS, JavaScript और Bootstrap से ब्राउज़र इंटरफ़ेस बनाया। होम से तीन मुख्य रास्ते खुलते हैं। चेक-इन में मूड बटन, ज़रूरत का मेन्यू और चिंतन का टेक्स्ट जुड़ते हैं। लाइव स्क्रिप्ट सबसे नया चेक-इन इसी ब्राउज़र की लोकल स्टोरेज में anuraga_last_checkin के नाम से सेव करती है। यह स्थानीय डेमो है, अकाउंट सिस्टम या सुरक्षित निजी डायरी नहीं। इसे नमूना टेक्स्ट से आज़माएँ। इनसाइट्स और टूलकिट अभी कॉन्सेप्ट स्क्रीन हैं। प्रोटोटाइप चेक-इन का विश्लेषण या व्यक्तिगत सलाह तैयार नहीं करता। कौशल का प्रमाण फ्रंट-एंड इंटरैक्शन: बटन स्टेट, फॉर्म इनपुट, नेविगेशन और ब्राउज़र स्टोरेज स्थिर स्क्रीन को एक चलने वाले फ्लो में बदलते हैं।"
+  },
+  {
+    "lang": "hi",
+    "title": "इस विकास से क्या सीखा",
+    "url": "anuraga-hi.html#reflection",
+    "text": "इस विकास से क्या सीखा क्रम महत्वपूर्ण है: असाइनमेंट 1 में विचार और साइटमैप बना; असाइनमेंट 2 में मोबाइल दृश्य भाषा विकसित हुई; असाइनमेंट 3 के चिंतन में लैंडिंग पेज और मेन्यू कार्यान्वयन का पड़ाव थे। बाद के लाइव संस्करण में लोकल चेक-इन फ्लो जुड़ा। मेरे चिंतन की मुख्य चुनौती भावनात्मक दृश्य डिज़ाइन को उपयोगिता बनाए रखते हुए रिस्पॉन्सिव कोड में बदलना थी। अगला कदम टास्क-आधारित टेस्टिंग है: क्या व्यक्ति चेक-इन ढूँढकर पूरा कर सकता है और समझता है कि क्या सेव होता है? आगे बढ़ने से पहले एरर स्टेट, कॉन्ट्रास्ट और टच टार्गेट भी जाँचूँगी। नतीजा एक डिज़ाइन सिस्टम और ब्राउज़र प्रोटोटाइप है—रिश्तों में सुधार का मापा हुआ प्रमाण नहीं।"
+  },
+  {
+    "lang": "hi",
+    "title": "Safeway",
+    "url": "safeway-hi.html#overview",
+    "text": "← परियोजनाएँ UX/UI और इंटरैक्शन डिज़ाइन · टीम कॉन्सेप्ट Safeway परिचित सफ़र बदल जाए, तब अगला कदम स्पष्ट हो। TTC यात्रा का एक कॉन्सेप्ट, जिसमें रास्तों के विकल्प, व्यवधान की जानकारी और सुलभ विकल्प अधिक सूचित यात्रा का आधार हैं। मेरे योगदान में वायरफ़्रेम/प्रोटोटाइप का साझा काम और परियोजना की प्रस्तुति शामिल है। फ्लो देखें ↓ कौशल और सेवाएँ → ट्रांज़िट डिज़ाइन कॉन्सेप्ट; लाइव डेटा और सुरक्षा मानदंड लागू नहीं हैं। मेरा योगदान वायरफ़्रेम/प्रोटोटाइप का साझा काम · प्रस्तुति दायरा फ़िज़िकल इंटरफ़ेस · टीम प्रोजेक्ट · विंटर 2026 उपकरण Figma, Canva परिणाम ट्रांज़िट डिज़ाइन कॉन्सेप्ट; लाइव डेटा और सुरक्षा मानदंड लागू नहीं हैं।"
+  },
+  {
+    "lang": "hi",
+    "title": "सबसे तेज़ रास्ते से आगे",
+    "url": "safeway-hi.html#context",
+    "text": "सबसे तेज़ रास्ते से आगे ब्रीफ़ का सवाल है: रास्ता तेज़ हो, लेकिन देर रात, छूटी घोषणा या बंद एलिवेटर के कारण उस पर भरोसा करना कठिन हो, तब क्या? Safeway संदर्भ और अगले कदम स्पष्ट करने वाली नेविगेशन परत का विचार है। कॉन्सेप्ट में फ़ास्टेस्ट रूट के साथ सेफ़ मोड है, जिसमें रोशनी, भीड़, समय और सुलभता जैसे प्रस्तावित कारक आते हैं। इन मानदंडों की पुष्टि होनी बाकी है; ये सबसे सुरक्षित रास्ता पहचानने की प्रमाणित विधि नहीं हैं।"
+  },
+  {
+    "lang": "hi",
+    "title": "प्रोजेक्ट में मेरा योगदान",
+    "url": "safeway-hi.html#contribution",
+    "text": "प्रोजेक्ट में मेरा योगदान टीम की योजना में Iel और Gege के साथ वायरफ़्रेम/प्रोटोटाइप पर साझा काम और प्रस्तुति की ज़िम्मेदारी मुझे दी गई थी। मैंने इंटरफ़ेस के साझा विकास और परियोजना को समझाने में योगदान दिया। यहाँ के जर्नी, फ़्लो और ब्रांड आर्टिफ़ैक्ट टीम के काम हैं; मैं इनके अकेले लेखकीय श्रेय का दावा नहीं करती। यह साझा टीम प्रोजेक्ट है। यहाँ मेरा ध्यान उन परिदृश्यों, निर्णयों और इंटरफ़ेस कार्य पर है जिनमें मैंने योगदान दिया। कौशल का प्रमाण इंटरैक्शन डिज़ाइन: बदली यात्रा स्थिति को समझने योग्य अलर्ट, रास्ते के विकल्प और आगे बढ़ने के स्पष्ट कदम से जोड़ना।"
+  },
+  {
+    "lang": "hi",
+    "title": "दो जर्नी समस्या को ठोस बनाती हैं",
+    "url": "safeway-hi.html#journeys",
+    "text": "दो जर्नी समस्या को ठोस बनाती हैं प्रोजेक्ट के द्वितीयक शोध नोट्स रात की अनिश्चितता और नेविगेशन व सुरक्षा की बिखरी जानकारी देखते हैं। प्रस्ताव में रिसर्च और टेस्टिंग की योजना है; इससे यह साबित नहीं होता कि पूर्ण प्रतिभागी अध्ययन ने समाधान की पुष्टि की। Jason और Rosie अलग ज़रूरतों को समझने के लिए डिज़ाइन पर्सोना हैं। उनकी जर्नी व्यवधान के असर को ठोस बनाती है। Jason: बदलाव नज़र आए PA घोषणा छूटने पर आगे कहाँ जाना है स्पष्ट नहीं रहता। जर्नी दृश्य व्याख्या, हैप्टिक अलर्ट और बदलाव के बाद लगातार पुष्टि का अवसर दिखाती है। Rosie: विकल्प उपयोगी हो बंद एलिवेटर रास्ता रोक सकता है। जर्नी स्टेप-फ़्री मार्गदर्शन, सुलभता स्थिति और केवल चेतावनी के बजाय वैकल्पिक रास्ते की ज़रूरत दिखाती है। Jason की जर्नी: छूटी जानकारी → स्पष्ट दृश्य/हैप्टिक अलर्ट और पुष्टि। Rosie की जर्नी: असुलभ रास्ता → स्थिति की जानकारी और सुलभ विकल्प। पर्सोना प्रोफ़ाइल देखें Jason · प्रोजेक्ट पर्सोना Rosie · प्रोजेक्ट पर्सोना"
+  },
+  {
+    "lang": "hi",
+    "title": "अलर्ट के बाद अगला कदम चाहिए",
+    "url": "safeway-hi.html#flow",
+    "text": "अलर्ट के बाद अगला कदम चाहिए फ्लो सेफ़ मोड और पास के स्टॉप से शुरू होता है, फिर स्टॉप विवरण, आगमन की जानकारी और स्टॉप तक नेविगेशन देता है। व्यवधान पर अलर्ट और प्रस्तावित सुरक्षित या सुलभ रीरूट के बाद यात्रा जारी रहती है। प्रतीक्षा भी अनुभव का हिस्सा है: फ्लो में वेटिंग ज़ोन, घटना रिपोर्ट और आपातकालीन संपर्क हैं। यह प्रस्तावित बदलावों को स्पष्ट करता है; लाइव डिटेक्शन या आपातकालीन सेवा इंटीग्रेशन का डेमो नहीं है। यूज़र फ्लो: स्टॉप देखना, बदलाव पर प्रतिक्रिया और यात्रा जारी रखना। शाखाएँ पढ़ने के लिए पूरी छवि खोलें।"
+  },
+  {
+    "lang": "hi",
+    "title": "दिखाई देने वाले विकल्पों से भरोसा",
+    "url": "safeway-hi.html#interface",
+    "text": "दिखाई देने वाले विकल्पों से भरोसा इंटरफ़ेस में रूट सर्च, परिवहन का चुनाव, रास्तों की तुलना और यात्रा स्थिति एक अनुभव में आते हैं। विकल्प समय और ट्रांसफ़र दिखाते हैं; यात्रा स्क्रीन अगला स्टॉप और प्रगति सामने रखती है। शील्ड मैस्कॉट और लाल/मिंट रंग पहचान बनाते हैं। मूल स्क्रीन का “Your ride is protected” प्रस्तावित आश्वासन है, यात्री की सुरक्षा की गारंटी नहीं। अगली पुनरावृत्ति में भाषा को यह फर्क स्पष्ट करना चाहिए। यात्रा दर्ज करने के बाद परिवहन चुनना। प्रस्तावित रास्तों और ट्रांसफ़र की तुलना। यात्रा स्थिति का कॉन्सेप्ट: अगला स्टॉप, प्रगति और रास्ते का संदर्भ। ब्रांड और प्रस्तुति के दृश्य देखें मूल ब्रांड सिस्टम, प्रोजेक्ट आर्टिफ़ैक्ट के रूप में सुरक्षित। टीम प्रोजेक्ट का सहायक प्रचार दृश्य। टीम की प्रचार इन्फ़ोग्राफ़िक का ऊपरी हिस्सा। मूल सर्वे QR का गंतव्य वेब कॉपी में शामिल नहीं है।"
+  },
+  {
+    "lang": "hi",
+    "title": "अवधारणा और उसे जाँचने का स्पष्ट रास्ता",
+    "url": "safeway-hi.html#outcome",
+    "text": "अवधारणा और उसे जाँचने का स्पष्ट रास्ता दिए गए काम में ब्रीफ़, शोध नोट्स, पर्सोना, जर्नी, फ्लो, ब्रांड सिस्टम और इंटरफ़ेस स्क्रीन जुड़ते हैं। ये प्रस्तावित इंटरैक्शन समझाते हैं, सुरक्षा परिणाम सिद्ध नहीं करते। अगले चरण में जाँचूँगी कि यात्री व्यवधान देखता है, समझता है और उपयोगी विकल्प चुन पाता है या नहीं। इस शोध में दिव्यांग यात्रियों को शामिल करूँगी और कॉन्ट्रास्ट, रंग से अलग स्थिति संकेत, सहमति, रिपोर्टिंग के दुरुपयोग और भविष्य के डेटा फ़ीड की विश्वसनीयता की समीक्षा करूँगी। लाइव TTC डेटा, हैप्टिक्स, स्थान-आधारित सुरक्षा संकेत और सुलभ रास्तों की पुष्टि बनाना और जाँचना बाकी है। दिए गए दस्तावेज़ों में सुरक्षा या टास्क पूर्ण होने में सुधार मापा नहीं गया।"
+  },
+  {
+    "lang": "hi",
+    "title": "परियोजना का श्रेय और दायरा",
+    "url": "safeway-hi.html#credits",
+    "text": "परियोजना का श्रेय और दायरा टीम की योजना में शोध Yusuf, MVP की परिभाषा Gege, वायरफ़्रेम/प्रोटोटाइप का साझा काम Iel, Gege और मुझे, तथा प्रस्तुति मुझे दी गई है। Figma स्रोत अप्रैल 2026 का है और परियोजना की योजना से मेल खाता है। ब्रांड, जर्नी और इंटरफ़ेस सामग्री को साझा परियोजना के रूप में दिखाया गया है। Mobbin और मौजूदा ट्रांज़िट उत्पाद संदर्भ थे, टीम के बनाए मूल इंटरफ़ेस नहीं। TTC यात्रा का संदर्भ है, ग्राहक या साझेदार की स्वीकृति नहीं। लाइव फ़ीड या सेवा-इंटीग्रेशन का प्रदर्शन नहीं है।"
+  },
+  {
+    "lang": "hi",
+    "title": "Interactive International Student Financial Dashboard",
+    "url": "dashboard-hi.html#overview",
+    "text": "← परियोजनाएँ डेवलपमेंट · DataTables प्रूफ़ ऑफ़ कॉन्सेप्ट Interactive International Student Financial Dashboard एक विद्यार्थी की लागत-कथा से दूसरों के लिए खोजने योग्य तालिका तक। मैंने ब्राउज़र में एक प्रूफ़ ऑफ़ कॉन्सेप्ट बनाया जिसमें खोजने योग्य लागत उदाहरण, बजट कैलकुलेटर और अस्थायी नई प्रविष्टियाँ हैं—एक छात्र तुलना टूल की संभावनाएँ दिखाने के लिए। लाइव डेमो खोलें ↗ कौशल और सेवाएँ → नमूना डेटा वाला कार्यशील ब्राउज़र प्रूफ़ ऑफ़ कॉन्सेप्ट। मेरा योगदान सोलो कोर्सवर्क · इंटरफ़ेस डिज़ाइन और डेवलपमेंट दायरा असाइनमेंट 2 · प्लगइन कार्यान्वयन उपकरण HTML, CSS, JavaScript, jQuery, DataTables परिणाम नमूना डेटा वाला कार्यशील ब्राउज़र प्रूफ़ ऑफ़ कॉन्सेप्ट।"
+  },
+  {
+    "lang": "hi",
+    "title": "आँकड़ों को जाँचने योग्य बनाना",
+    "url": "dashboard-hi.html#purpose",
+    "text": "आँकड़ों को जाँचने योग्य बनाना कॉस्ट स्टोरी टोरंटो में मेरे अनुमानित अनुभव को दिखाती है। दूसरा असाइनमेंट अलग काम देखता है: संस्थानों और शहरों के संरचित उदाहरण खोजना और तुलना करना। मैंने HTML तालिका में खोज, क्रम और पेजिनेशन जोड़ने के लिए DataTables चुना। इससे आँकड़े और उनके नोट्स केवल चार्ट के पीछे छिपने के बजाय सामने रहते हैं।"
+  },
+  {
+    "lang": "hi",
+    "title": "बजट समझने के तीन तरीके",
+    "url": "dashboard-hi.html#interactions",
+    "text": "बजट समझने के तीन तरीके खोज और क्रम शहर या संस्थान खोजें, कॉलम का क्रम बदलें और पेज देखें। ब्राउज़र जाँच में Toronto खोजने पर आठ में से चार उदाहरण मिले। अनुमान बदलें कैलकुलेटर वार्षिक ट्यूशन और उड़ानों में दर्ज मासिक खर्च के बारह महीने जोड़ता है, फिर कार्यक्रम के वर्षों से गुणा करता है। घरेलू मुद्रा के विकल्प तय दरें इस्तेमाल करते हैं। नमूना अनुमान जोड़ें फॉर्म DataTables के row API से नई पंक्ति जोड़कर सारांश अपडेट करता है। नई प्रविष्टि उस पेज सत्र में खोजी जा सकती है। मौजूदा डेमो का बजट परिणाम और अस्थायी पंक्ति जोड़ने वाला फ़ॉर्म। शुरुआती परिणाम पूर्वनिर्धारित उदाहरण है।"
+  },
+  {
+    "lang": "hi",
+    "title": "प्लगइन का केंद्रित कार्यान्वयन",
+    "url": "dashboard-hi.html#build",
+    "text": "प्लगइन का केंद्रित कार्यान्वयन इंटरफ़ेस HTML/CSS में, तालिका का व्यवहार jQuery और DataTables से, और गणना व पंक्ति अपडेट JavaScript में हैं। इन इंटरैक्शन के डेमो के लिए बैकएंड नहीं चाहिए। कैलकुलेटर और नमूना संस्थान तालिका अलग उदाहरण हैं। दर्ज की गई पंक्तियाँ चल रही तालिका में रहती हैं; डेटाबेस या सबमिशन सेवा लागू नहीं है। कौशल का प्रमाण JavaScript और प्लगइन इंटीग्रेशन: खोज, नई पंक्ति, अपडेट होते आँकड़े और स्पष्ट बजट गणना लाइव डेमो में देखी जा सकती हैं।"
+  },
+  {
+    "lang": "hi",
+    "title": "प्रूफ़ ऑफ़ कॉन्सेप्ट में क्या बाकी है",
+    "url": "dashboard-hi.html#limits",
+    "text": "प्रूफ़ ऑफ़ कॉन्सेप्ट में क्या बाकी है संस्थान के आँकड़े उदाहरणात्मक अनुमान हैं, वर्तमान सत्यापित ट्यूशन दरें नहीं। तालिका में CAD और USD दोनों हैं, लेकिन शीर्ष सारांश बिना समान मुद्रा में बदले मूल राशियाँ जोड़ता है। उनसे वास्तविक किफ़ायत का क्रम तय नहीं करना चाहिए। कैलकुलेटर का शुरुआती उदाहरण भी डिफ़ॉल्ट इनपुट से दोबारा निकले कुल से अलग है। निर्णय टूल बनाने से पहले इसे ठीक करना, मुद्राएँ एकसमान करना, इनपुट जाँचना, दर की तारीख दिखाना और भरोसेमंद डेटा स्रोत जोड़ना ज़रूरी है। मौजूदा नतीजा इंटरैक्शन और प्लगइन इंटीग्रेशन का कार्यशील डेमो है, वित्तीय सलाह या बेहतर छात्र निर्णयों का परीक्षित प्रमाण नहीं।"
+  },
+  {
+    "lang": "hi",
+    "title": "The Cost of Being an International Student",
+    "url": "cost-story-hi.html#overview",
+    "text": "← परियोजनाएँ डेवलपमेंट · इंटरैक्टिव डेटा स्टोरीटेलिंग The Cost of Being an International Student एक अनुमान, दो मुद्राओं से देखा गया। टोरंटो में पढ़ाई की मेरी अनुमानित चार-वर्षीय लागत की इंटरैक्टिव कहानी। चार्ट, श्रेणी फ़िल्टर और CAD/INR दृश्य पाठक को कुल राशि और उसके पीछे के खर्चों के बीच ले जाते हैं। लाइव डेमो खोलें ↗ कौशल और सेवाएँ → व्यक्तिगत लागत अनुमान पर आधारित कार्यशील डेटा स्टोरी। मेरा योगदान सोलो कोर्सवर्क · डेटा विज़ुअलाइज़ेशन और डेवलपमेंट दायरा असाइनमेंट 1 · डेटा से कहानी कहना उपकरण HTML, CSS, JavaScript, Chart.js परिणाम व्यक्तिगत लागत अनुमान पर आधारित कार्यशील डेटा स्टोरी।"
+  },
+  {
+    "lang": "hi",
+    "title": "विदेश में पढ़ाई की लागत का पैमाना समझना",
+    "url": "cost-story-hi.html#purpose",
+    "text": "विदेश में पढ़ाई की लागत का पैमाना समझना मैं दिखाना चाहती थी कि ट्यूशन, रोज़मर्रा के खर्च और घर की यात्रा पूरी पढ़ाई में कैसे जुड़ते हैं। कहानी $278,960 CAD के अनुमानित चार-वर्षीय कुल से शुरू होती है, फिर उसके हिस्से देखने देती है। यह मेरे प्रोजेक्ट का अनुमान है, अंतरराष्ट्रीय छात्रों का सर्वे या सभी के खर्च का ऑडिट नहीं। वार्षिक श्रेणियाँ $69,740 बनाती हैं; चार-वर्षीय परिदृश्य उसी राशि को चार बार दोहराता है।"
+  },
+  {
+    "lang": "hi",
+    "title": "कुल दृश्य, विवरण और नज़रिए में बदलाव",
+    "url": "cost-story-hi.html#design",
+    "text": "कुल दृश्य, विवरण और नज़रिए में बदलाव डोनट चार्ट वार्षिक कुल में श्रेणियों का हिस्सा दिखाता है। बार चार्ट राशियों की तुलना करता है और टाइमलाइन चार वर्षों का संचय दिखाती है। अलग दृश्य अलग प्रश्नों का उत्तर देते हैं। CAD और INR नियंत्रण दिखाई गई मुद्रा बदलते हैं। Academic, Living, Personal और Travel फ़िल्टर श्रेणी चार्ट अपडेट करते हैं। पूरी तालिका हर श्रेणी रखती है; स्वास्थ्य बीमा शून्य है क्योंकि प्रोजेक्ट उसे ट्यूशन में शामिल मानता है। लाइव चार्ट व्यक्तिगत लागत श्रेणियों का अनुपात दिखाता है।"
+  },
+  {
+    "lang": "hi",
+    "title": "दृश्यों को आपस में जोड़ना",
+    "url": "cost-story-hi.html#build",
+    "text": "दृश्यों को आपस में जोड़ना डोनट, बार और लाइन चार्ट Chart.js से बनाए। JavaScript मुद्रा फ़ॉर्मैटिंग, श्रेणी चुनाव, टूलटिप और तालिका को जोड़ता है। कहानी और दृश्य एक छोटे, स्पष्ट डेटासेट पर आधारित हैं। कोड 1 CAD = ₹68.7738 की तय दर इस्तेमाल करता है। यह उदाहरणात्मक रूपांतरण है, लाइव विनिमय-दर फ़ीड नहीं। श्रेणी फ़िल्टर डोनट और बार चार्ट बदलते हैं; चार-वर्षीय टाइमलाइन और पूरी तालिका समग्र परिदृश्य बनाए रखते हैं। कौशल का प्रमाण डेटा संचार और JavaScript: जुड़े चार्ट शीर्ष अनुमान को उसकी श्रेणियों और दूसरी मुद्रा के नज़रिए से जोड़ते हैं।"
+  },
+  {
+    "lang": "hi",
+    "title": "आगे क्या बेहतर करूँगी",
+    "url": "cost-story-hi.html#reflection",
+    "text": "आगे क्या बेहतर करूँगी नतीजा एक कार्यशील व्यक्तिगत डेटा स्टोरी है, जिसकी मुद्रा और श्रेणी नियंत्रण ब्राउज़र में जाँचे गए। गणना देखी जा सकती है, लेकिन चार-वर्षीय परिदृश्य वार्षिक लागत समान मानता है; महँगाई और विनिमय-दर बदलाव नहीं गिनता। अगले चरण में स्रोत की तारीख और धारणाएँ स्पष्ट करूँगी, होवर-आधारित चार्ट विवरण के कीबोर्ड व टच विकल्प दूँगी और जाँचूँगी कि पाठक समझते हैं कौन-से दृश्य फ़िल्टर से बदलते हैं। पूरी तालिका उपयोगी टेक्स्ट विकल्प है, लेकिन उससे पूरा डेमो सुलभ सिद्ध नहीं होता। डैशबोर्ड इसी विषय को अलग इंटरैक्शन से आगे बढ़ाता है: व्यक्तिगत कहानी से उदाहरणों की खोजने योग्य सूची तक।"
+  },
+  {
+    "lang": "hi",
+    "title": "Checkless",
+    "url": "checkless-hi.html#overview",
+    "text": "← प्रोजेक्ट पर वापस Physical Interfaces · टीम प्रोजेक्ट Checkless कम जाँचना। अधिक स्पष्ट संकेत। पहनने योग्य और कीचेन में बदलने वाले उपकरण की अवधारणा: उपकरण-चित्र, जनरेट किया 3D मॉडल, इन्फ़ोग्राफ़िक और दो AI-सहायता से बने विज्ञापन। मेरा योगदान दृश्य संचार, मॉडल तैयार करने और फ़िल्म के विकास में है। दोनों फ़िल्में देखें ↓ टीम की अवधारणा और संचार सामग्री; काम करते इलेक्ट्रॉनिक्स या लाइव इंटीग्रेशन का प्रदर्शन नहीं। मेरा योगदान दृश्य संचार · AI-सहायता से मॉडल और फ़िल्म निर्माण दायरा Physical Interfaces · जनवरी–फ़रवरी 2026 टूल NotebookLM · Tripo3D · WAN 2.5 / fal.ai डिलिवरेबल टीम की अवधारणा और संचार सामग्री; काम करते इलेक्ट्रॉनिक्स या लाइव इंटीग्रेशन का प्रदर्शन नहीं।"
+  },
+  {
+    "lang": "hi",
+    "title": "कहानी कहने के दो तरीके",
+    "url": "checkless-hi.html#films",
+    "text": "कहानी कहने के दो तरीके बर्फ़ीला तूफ़ान — मेरी कॉन्सेप्ट फ़िल्म आपका ब्राउज़र यह वीडियो नहीं चला सकता। स्टोरीबोर्ड का विकास, AI की मदद से दृश्य बनाना और संपादन: Anushka। Kiara की शुरुआती स्क्रिप्ट से विकसित। यह मेरा बर्फ़ीले तूफ़ान वाला संस्करण है; टीम ने अलग Concept 1 फ़िल्म चुनी। वीडियो खोलें Concept 1 — टीम का चुना विज्ञापन आपका ब्राउज़र यह वीडियो नहीं चला सकता। निर्माण: Suji। टीम की साझा अवधारणा और स्टोरीबोर्ड प्रक्रिया के अंतर्गत विकसित; मेरे दो स्टोरीबोर्ड भी इस विकास का हिस्सा थे। AI से बने चित्र और वीडियो प्रस्तावित अनुभव दिखाते हैं। वीडियो खोलें दोनों फ़िल्में एक प्रस्तावित उत्पाद समझाती हैं। जनरेट किए गए वीडियो में पहनने योग्य उपकरण, सूचनाएँ और छात्र-परिस्थितियाँ अवधारणा के दृश्य रूप हैं; ये काम करते हार्डवेयर या लाइव इंटीग्रेशन का प्रदर्शन नहीं हैं।"
+  },
+  {
+    "lang": "hi",
+    "title": "साझा अवधारणा में मेरा योगदान",
+    "url": "checkless-hi.html#contribution",
+    "text": "साझा अवधारणा में मेरा योगदान मैंने अवधारणा और पिच को स्पष्ट करने में योगदान दिया, NotebookLM में शुरुआती डेक बनाए और AI की मदद से इन्फ़ोग्राफ़िक के ड्राफ़्ट तथा संशोधित विकल्प तैयार किए। टीम के उपकरण-चित्रों से Tripo3D मॉडल बनाया, एक्सपोर्ट की समस्याओं पर काम किया और STL अपलोड किया। विज्ञापन के लिए मैंने दो स्टोरीबोर्ड दिशाएँ तैयार कीं, दृश्य-चित्र और कैमरा ऐंगल के विकल्प विकसित किए, fal.ai पर WAN 2.5 क्लिप बनाए और अपनी बर्फ़ीले तूफ़ान वाली फ़िल्म के संस्करणों को जोड़ा व छोटा किया। मैंने साझा फ़ाइलें व्यवस्थित कीं और सामग्री की समीक्षा तथा चयन में भी योगदान दिया।"
+  },
+  {
+    "lang": "hi",
+    "title": "एक संकेत कि बार-बार जाँचना रुक सकता है",
+    "url": "checkless-hi.html#context",
+    "text": "एक संकेत कि बार-बार जाँचना रुक सकता है Checkless कक्षा-संबंधी अपडेट की अनिश्चितता पर केंद्रित है: कमरा बदल सकता है, मीटिंग बदल सकती है या छात्र कई चैनल बार-बार जाँच सकता है। टीम ने समन्वय का बोझ कम करने की दिशा चुनी, जिसमें ध्यान देने योग्य बदलाव न होने पर स्पष्ट “All clear” स्थिति दिखाई जाए। शुरुआती पिच में इंटरव्यू सामग्री का सार है, लेकिन मैं उन इंटरव्यू को स्वयं करने का दावा नहीं करती। अवधारणा शैक्षणिक संचार को एक प्रस्तावित स्तर पर जोड़ती है; इन डिलिवरेबल्स में कोर्स प्लेटफ़ॉर्म से जुड़ी सेवा लागू नहीं की गई।"
+  },
+  {
+    "lang": "hi",
+    "title": "बदल सकने वाले रूप से जनरेट किए मॉडल तक",
+    "url": "checkless-hi.html#form",
+    "text": "बदल सकने वाले रूप से जनरेट किए मॉडल तक Suji ने उपकरण के कॉन्सेप्ट चित्र और आगे/पीछे के तंत्र के स्केच बनाए: घड़ी जैसा छोटा उपकरण जिसे कीचेन के रूप में भी रखा जा सके। प्रस्तावित इंटरैक्शन में तीन बटन स्थिति जाँचने, स्पष्टीकरण माँगने और अपडेट स्वीकार करने के काम आते हैं। मैंने टीम के इन चित्रों को Tripo3D में image-to-3D जनरेशन के लिए इस्तेमाल किया। संशोधन के दौरान स्क्रीन के अक्षर बिगड़ने और ज्योमेट्री की सीमाएँ सामने आईं। एक्सपोर्ट किया STL मॉडल का डिलिवरेबल है; इससे काम करने वाले इलेक्ट्रॉनिक्स, उत्पादन के लिए तैयार इंजीनियरिंग या निर्मित उत्पाद सिद्ध नहीं होता। बदल सकने वाले उपकरण के स्केच — Suji। प्रस्तावित रूप में स्ट्रैप या कीरिंग लगाया जा सकता है। टीम के उपकरण-चित्र से बना मेरा Tripo3D संस्करण। जनरेट किए मेश में अक्षरों का बिगड़ना दिखाई देता है।"
+  },
+  {
+    "lang": "hi",
+    "title": "प्रस्ताव को आसानी से समझाना",
+    "url": "checkless-hi.html#visuals",
+    "text": "प्रस्ताव को आसानी से समझाना मेरे इन्फ़ोग्राफ़िक विकल्प संक्षिप्त परिचय और बिखरे अपडेट की समस्या के विस्तृत स्पष्टीकरण के बीच विकसित हुए। टीम ने जानकारी और उपकरण के सही चित्रण का संतुलन रखते हुए संशोधित विकल्प 3 को प्रिंट के लिए चुना। यह चयनित आर्टवर्क है; इससे प्रिंट पूरा होने की पुष्टि नहीं होती। चयनित इन्फ़ोग्राफ़िक, संशोधित विकल्प 3 — Anushka, AI की मदद से। मूल आर्टवर्क और जनरेशन चिह्न सुरक्षित हैं। संशोधित विकल्प 1 — Anushka। टीम द्वारा विचार किया गया जानकारी के क्रम का एक विकल्प। शुरुआती पोस्टर विकल्प — Kiara। इसका सुरक्षा-केंद्रित संदेश बाद की शैक्षणिक अपडेट वाली दिशा से अलग है।"
+  },
+  {
+    "lang": "hi",
+    "title": "मूल्यांकन से क्या स्पष्ट हुआ",
+    "url": "checkless-hi.html#reflection",
+    "text": "मूल्यांकन से क्या स्पष्ट हुआ फ़रवरी के टीम मूल्यांकन में मॉडल की बारीकियों और इन्फ़ोग्राफ़िक में समस्या के स्पष्टीकरण की प्रशंसा हुई। साथ ही पढ़ने की शुरुआत, अधिक जानकारी, उपकरण-चित्रों की असंगति, पोस्टरों के तालमेल और स्पष्ट निर्देशों पर सुधार सुझाए गए। दृश्य एकरूपता पर प्रतिक्रियाएँ मिली-जुली थीं; इसलिए इन्हें सुधार की दिशा माना जाना चाहिए। अगले संशोधन में मैं पढ़ने का स्पष्ट क्रम और उपकरण का एक जैसा रूप रखूँगी, फिर जाँचूँगी कि लोग “All clear” और बदलाव का अलर्ट समझते हैं या नहीं। दिए मूल्यांकन में प्रतिभागियों की संख्या या स्केल की परिभाषा नहीं है और यह रोज़मर्रा में जाँचना कम होने या ध्यान बढ़ने का प्रमाण नहीं देता। ये आगे के कदम हैं, पहले से किए सुधार नहीं।"
+  },
+  {
+    "lang": "hi",
+    "title": "साझा काम और निर्माण का श्रेय",
+    "url": "checkless-hi.html#credits",
+    "text": "साझा काम और निर्माण का श्रेय टीम: Anushka, Suji और Kiara। Suji ने उपकरण की अवधारणा और स्केच बनाए, प्रस्ताव/डेक संशोधित किया, मॉडल जनरेशन पर प्रयोग किए और Concept 1 विज्ञापन बनाया। Kiara ने पोस्टर विकल्प और मेरी बर्फ़ीले तूफ़ान वाली दिशा की शुरुआती स्क्रिप्ट दी। मेरा योगदान इन्फ़ोग्राफ़िक संशोधन, AI-सहायता से मॉडल तैयार करना, स्टोरीबोर्ड, दृश्य जनरेशन और संपादन है। मेरी प्रक्रिया में NotebookLM, Tripo3D और fal.ai पर WAN 2.5 दर्ज हैं। काम के साथ AI की सहायता स्पष्ट की गई है; जनरेट किए पात्र और उत्पाद-दृश्य हमारे द्वारा फ़िल्माए गए वीडियो के रूप में प्रस्तुत नहीं हैं। संगीत और आवाज़ का स्वतंत्र लेखकीय श्रेय स्थापित नहीं है; मैं मूल संगीत-रचना या आवाज़ के प्रदर्शन का दावा नहीं करती।"
+  },
+  {
+    "lang": "hi",
+    "title": "Craigslist रीडिज़ाइन",
+    "url": "craigslist-hi.html#overview",
+    "text": "← प्रोजेक्ट पर वापस सूचना संरचना · टीम प्रोजेक्ट Craigslist रीडिज़ाइन खोज से विक्रेता तक अधिक स्पष्ट रास्ता। पाँच सदस्यों का कोर्स रीडिज़ाइन जो ब्राउज़िंग, लिस्टिंग की जानकारी और संपर्क को जोड़ता है। मैंने प्रस्तुति के डिज़ाइन, शोध समझाने और टीम की तैयारी में योगदान दिया। सूचना संरचना देखें ↓ छात्र रीडिज़ाइन और प्रोटोटाइप; वेरिफ़िकेशन, रेटिंग और भुगतान प्रस्तावित फ़ीचर हैं। मेरा योगदान प्रस्तुति का डिज़ाइन · शोध का संचार दायरा Information Architecture 1 · Winter 2024 टूल Figma · Canva (टीम की साझा प्रक्रिया) डिलिवरेबल छात्र रीडिज़ाइन और प्रोटोटाइप; वेरिफ़िकेशन, रेटिंग और भुगतान प्रस्तावित फ़ीचर हैं।"
+  },
+  {
+    "lang": "hi",
+    "title": "ब्राउज़ करने से संपर्क तक स्पष्ट रास्ता",
+    "url": "craigslist-hi.html#outcome",
+    "text": "ब्राउज़ करने से संपर्क तक स्पष्ट रास्ता टीम के रीडिज़ाइन में व्यवस्थित होमपेज, फ़िल्टर की छोटी शुरुआती परत और संबंधित पोस्ट, विक्रेता की जानकारी व सीधे संपर्क के विकल्प वाले लिस्टिंग पेज प्रस्तावित हैं। डिज़ाइन में ब्राउज़िंग के परिचित हिस्से रखते हुए अगला कदम अधिक स्पष्ट किया गया है। रीडिज़ाइन किया होमपेज — टीम का साझा प्रोटोटाइप। प्रस्तावित वेरिफ़िकेशन फ़ील्ड वाला अकाउंट वायरफ़्रेम — टीम का डिज़ाइन आर्टिफ़ैक्ट।"
+  },
+  {
+    "lang": "hi",
+    "title": "टीम की प्रस्तुति में मेरा योगदान",
+    "url": "craigslist-hi.html#contribution",
+    "text": "टीम की प्रस्तुति में मेरा योगदान मैंने प्रस्तुति के डिज़ाइन और शोध समझाने में योगदान दिया: साथियों की सामग्री के साथ दृश्य प्रस्तुति पर काम किया, सर्वे और उपयोगिता-जाँच की प्रक्रिया समझाने की तैयारी की और अभ्यास का समन्वय किया ताकि हम अपने निर्णय साथ में समझ सकें। यह साझा प्रस्तुति का काम था; शोध या इंटरफ़ेस प्रोटोटाइप का अकेला लेखकीय श्रेय नहीं। पाँच सदस्यों की Craft Collective टीम ने प्रस्ताव, शोध, पर्सोना, आर्किटेक्चर, वायरफ़्रेम और प्रोटोटाइप पर साझा काम किया। Nicholas ने प्रोटोटाइप और फ़्लो साझा किए; Damian ने प्रतिस्पर्धी विश्लेषण, वायरफ़्रेम और प्रस्तुति के बड़े हिस्से में योगदान दिया; Maryama ने पर्सोना और Yoseph ने डिज़ाइन के स्पष्टीकरण व प्रस्तुति में योगदान दिया। नीचे सामग्री को टीम के काम के रूप में श्रेय दिया गया है, जहाँ अलग लेखक निश्चित नहीं है।"
+  },
+  {
+    "lang": "hi",
+    "title": "शोध की योजना और अवलोकन को अलग रखना",
+    "url": "craigslist-hi.html#research",
+    "text": "शोध की योजना और अवलोकन को अलग रखना अंतिम प्रस्तुति में कार्य-आधारित think-aloud की प्रक्रिया, दर्ज कार्य-अवलोकन, सर्वे सामग्री और प्रतिस्पर्धी तुलना हैं। प्रक्रिया में व्यक्ति को कोई वस्तु चुनते हुए अपने रास्ते की सोच बतानी थी और संचालक को अनुभव दर्ज करना था। भविष्यकाल में लिखे निर्देश विधि समझाते हैं; दर्ज अवलोकन काम किए जाने का प्रमाण हैं। टीम ने तीन चिंताएँ सामने रखीं: लिस्टिंग की मुख्य जानकारी तक पहुँचने में कई कदम, विक्रेता के जवाब का इंतज़ार और बॉट या धोखाधड़ी वाली पोस्ट को लेकर संदेह। इनसे डिज़ाइन की दिशा बनी। मैं अपुष्ट अंतिम प्रतिभागी संख्या या रीडिज़ाइन के बाद प्रोटोटाइप के सत्यापन का दावा नहीं करती। पर्सोना सामग्री से पढ़ने योग्य, चित्र-आधारित ब्राउज़िंग, स्पष्ट लिस्टिंग और भरोसेमंद संपर्क जैसी ज़रूरतें सामने आईं। व्यक्तिगत प्रोफ़ाइल, प्रतिभागियों के नाम, मूल जवाब और निजी शोध रिकॉर्ड यहाँ प्रकाशित नहीं हैं।"
+  },
+  {
+    "lang": "hi",
+    "title": "स्क्रीन बदलने से पहले रास्ते की तुलना",
+    "url": "craigslist-hi.html#architecture",
+    "text": "स्क्रीन बदलने से पहले रास्ते की तुलना मौजूदा और प्रस्तावित यूज़र फ़्लो खरीद का रास्ता स्पष्ट करते हैं: खोज या ब्राउज़ करना, लिस्टिंग देखना, विक्रेता से संपर्क और आगे बढ़ने का निर्णय। प्रस्तावित फ़्लो में श्रेणियों तक पहुँच सरल की गई और ऑनलाइन भुगतान का कॉन्सेप्ट जोड़ा गया। साइटमैप तुलना प्रवेश बिंदुओं और अकाउंट के कार्यों को अधिक व्यवस्थित क्रम देती है। मूल अंतिम प्रस्तुति का मौजूदा यूज़र फ़्लो — टीम का काम। प्रस्तावित यूज़र फ़्लो — टीम का काम; भुगतान एक प्रस्तावित फ़ीचर है। मौजूदा साइटमैप — मूल प्रस्तुति का प्रीव्यू। प्रस्तावित साइटमैप — मूल प्रस्तुति का प्रीव्यू। मूल प्रस्तुति के प्रीव्यू आरेख सुरक्षित रखते हैं; उपलब्ध एक्सपोर्ट के रिज़ॉल्यूशन से छोटे अक्षरों की स्पष्टता सीमित है। साथ का स्पष्टीकरण अनुपलब्ध लेबल गढ़े बिना प्रस्तावित बदलाव बताता है।"
+  },
+  {
+    "lang": "hi",
+    "title": "परिचित संरचना में अगला निर्णय स्पष्ट करना",
+    "url": "craigslist-hi.html#interface",
+    "text": "परिचित संरचना में अगला निर्णय स्पष्ट करना कम और अधिक फ़िडेलिटी वाले वायरफ़्रेम होमपेज, अकाउंट, लिस्टिंग और वस्तु के विवरण को विकसित करते हैं। होमपेज लिंक को श्रेणियों में रखता है; अतिरिक्त फ़िल्टर “More Filters” के पीछे हैं; वस्तु के पेज पर संबंधित लिस्टिंग और संपर्क के विकल्प हैं। अकाउंट वेरिफ़िकेशन और रेटिंग भरोसा समझाने के प्रस्ताव हैं। ये इंटरफ़ेस के प्रस्ताव हैं। वेरिफ़िकेशन, रेटिंग या भुगतान की स्क्रीन धोखाधड़ी रोकने, सुरक्षित लेन-देन या लागू सेवा का प्रमाण नहीं हैं। पहुँच-योग्यता डिज़ाइन का उद्देश्य था; सामग्री में रीडिज़ाइन की सहायक तकनीक के साथ सफल जाँच स्थापित नहीं होती।"
+  },
+  {
+    "lang": "hi",
+    "title": "अगले संशोधन में क्या आगे ले जाऊँगी",
+    "url": "craigslist-hi.html#reflection",
+    "text": "अगले संशोधन में क्या आगे ले जाऊँगी इस परियोजना का मजबूत हिस्सा ब्राउज़िंग की समस्या, आर्किटेक्चर के बदलाव और उसे दिखाने वाली स्क्रीन का संबंध है। इस संबंध को प्रस्तुत करने से मैंने निर्णय के पीछे का आधार स्पष्ट करना और अपने संचार के योगदान को टीम के प्रोटोटाइप के काम से अलग बताना सीखा। अगले दौर में मौजूदा साइट और रीडिज़ाइन पर संबंधित लिस्टिंग ढूँढने व विक्रेता से संपर्क करने की तुलना करूँगी, जिसमें कार्य की सफलता, पढ़ने की स्पष्टता और भरोसे के संकेत जाँचे जाएँ। पहले/बाद के सुधार या धोखाधड़ी कम होने का दावा नहीं है। प्रस्तावित पहचान-जाँच के लिए गोपनीयता और व्यवहार्यता की अलग समीक्षा चाहिए।"
+  },
+  {
+    "lang": "hi",
+    "title": "परियोजना का श्रेय",
+    "url": "craigslist-hi.html#credits",
+    "text": "परियोजना का श्रेय कोर्स: Information Architecture 1, Winter 2024। टीम: Anushka Jain, Damian Casas, Maryama Ibrahim, Nicholas Gomes और Yoseph Shibeshi। Figma और Canva में डिज़ाइन सामग्री तथा प्रस्तुति टीम का साझा काम है। Craigslist की ब्रांडिंग और मूल साइट के चित्र संबंधित स्वामियों के हैं; यह स्वतंत्र छात्र रीडिज़ाइन है, कमीशन किया काम नहीं।"
+  },
+  {
+    "lang": "en",
+    "title": "NASA Logo Reveal",
+    "url": "nasa-logo.html",
+    "text": "3D · Adobe After Effects · An orbital-footage composite that moves from animated type to a clean NASA logo reveal. An eight-second compositing study combining orbital footage, moving type and a NASA insignia reveal. The sequence moves from a photographic world into a clean graphic finish."
+  },
+  {
+    "lang": "en",
+    "title": "Everyday Magic",
+    "url": "everyday-magic.html",
+    "text": "3D · Adobe After Effects · A live-action VFX study that gives an ordinary gesture a small, luminous twist. A live-action visual-rhetoric study using an animated light accent around an everyday object. The setting stays familiar while the composite introduces a brief moment of the impossible."
+  },
+  {
+    "lang": "en",
+    "title": "Identity vs Expectation",
+    "url": "identity-expectation.html",
+    "text": "3D · Adobe After Effects · An organic form meets a rigid square in a shape-morph study of identity, pressure and release. A shape-morph animation about the tension between authentic self-expression and external conformity. An organic yellow form is compressed by a square, breaks its constraint and returns to its own shape."
+  },
+  {
+    "lang": "en",
+    "title": "The Pi Song",
+    "url": "pi-song.html",
+    "text": "3D · Adobe After Effects · A kinetic-typography project translating π into rhythm and visual depth. Animatic and rough cut available. A kinetic-typography project translating the first 100 digits of π into a timed visual sequence. One case study follows the project from its preproduction board and animatic into a rough cut and a supplied production still."
+  },
+  {
+    "lang": "en",
+    "title": "3D",
+    "url": "projects.html?filter=3d",
+    "text": "3D Visualization 3 · NASA Logo Reveal · Everyday Magic · Identity vs Expectation · The Pi Song"
+  },
+  {
+    "lang": "hi",
+    "title": "NASA Logo Reveal",
+    "url": "nasa-logo-hi.html",
+    "text": "3D · Adobe After Effects · कक्षीय फ़ुटेज और गतिशील अक्षरों से NASA के चिह्न तक पहुँचने वाली कम्पोज़िट। आठ सेकंड की कम्पोज़िटिंग स्टडी, जिसमें कक्षीय फ़ुटेज, गतिशील अक्षर और NASA के चिह्न का रिवील जुड़ते हैं। फ़ोटोग्राफ़िक दृश्य से साफ़ ग्राफ़िक अंत तक का क्रम।"
+  },
+  {
+    "lang": "hi",
+    "title": "Everyday Magic",
+    "url": "everyday-magic-hi.html",
+    "text": "3D · Adobe After Effects · लाइव-ऐक्शन VFX स्टडी, जो रोज़मर्रा के हावभाव में चमकता हुआ छोटा बदलाव लाती है। लाइव-ऐक्शन विज़ुअल रेटॉरिक की स्टडी, जिसमें रोज़मर्रा की वस्तु के आसपास गतिशील रोशनी जुड़ती है। परिचित माहौल में एक क्षण के लिए असंभव का एहसास आता है।"
+  },
+  {
+    "lang": "hi",
+    "title": "Identity vs Expectation",
+    "url": "identity-expectation-hi.html",
+    "text": "3D · Adobe After Effects · पहचान, दबाव और मुक्ति की शेप-मॉर्फ स्टडी में एक जैविक आकार कठोर चौकोर फ़्रेम से मिलता है। प्रामाणिक अभिव्यक्ति और बाहरी अनुरूपता के तनाव पर आधारित शेप-मॉर्फ ऐनिमेशन। पीला जैविक आकार चौकोर फ़्रेम में दबता है, उसकी सीमा तोड़ता है और अपना रूप फिर पाता है।"
+  },
+  {
+    "lang": "hi",
+    "title": "The Pi Song",
+    "url": "pi-song-hi.html",
+    "text": "3D · Adobe After Effects · π को लय और दृश्य गहराई में बदलने वाला काइनेटिक टाइपोग्राफ़ी प्रोजेक्ट। ऐनिमैटिक और रफ़ कट उपलब्ध हैं। काइनेटिक टाइपोग्राफ़ी का प्रोजेक्ट, जिसमें π के पहले 100 अंकों को समयबद्ध दृश्य क्रम में बदला गया है। एक ही केस स्टडी में प्रीप्रोडक्शन बोर्ड और ऐनिमैटिक से रफ़ कट तथा दिए गए प्रोडक्शन स्टिल तक के चरण हैं।"
+  },
+  {
+    "lang": "hi",
+    "title": "3D",
+    "url": "projects-hi.html?filter=3d",
+    "text": "3D Visualization 3 · NASA Logo Reveal · Everyday Magic · Identity vs Expectation · The Pi Song"
+  }
+]

@@ -39,7 +39,7 @@ const legacy={about:'meet',beyond:'beyond',skills:'expertise'};
 if(document.body.dataset.page==='home'&&legacy[location.hash.slice(1)])location.replace(file(legacy[location.hash.slice(1)]));
 function filterProjects(){
  const controls=[...document.querySelectorAll('[data-project-filter]')];if(!controls.length)return;
- const allowed=['all','design','development','favourites'];
+ const allowed=['all','design','development','3d','favourites'];
  const requested=new URL(location.href).searchParams.get('filter');
  const filter=allowed.includes(requested)?requested:'all';
  controls.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.projectFilter===filter)));
@@ -47,7 +47,7 @@ function filterProjects(){
  const cards=[...document.querySelectorAll('#work article')];let count=0;
  cards.forEach(card=>{
   const id=card.id.replace('project-','');
-  const categories=id==='anuraga'?['development','design']:['safeway','checkless','craigslist'].includes(id)?['design']:['development'];
+  const categories=card.dataset.projectCategories?card.dataset.projectCategories.split(/\s+/):id==='anuraga'?['development','design']:['safeway','checkless','craigslist'].includes(id)?['design']:['development'];
   const show=filter==='all'||(filter==='favourites'?id==='anuraga':categories.includes(filter));
   const box=card.closest('li')||card.closest('.project-feature-wrap');box.hidden=!show;if(show)count++;
  });
