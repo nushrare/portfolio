@@ -14,10 +14,10 @@
    if (reset) attempted = false;
   }
   function start() {
-   if (reduced.matches || attempted || card.closest('li')?.hidden || document.hidden) return;
+   if (link.closest('[data-dragging=true],[data-pointer-down=true]') || reduced.matches || attempted || card.closest('li')?.hidden || document.hidden) return;
    attempted = true;
    timer = setTimeout(() => {
-    if (reduced.matches || (!hovered && !focused) || document.hidden || (focusedCard && focusedCard !== card)) return;
+    if (link.closest('[data-dragging=true],[data-pointer-down=true]') || reduced.matches || (!hovered && !focused) || document.hidden || (focusedCard && focusedCard !== card)) return;
     if (active) active(); active = stop;
     const player = document.createElement('video'); video = player;
     player.className = 'project-preview'; player.muted = true; player.defaultMuted = true;
@@ -41,6 +41,7 @@
   new MutationObserver(() => { if (card.closest('li')?.hidden) { hovered = focused = false; stop(true); } }).observe(card.closest('li'), {attributes:true,attributeFilter:['hidden']});
   cleanups.push(() => { hovered = focused = false; stop(true); });
  });
+ document.addEventListener('project-preview-stop', () => { focusedCard = null; cleanups.forEach(stop => stop()); });
  const stopAll = () => { focusedCard = null; cleanups.forEach(stop => stop()); };
  reduced.addEventListener('change', stopAll);
  fineHover.addEventListener('change', stopAll);

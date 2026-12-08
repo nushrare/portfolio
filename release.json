@@ -1,6 +1,6 @@
 {
-  "release": "portfolio-20261207-restored-approved",
-  "previous_deployment": "9094a685415b7f1e6ba01e7dbfd0ed124f8db78b",
-  "pages": 32,
-  "source": "restored accepted prototype; latest rejected refinement excluded"
+  "release": "portfolio-20261208-approved",
+  "previous_deployment": "96e6accb0e4c717833474b3d0c0618d76fab4a0b",
+  "source": "approved main prototype",
+  "skills_in_practise_prototype_included": false
 }

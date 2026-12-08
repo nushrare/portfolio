@@ -1,0 +1,75 @@
+/* One software category at a time. Without enhancement every tool stays visible. */
+body[data-page="expertise"] .ribbon-toolkit{min-width:0;margin:0 0 2.5rem;padding-bottom:1.5rem;border-bottom:1px solid var(--line)}
+body[data-page="expertise"] .ribbon-heading{font:600 1.5rem/1.3 var(--sans);letter-spacing:-.025em;margin:0 0 1.1rem}
+body[data-page="expertise"] .ribbon-categories{display:flex;flex-wrap:wrap;gap:.25rem 1.7rem;margin:0 0 .6rem}
+body[data-page="expertise"] .ribbon-categories button{font:500 1rem/1.45 var(--sans);padding:.65rem 0;min-height:44px;border:0;border-bottom:2px solid transparent;border-radius:0;background:transparent;color:var(--muted);cursor:pointer;text-decoration:none}
+body[data-page="expertise"] .ribbon-categories button[aria-pressed="true"]{color:var(--ink);border-bottom-color:var(--accent)}
+body[data-page="expertise"] .ribbon-categories button:hover{color:var(--ink)}
+body[data-page="expertise"] .ribbon-group{padding:1rem 0;margin:0;min-width:0}
+body[data-page="expertise"] .ribbon-group h4{font:600 1rem/1.4 var(--sans);margin:0 0 1rem}
+body[data-page="expertise"] .ribbon-toolkit .tool-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1.25rem;animation:none;transform:none;width:100%;list-style:none;margin:0;padding:0}
+body[data-page="expertise"] .ribbon-toolkit .tool-item{display:flex;flex-direction:column;justify-content:flex-start;align-items:center;gap:.65rem;min-width:0;text-align:center;padding:.5rem 0}
+body[data-page="expertise"] .ribbon-toolkit .tool-logo{width:48px;height:48px;flex:0 0 48px;filter:none!important;transform:none!important;animation:none!important}
+body[data-page="expertise"] .ribbon-toolkit .tool-logo img{width:40px;height:40px;object-fit:contain}
+body[data-page="expertise"] .ribbon-toolkit .tool-name{font:500 1rem/1.45 var(--sans);color:var(--ink);overflow-wrap:normal}
+body[data-page="expertise"] .ribbon-toolkit[data-enhanced="true"] .ribbon-window{height:154px;overflow:auto hidden;scroll-behavior:auto;scrollbar-width:none;overscroll-behavior-x:contain;cursor:grab;max-width:100%;position:relative}
+.ribbon-window::-webkit-scrollbar{display:none}
+body[data-page="expertise"] .ribbon-toolkit[data-enhanced="true"] .ribbon-group{padding:12px 0;width:max-content;max-width:none;margin:0}
+body[data-page="expertise"] .ribbon-toolkit[data-enhanced="true"] .ribbon-group h4{display:none}
+body[data-page="expertise"] .ribbon-toolkit[data-enhanced="true"] .tool-grid{display:flex;flex-wrap:nowrap;gap:clamp(24px,3vw,48px);width:max-content;padding-inline:16px}
+body[data-page="expertise"] .ribbon-toolkit[data-enhanced="true"] .tool-item{flex:0 0 clamp(138px,14vw,196px);width:clamp(138px,14vw,196px);user-select:none;-webkit-user-drag:none}
+.ribbon-window img{-webkit-user-drag:none;user-select:none}
+body[data-page="expertise"] .ribbon-toolkit[data-enhanced="true"][data-overflow="true"] .ribbon-window{mask-image:linear-gradient(to right,transparent,#000 10px,#000 calc(100% - 10px),transparent)}
+body[data-page="expertise"] .ribbon-toolkit[data-dragging="true"] .ribbon-window{cursor:grabbing;user-select:none}
+body[data-page="expertise"] .ribbon-footer{min-height:44px;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+body[data-page="expertise"] .ribbon-status{font:.85rem/1.5 var(--sans);color:var(--muted);margin:0}
+body[data-page="expertise"] .ribbon-motion{font:500 .9rem/1.4 var(--sans);color:var(--ink);background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:.5rem .2rem;min-height:44px;cursor:pointer;text-decoration:none}
+body[data-page="expertise"] .ribbon-toolkit :is(button,.ribbon-window):focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+body[data-page="expertise"] .ribbon-methods{margin-top:0}
+@media(max-width:650px){body[data-page="expertise"] .ribbon-categories{gap:.1rem 1.25rem}body[data-page="expertise"] .ribbon-categories button{font-size:.95rem}body[data-page="expertise"] .ribbon-heading{font-size:1.35rem}}
+
+/* Compact, glanceable tool row. */
+body[data-page="expertise"] .ribbon-toolkit .tool-logo{width:34px;height:34px;flex-basis:34px}
+body[data-page="expertise"] .ribbon-toolkit .tool-logo img{width:28px;height:28px}
+body[data-page="expertise"] .ribbon-toolkit .tool-logo :is(.tool-adobe-ai,.tool-monogram){width:28px;height:28px;font-size:15px}
+body[data-page="expertise"] .ribbon-toolkit .tool-item{gap:.4rem;padding:.35rem 0}
+body[data-page="expertise"] .ribbon-toolkit[data-enhanced="true"] .tool-grid{gap:14px}
+body[data-page="expertise"] .ribbon-toolkit[data-enhanced="true"] .tool-item{flex:0 0 96px;width:96px}
+body[data-page="expertise"] .ribbon-toolkit[data-enhanced="true"] .ribbon-window{height:114px}
+body[data-page="expertise"] .ribbon-toolkit[data-enhanced="true"] .ribbon-group{padding:8px 0}
+
+/* Medium marks and a tighter reading span retain a gentle ribbon rhythm. */
+body[data-page="expertise"] .ribbon-toolkit .tool-logo{width:42px;height:42px;flex-basis:42px}
+body[data-page="expertise"] .ribbon-toolkit .tool-logo img{width:36px;height:36px}
+body[data-page="expertise"] .ribbon-toolkit .tool-logo :is(.tool-adobe-ai,.tool-monogram){width:36px;height:36px;font-size:19px}
+body[data-page="expertise"] .ribbon-toolkit[data-enhanced="true"] .tool-grid{gap:28px}
+body[data-page="expertise"] .ribbon-toolkit[data-enhanced="true"] .tool-item{flex:0 0 144px;width:144px}
+body[data-page="expertise"] .ribbon-toolkit[data-enhanced="true"] .ribbon-window{height:126px;max-width:1100px}
+body[data-page="expertise"] .ribbon-footer{max-width:1100px}
+
+/* Align the ribbon and its control to the established page margins. */
+body[data-page="expertise"] .ribbon-toolkit[data-enhanced="true"] .ribbon-window{max-width:100%;width:100%}
+body[data-page="expertise"] .ribbon-footer{max-width:none;width:100%}
+body[data-page="expertise"] .ribbon-toolkit[data-enhanced="true"] .tool-item{flex:0 0 156px;width:156px}
+
+/* Genuine tool links have matching pointer and keyboard feedback. */
+body[data-page="expertise"] .ribbon-toolkit .tool-link{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:.4rem;width:100%;color:var(--ink);text-decoration:none;border-radius:8px;padding:3px;cursor:pointer}
+body[data-page="expertise"] .ribbon-toolkit .tool-link .tool-logo{transition:filter 180ms ease,transform 180ms ease}
+body[data-page="expertise"] .ribbon-toolkit .tool-link:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+body[data-page="expertise"] .ribbon-toolkit .tool-link:focus-visible .tool-logo{filter:drop-shadow(0 0 7px #d4a65ba0)!important;transform:translateY(-2px)!important}
+@media(hover:hover) and (pointer:fine){body[data-page="expertise"] .ribbon-toolkit .tool-link:hover .tool-logo{filter:drop-shadow(0 0 7px #d4a65ba0)!important;transform:translateY(-2px)!important}body[data-page="expertise"] .ribbon-toolkit .tool-link:hover .tool-name{color:var(--accent)}}
+body[data-page="expertise"] .skills-services li{position:relative;isolation:isolate;overflow:hidden;transition:transform 180ms ease,border-color 180ms ease,box-shadow 180ms ease;cursor:default}
+body[data-page="expertise"] .skills-services li::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:0;background:radial-gradient(180px circle at var(--card-x,50%) var(--card-y,50%),#d6ae6e24,transparent 75%);transition:opacity 180ms ease}
+@media(hover:hover) and (pointer:fine){body[data-page="expertise"] .skills-services li:hover{transform:translateY(-3px);border-color:var(--accent);box-shadow:0 8px 22px #00000012}body[data-page="expertise"] .skills-services li:hover::before{opacity:1}}
+@media(prefers-reduced-motion:reduce){body[data-page="expertise"] .skills-services li,body[data-page="expertise"] .skills-services li::before,body[data-page="expertise"] .ribbon-toolkit .tool-logo{transition:none!important}body[data-page="expertise"] .skills-services li:hover,body[data-page="expertise"] .ribbon-toolkit .tool-link:is(:hover,:focus-visible) .tool-logo{transform:none!important}}
+
+/* Methods are readable content groups, rather than seventeen button-like controls. */
+body[data-page="expertise"] .method-library{padding:0;margin:0 0 1rem}
+body[data-page="expertise"] .method-library>h3{font:600 1.35rem/1.4 var(--sans);letter-spacing:-.02em;margin:0 0 1.4rem;color:var(--ink)}
+body[data-page="expertise"] .method-clusters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.7rem}
+body[data-page="expertise"] .method-cluster{border-top:1px solid var(--line);padding:1rem 0 0;min-width:0}
+body[data-page="expertise"] .method-cluster h4{font:600 1rem/1.45 var(--sans);color:var(--ink);margin:0 0 .8rem}
+body[data-page="expertise"] .method-list{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+body[data-page="expertise"] .method-list li{font:400 1rem/1.55 var(--sans);color:var(--muted);padding:0;border:0;border-radius:0;min-width:0;overflow-wrap:break-word;cursor:default}
+@media(max-width:1000px){body[data-page="expertise"] .method-clusters{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.7rem 1.4rem}}
+@media(max-width:520px){body[data-page="expertise"] .method-clusters{grid-template-columns:1fr;gap:1.4rem}}
