@@ -1,6 +1,13 @@
 {
-  "release": "portfolio-20261208-approved",
-  "previous_deployment": "96e6accb0e4c717833474b3d0c0618d76fab4a0b",
-  "source": "approved main prototype",
-  "skills_in_practise_prototype_included": false
+  "release": "portfolio-20261208-approved-final",
+  "previous_deployment": "7980bc4ffce2cc490298c955107a5d49ecdabe4d",
+  "pages": 32,
+  "scope": [
+    "unfolding-toolkit",
+    "mobile-ribbon-density",
+    "text-only-UX-hover",
+    "English-Hindi-parity",
+    "system-session-theme",
+    "mobile-About-ripple-steam"
+  ]
 }

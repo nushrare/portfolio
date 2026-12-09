@@ -27,10 +27,25 @@
   rail.addEventListener('scroll',sync,{passive:true});new ResizeObserver(()=>{const art=rail.querySelector('.card-art');rail.parentElement.style.setProperty('--arrow-y',`${art.getBoundingClientRect().height/2+4}px`);sync();}).observe(rail);reduced.addEventListener('change',cancel);sync();
  }
  document.querySelectorAll('.option-code-art[data-effect=ripple]').forEach(art=>{
-  const target=art.querySelector('.option-screen-target');
-  const stop=()=>{delete art.dataset.playing;};
-  target.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'&&fine.matches&&!still())art.dataset.playing='true';});
-  target.addEventListener('pointerleave',stop);target.addEventListener('pointercancel',stop);
-  reduced.addEventListener('change',stop);fine.addEventListener('change',stop);
+  const target=art.querySelector('.option-screen-target');if(!target)return;
+  const touch=matchMedia('(hover:none),(pointer:coarse)'),compact=matchMedia('(max-width:700px)');
+  let visible=false,inside=false;
+  const automatic=()=>touch.matches||compact.matches;
+  const sync=()=>{
+   const active=visible&&!document.hidden&&!still();
+   art.dataset.illustrationActive=String(active);
+   if(active&&(automatic()||inside))art.dataset.playing='true';else delete art.dataset.playing;
+  };
+  target.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'&&fine.matches){inside=true;sync();}});
+  const leave=()=>{inside=false;sync();};target.addEventListener('pointerleave',leave);target.addEventListener('pointercancel',leave);
+  reduced.addEventListener('change',sync);fine.addEventListener('change',leave);touch.addEventListener('change',leave);compact.addEventListener('change',leave);
+  document.addEventListener('visibilitychange',()=>{inside=!document.hidden&&fine.matches&&target.matches(':hover');sync();});
+  window.addEventListener('pagehide',()=>{visible=false;inside=false;sync();});
+  if('IntersectionObserver' in window){
+   const observer=new IntersectionObserver(entries=>{for(const entry of entries){visible=entry.isIntersecting&&entry.intersectionRatio>0;if(!visible)inside=false;sync();}},{threshold:0});observer.observe(art);
+  }else{
+   const measure=()=>{const r=art.getBoundingClientRect();visible=r.bottom>0&&r.top<innerHeight&&r.right>0&&r.left<innerWidth;sync();};window.addEventListener('scroll',measure,{passive:true});window.addEventListener('resize',measure);measure();
+  }
+  sync();
  });
 })();

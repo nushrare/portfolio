@@ -1,0 +1,14 @@
+/* Readable device-based appearance when the early theme script is unavailable. */
+@media(prefers-color-scheme:light){
+ :root:not([data-theme]){color-scheme:light;--brand-bronze:#80502f;--bg:#faf6ee;--ink:#2e1c15;--muted:#604738;--line:#d9c5a9;--panel:#f3e9da;--accent:#784622;--on:#fff6e6}
+ :root:not([data-theme]) .site-header{background:#faf6eeae;border-bottom-color:#b18b5740}
+ :root:not([data-theme]) .landing{--halo-ink:#422b1b;--halo-muted:#6a4e34;--halo-line:#9d7039;--halo-focus:#784622;background:radial-gradient(ellipse at 50% 66%,#e6a3aa36,transparent 62%),linear-gradient(135deg,#faf5e9,#f4e5d9 70%,#faf3e7);color:#422b1b}
+ :root:not([data-theme]) .hero-lotus{--petal-tip:#fff1de;--petal-rose:#e7a4ae;--petal-depth:#c57688;--petal-root:#a15c70}
+ :root:not([data-theme]) .landing .aura{background:radial-gradient(ellipse at 50% 47%,#edc57365,#f7eddb 48%,#faf6ee 83%)}
+ :root:not([data-theme]) .landing .aura::after{background:radial-gradient(ellipse at 50% 49%,transparent 12%,#f8f0e180 52%,#faf6ee 78%),repeating-conic-gradient(from 15deg at 50% 49%,transparent 0deg 6.9deg,#ae7c3230 7deg,transparent 7.08deg 12deg)}
+ html:not([data-theme])[lang] .landing .landing-content .signature-name{color:#422b1b}
+ :root:not([data-theme]) .landing-intro{color:#70553b}
+ :root:not([data-theme]) .landing-role,:root:not([data-theme]) .landing .secondary a,:root:not([data-theme]) .landing-work{color:#5d4029}
+}
+@media(prefers-color-scheme:dark){:root:not([data-theme]){color-scheme:dark;--brand-bronze:#efbf81;--bg:#201611;--ink:#f8ead7;--muted:#d6bca3;--line:#654a39;--panel:#2c1e17;--accent:#f1c586;--on:#28160d}}
+:root:not([data-theme]) .theme-toggle{display:none}

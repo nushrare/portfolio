@@ -47,7 +47,7 @@ html body #work #options-work-rail>.work-card{flex:0 0 calc((100% - var(--rail-g
 /* The existing discrete pixel wave repeats only for the duration of a screen hover. */
 .option-code-art[data-playing=true][data-effect=ripple] .pixel-ripple-cells rect{animation:selected-pixel-ripple 1.8s var(--ripple-delay) steps(3,end) infinite both}
 @keyframes selected-pixel-ripple{0%{opacity:0;transform:translateY(2px)}11%{opacity:.9;transform:translateY(-5px)}27%,100%{opacity:0;transform:translateY(0)}}
-@media(prefers-reduced-motion:reduce),(hover:none),(pointer:coarse){.option-code-art .option-steam,.option-code-art .laptop-star,.option-code-art[data-playing=true] .pixel-ripple-cells rect{animation:none!important;transform:none!important}.option-code-art .option-steam{opacity:.85}.pixel-ripple-cells rect{opacity:0!important}}
+@media(prefers-reduced-motion:reduce){.option-code-art .option-steam,.option-code-art .laptop-star,.option-code-art[data-playing=true] .pixel-ripple-cells rect{animation:none!important;transform:none!important}.option-code-art .option-steam{opacity:0!important}.pixel-ripple-cells rect{opacity:0!important}}
 /* Restore the accepted card scale and flank the thumbnail viewport. */
 #work .rail-stage{position:relative;margin-top:1.5rem;--arrow-y:109px}
 #work .rail-stage .options-rail-controls{display:contents}
@@ -80,3 +80,9 @@ body[data-page="expertise"] .toolkit-ai .tool-logo img{object-fit:contain;displa
 body[data-page="expertise"] .toolkit-ai .tool-logo .ai-logo-dark{display:none}
 html[data-theme="dark"] body[data-page="expertise"] .toolkit-ai .tool-logo .ai-logo-dark{display:block}
 html[data-theme="dark"] body[data-page="expertise"] .toolkit-ai .tool-logo .ai-logo-light{display:none}
+
+/* Illustration effects run only while visible. Small layouts and touch use viewport playback. */
+.option-code-art .option-steam,.option-code-art .laptop-star{animation-play-state:paused}
+.option-code-art[data-illustration-active="true"] .option-steam,.option-code-art[data-illustration-active="true"] .laptop-star{animation-play-state:running}
+@media(hover:none),(pointer:coarse),(max-width:700px){.option-code-art .laptop-star{animation:none!important;transform:none!important}}
+html[data-motion=reduce] .option-code-art .option-steam{opacity:0!important}

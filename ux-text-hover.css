@@ -1,0 +1,6 @@
+/* English-only UX text feedback. No movement, underline, border or link cursor. */
+body[data-page="expertise"] .method-library{--ux-hover-ink:#95520a;--ux-hover-glow:#c8974766}
+[data-theme="dark"] body[data-page="expertise"] .method-library{--ux-hover-ink:#ffd492;--ux-hover-glow:#e9b86970}
+body[data-page="expertise"] .method-list li{width:fit-content;max-width:100%;cursor:default;transition:color 180ms ease,text-shadow 180ms ease}
+@media(hover:hover) and (pointer:fine){body[data-page="expertise"] .method-list li:hover{color:var(--ux-hover-ink);text-shadow:0 0 9px var(--ux-hover-glow)}}
+@media(prefers-reduced-motion:reduce){body[data-page="expertise"] .method-list li{transition:none}}

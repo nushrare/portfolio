@@ -1,10 +1,12 @@
 (() => {
   const system = matchMedia('(prefers-color-scheme: dark)');
   let choice = null;
-  try { choice = localStorage.getItem('anushka-theme'); } catch {}
+  try { choice = sessionStorage.getItem('anushka-theme-session-v1'); } catch {}
+  if (choice !== 'light' && choice !== 'dark') choice = null;
   function apply(theme) {
     document.documentElement.dataset.theme = theme;
     document.documentElement.style.colorScheme = theme;
+    document.documentElement.dataset.themeSource = choice ? 'session' : 'system';
   }
   apply(choice === 'light' || choice === 'dark' ? choice : system.matches ? 'dark' : 'light');
   system.addEventListener('change', () => {
@@ -29,7 +31,7 @@
       toggle.classList.remove('celestial-turn');
       apply(choice);
       requestAnimationFrame(() => toggle.classList.add('celestial-turn'));
-      try { localStorage.setItem('anushka-theme', choice); } catch {}
+      try { sessionStorage.setItem('anushka-theme-session-v1', choice); } catch {}
       sync();
     });
     toggle.addEventListener('animationend', () => toggle.classList.remove('celestial-turn'));
