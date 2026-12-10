@@ -1,13 +1,10 @@
 {
-  "release": "portfolio-20261208-approved-final",
-  "previous_deployment": "7980bc4ffce2cc490298c955107a5d49ecdabe4d",
+  "release": "portfolio-20261209-approved-bilingual-final",
+  "previous_deployment": "bdaed44a6b0d6c1cea78123bfdf3266aa363fb4a",
   "pages": 32,
   "scope": [
-    "unfolding-toolkit",
-    "mobile-ribbon-density",
-    "text-only-UX-hover",
-    "English-Hindi-parity",
-    "system-session-theme",
-    "mobile-About-ripple-steam"
+    "approved English prototype",
+    "Hindi presentation parity",
+    "original toolkit shared files preserved"
   ]
 }

@@ -19,6 +19,12 @@
   if(!sections.length)return;
   const offset=height+(small.matches?(toc?.getBoundingClientRect().height||0):0)+26;
   let active=sections[0];for(const s of sections)if(s.getBoundingClientRect().top<=offset)active=s;
+  // Several evidence sections can share a row; honour the clicked section in that row.
+  if(active.closest('.review-cost-grid')){
+   const top=active.getBoundingClientRect().top;
+   const peers=sections.filter(s=>s.parentElement===active.parentElement&&Math.abs(s.getBoundingClientRect().top-top)<2);
+   active=peers.find(s=>'#'+s.id===location.hash)||peers[0]||active;
+  }
   links.forEach(a=>{if(a.hash==='#'+active.id)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');});
   const activeLabel=document.querySelector('[data-current-section]');if(activeLabel)activeLabel.textContent=active.dataset.label;
   const article=document.querySelector('.case-article');if(progress&&article){const r=article.getBoundingClientRect();progress.value=Math.max(0,Math.min(100,(height-r.top)/Math.max(1,r.height-innerHeight+height)*100));}

@@ -1,0 +1,63 @@
+/* Requested review corrections. Existing portfolio layouts remain the reference. */
+.evidence-gallery.review-cards,.case-proof .evidence-gallery.review-three,.review-cost-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem;align-items:start;margin:1.5rem 0 0}
+.review-cards>figure,.review-three>figure,.review-cost-grid>.review-evidence-card{min-width:0;margin:0;max-width:none;width:auto;grid-column:auto}
+.review-cards .review-media,.review-cost-grid .review-media,.case-proof .review-three>figure>a{display:flex;align-items:center;justify-content:center;box-sizing:border-box;height:17rem;padding:1rem;border:1px solid var(--line);border-radius:.85rem;background:linear-gradient(140deg,#b48a4017,#bd8c4308);overflow:hidden}
+.review-cards .review-media img,.review-cost-grid .review-media img,.case-proof .review-three>figure>a img{display:block;width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;border:0;border-radius:.4rem}
+.review-cards figure>div{margin-top:1rem}.case-study .review-cards h3{margin:0 0 .5rem}.case-study .review-cards p,.case-study .review-cost-grid p{font-size:.85rem;line-height:1.75;margin:.5rem 0 0}.case-study .review-cost-grid>.case-section{padding:0;border:0}.case-study .review-cost-grid h2{font-size:1.1rem;line-height:1.4;margin:1rem 0 .5rem;letter-spacing:-.02em}.review-cost-grid figure{margin:0}.review-cost-grid figcaption{display:none}
+.case-study .review-table-section>figure{width:100%;max-width:42rem}.review-table-section>figure>a{display:block;padding:1rem;border:1px solid var(--line);border-radius:.85rem;background:linear-gradient(140deg,#b48a4017,#bd8c4308)}.review-table-section>figure img{width:100%;height:auto;max-height:none}.review-table-section figcaption{font-size:.76rem;line-height:1.7;margin-top:.65rem;color:var(--muted)}
+.case-proof .evidence-gallery.review-three>figure>a{height:22rem}.case-proof .review-three>figure{grid-column:auto}.case-proof .review-three figcaption{font-size:.76rem;line-height:1.7}
+/* Keep the approved case-study crop. Listing previews use a separate, smaller viewport. */
+.case-hero-art>a.checkless-cover-art{display:block;aspect-ratio:16/10;overflow:hidden;border-radius:.65rem}
+.case-hero-art>a.checkless-cover-art img{width:100%;height:100%;max-height:none;object-fit:cover!important;object-position:50% 60%;border:0}
+/* The Pi process cards share one row and equal media frames. */
+.case-motion .review-pi-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem;margin:1.5rem 0}
+.case-motion .review-pi-pair>figure{width:auto;max-width:none;min-width:0;margin:0;padding:0}
+.case-motion .review-pi-pair video,.case-motion .review-pi-pair .motion-evidence>a{display:block;box-sizing:border-box;width:100%;aspect-ratio:3/2;height:auto;padding:clamp(.5rem,1.4vw,1rem);border:1px solid var(--line);border-radius:.85rem;background:linear-gradient(140deg,#b48a4017,#bd8c4308);object-fit:contain;overflow:hidden}
+.case-motion .review-pi-pair .motion-evidence>a img{width:100%;height:100%;max-height:none;object-fit:contain}
+/* Equal tracks with no gap place the dividing border exactly halfway. */
+.options-invitations{gap:0}
+.options-invitation:first-child{padding-right:2rem}
+.options-invitation+.options-invitation{padding-left:2rem}
+@media(max-width:700px){.options-invitations{gap:2rem}.options-invitation:first-child{padding-right:0}.options-invitation+.options-invitation{padding:2rem 0 0}}
+@media(max-width:650px){.case-motion .review-pi-pair{grid-template-columns:minmax(0,1fr)}}
+.contact-close .contact-inner>.large{max-width:none;width:100%}
+@media(min-width:1100px){.contact-close .contact-inner{max-width:none;width:calc(100% - 4rem)}.contact-close .contact-inner>.large{white-space:nowrap}}
+@media(max-width:1000px){.evidence-gallery.review-cards,.case-proof .evidence-gallery.review-three,.review-cost-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.evidence-gallery.review-cards,.case-proof .evidence-gallery.review-three,.review-cost-grid{grid-template-columns:minmax(0,1fr)}.review-cards .review-media,.review-cost-grid .review-media{height:auto;min-height:0;aspect-ratio:4/3}.contact-close .contact-inner>.large{white-space:normal}.case-proof .evidence-gallery.review-three>figure>a{height:21rem}}
+
+
+/* Frames belong only to the two financial projects. */
+:root{--review-frame-inset:2px;--review-frame-radius:.8rem;--review-frame-fill:#19392b}
+.card-art{border:0;border-radius:var(--review-frame-radius)}
+:is(#project-dashboard,#project-cost-story) .card-art{border:1px solid var(--line);padding:var(--review-frame-inset);background:var(--review-frame-fill)}
+.card-art.landscape{padding:0;background:transparent;box-sizing:border-box}
+.card-art.landscape img{border:0;border-radius:calc(var(--review-frame-radius) - var(--review-frame-inset));object-fit:contain;object-position:center}
+.card-art.three-d{background:#171615}
+:is(#project-dashboard,#project-cost-story) .card-art img{width:100%;height:100%;max-width:none;max-height:none;background:#faf7ef}
+:is(body[data-page="dashboard"],body[data-page="cost-story"]) .case-hero-art{border:1px solid var(--line);border-radius:var(--review-frame-radius);padding:var(--review-frame-inset);min-height:0}
+:is(body[data-page="dashboard"],body[data-page="cost-story"]) .case-hero-art::before{content:none}
+:is(body[data-page="dashboard"],body[data-page="cost-story"]) .case-hero-art img{height:auto;max-height:none;border:0;border-radius:calc(var(--review-frame-radius) - var(--review-frame-inset));filter:none}
+/* Clip only the transparent strip beneath the original Cost UI. */
+.case-study[data-page="cost-story"] .case-hero-art.landscape>a{display:block;width:100%;aspect-ratio:1180/614.5;overflow:hidden;background:#faf7f0}
+.case-study[data-page="cost-story"] .case-hero-art.landscape>a img{display:block;width:100%;height:auto;max-height:none}
+/* Full supplied cover, with matching panel colours behind any proportional letterboxing. */
+.card-art.craigslist-cover-art img{display:block;width:100%;height:100%;max-width:none;max-height:none;object-fit:contain;object-position:center;background:linear-gradient(90deg,#6a1b9a 50%,#fff 50%)}
+.case-hero-art .craigslist-cover-art{display:block;width:100%;aspect-ratio:16/9;border-radius:calc(var(--review-frame-radius) - var(--review-frame-inset));overflow:hidden;background:linear-gradient(90deg,#6a1b9a 50%,#fff 50%)}
+.case-hero-art .craigslist-cover-art img{display:block;width:100%;height:100%;object-fit:contain;object-position:center}
+/* A smaller, centred source image; the devices remain untouched. */
+.card-art.checkless-cover-art{position:relative;overflow:hidden}
+.checkless-art-window{display:block;position:relative;width:100%;height:100%;overflow:hidden;border-radius:calc(var(--review-frame-radius) - var(--review-frame-inset));background:linear-gradient(90deg,#284b65,#51778e 50%,#2a4a63)}
+.card-art.checkless-cover-art .checkless-art-window img{display:block;position:absolute;left:50%;top:50%;width:88%;height:auto;max-width:none;max-height:none;aspect-ratio:864/1184;object-fit:contain;transform:translate(-50%,-49%);border:0;border-radius:0;mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+
+/* Restore the original motion-card crop; other thumbnails keep their approved fit. */
+#project-everyday-magic .card-art.three-d img{object-fit:cover;object-position:55% center}
+#project-pi-song .card-art.three-d img{object-fit:cover;object-position:center}
+/* Original gold hover highlight remains interactive, without permanent frames. */
+@media(hover:hover) and (pointer:fine){
+ .card-art:hover,#work #options-work-rail .card-art:hover{transform:translateY(-3px);box-shadow:0 0 0 1px var(--accent),0 12px 25px #00000015}
+}
+.card-art:focus-visible,#work #options-work-rail .card-art:focus-visible{transform:translateY(-3px);box-shadow:0 0 0 1px var(--accent),0 12px 25px #00000015}
+@media(prefers-reduced-motion:reduce){.card-art:is(:hover,:focus-visible),#work #options-work-rail .card-art:is(:hover,:focus-visible){transform:none}}
+
+/* Keep snap alignment inside the rail padding so the first card highlight is visible. */
+#work #options-work-rail{scroll-padding-inline:4px}
